@@ -1,0 +1,272 @@
+{
+  "machine": {
+    "info": {
+      "nmi": "E512",
+      "reset": "E000",
+      "irq": "E515",
+      "hwPresent": "50",
+      "kcMonitorMatchesFile": true,
+      "biosMatchesFile": true
+    },
+    "programs": [
+      {
+        "name": "All On",
+        "bytes": 6,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "Byte Table",
+        "bytes": 21,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: AD",
+        "imageIntact": true
+      },
+      {
+        "name": "Five Ways",
+        "bytes": 32,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "Threshold",
+        "bytes": 16,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A5",
+        "imageIntact": true
+      },
+      {
+        "name": "KITT Scanner",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Refactor",
+        "bytes": 45,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Binary Counter",
+        "bytes": 31,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Binary Counter 16-bit",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Bit Toggle",
+        "bytes": 38,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Shadow",
+        "bytes": 44,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Hello, KIM",
+        "bytes": 91,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: AHELLO, KIM........",
+        "imageIntact": true
+      },
+      {
+        "name": "Interrupt Blink",
+        "bytes": 59,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 78",
+        "imageIntact": true,
+        "leftIrqHooked": true
+      },
+      {
+        "name": "Metronome",
+        "bytes": 32,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Dice",
+        "bytes": 83,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Kill the Bit",
+        "bytes": 75,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      }
+    ]
+  },
+  "kimulator": {
+    "info": {
+      "nmi": "E512",
+      "reset": "E000",
+      "irq": "E515",
+      "hwPresent": "10",
+      "kcMonitorMatchesFile": true,
+      "biosMatchesFile": true
+    },
+    "programs": [
+      {
+        "name": "All On",
+        "bytes": 6,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "Byte Table",
+        "bytes": 21,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: AD",
+        "imageIntact": true
+      },
+      {
+        "name": "Five Ways",
+        "bytes": 32,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "Threshold",
+        "bytes": 16,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A5",
+        "imageIntact": true
+      },
+      {
+        "name": "KITT Scanner",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Refactor",
+        "bytes": 45,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Binary Counter",
+        "bytes": 31,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Binary Counter 16-bit",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Bit Toggle",
+        "bytes": 38,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Shadow",
+        "bytes": 44,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Hello, KIM",
+        "bytes": 91,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: ADHELLO, KIM........",
+        "imageIntact": true
+      },
+      {
+        "name": "Interrupt Blink",
+        "bytes": 59,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 78",
+        "imageIntact": true,
+        "leftIrqHooked": true
+      },
+      {
+        "name": "Metronome",
+        "bytes": 32,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Dice",
+        "bytes": 83,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Kill the Bit",
+        "bytes": 75,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      }
+    ]
+  },
+  "differences": [
+    "hwPresent: machine 50, KIMULATOR 10",
+    "Hello, KIM output: machine \"0800: AHELLO, KIM........\", KIMULATOR \"0800: ADHELLO, KIM........\""
+  ]
+}

@@ -1,0 +1,112 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  19:55:19  RUN
+  19:55:19  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  19:55:37  P 0080 0000
+  19:55:55  P 0100 0000
+  19:56:13  P 0180 0000
+  19:56:31  P 0200 0000
+  19:56:48  P 0280 0000
+  19:57:07  P 0300 0000
+  19:57:24  P 0380 0000
+  19:57:42  P 0400 0000
+  19:58:00  P 0480 0000
+  19:58:18  P 0500 0000
+  19:58:36  P 0580 0000
+  19:58:54  P 0600 0000
+  19:59:12  P 0680 0000
+  19:59:30  P 0700 0000
+  19:59:48  P 0780 0000
+  20:00:06  P 0800 0000
+  20:00:06  T 0000
+  20:00:06  !
+  20:00:06  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 0,
+  "pages": {},
+  "progress": [
+    [
+      128,
+      0
+    ],
+    [
+      256,
+      0
+    ],
+    [
+      384,
+      0
+    ],
+    [
+      512,
+      0
+    ],
+    [
+      640,
+      0
+    ],
+    [
+      768,
+      0
+    ],
+    [
+      896,
+      0
+    ],
+    [
+      1024,
+      0
+    ],
+    [
+      1152,
+      0
+    ],
+    [
+      1280,
+      0
+    ],
+    [
+      1408,
+      0
+    ],
+    [
+      1536,
+      0
+    ],
+    [
+      1664,
+      0
+    ],
+    [
+      1792,
+      0
+    ],
+    [
+      1920,
+      0
+    ],
+    [
+      2048,
+      0
+    ]
+  ],
+  "records": 0,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 0,
+    "cmpWasWrong": 0
+  },
+  "others": [],
+  "recordsDisagreeingWithBiosBin": 0,
+  "label": "KIM_2MHz_Hitachi_run1",
+  "started": "2026-11-10T19:55:13.154Z",
+  "finished": "2026-11-10T20:00:06.204Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T19-55-13-KIM_2MHz_Hitachi_run1.txt and .json

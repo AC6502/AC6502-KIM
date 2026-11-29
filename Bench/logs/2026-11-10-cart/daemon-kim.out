@@ -1,0 +1,4 @@
+holding /dev/cu.usbserial-FTDMBHZ7; raw log /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/daemon-2026-11-10T06-58-00.raw
+step4d (KIM-1M-bios16-serial-only): waiting for the loader's NAK
+step4d: sent at 06:58:03
+step4d: done, /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/step4d-2026-11-10T06-58-03-KIM_1M_bios16_serial_only.json

@@ -41,6 +41,7 @@ An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 - [Extra pins: `EXP0`–`EXP3` and `HRDB`](#extra-pins-exp0exp3-and-hrdb)
 - [Jumpers](#jumpers)
 - [Off-board headers](#off-board-headers)
+- [Bench](#bench)
 - [Checking the schematics](#checking-the-schematics)
 - [Libraries](#libraries)
 - [Bill of Materials](#bill-of-materials)
@@ -406,6 +407,10 @@ The connector follows the kind of build. A single-board machine, the ACE Board o
 None of this repository's boards has an off-board header at its newest revision.
 
 <!-- End of off-board headers -->
+
+## Bench
+
+**[Bench](Bench/README.md)**: the log of every bench session on the KIM, with the sessions' raw logs, and a pointer to each session on another machine that used a board from this repository.
 
 ## Checking the schematics
 `Tests/check-schematics.mjs`

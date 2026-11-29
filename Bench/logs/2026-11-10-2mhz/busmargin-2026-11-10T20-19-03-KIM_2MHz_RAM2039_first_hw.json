@@ -1,0 +1,54 @@
+{
+  "step": "busmargin",
+  "passes": 256,
+  "total": 2,
+  "pages": {
+    "43": 1,
+    "53": 1
+  },
+  "lows": {
+    "EC": 1,
+    "FD": 1
+  },
+  "records": 2,
+  "kinds": {
+    "decoded": 1,
+    "cmpWasWrong": 1,
+    "ambiguous": 0,
+    "undecoded": 0
+  },
+  "bitUp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "flippedBitLowInBoth": 0,
+  "meanRisingLines": 3,
+  "topPairs": [
+    [
+      "EC->53 read as 73",
+      1
+    ]
+  ],
+  "examples": [
+    "P EC, H 53: latched 73 (bits 20)"
+  ],
+  "label": "KIM_2MHz_RAM2039_first_hw",
+  "started": "2026-11-10T20:19:03.036Z",
+  "finished": "2026-11-10T20:26:04.756Z"
+}

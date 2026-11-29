@@ -1,0 +1,127 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  19:17:40  RUN
+  19:17:40  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  19:17:58  P 0080 0003
+  19:18:16  P 0100 0005
+  19:18:34  P 0180 0005
+  19:18:52  P 0200 0005
+  19:19:09  P 0280 0005
+  19:19:27  P 0300 0006
+  19:19:45  P 0380 0007
+  19:20:03  P 0400 0007
+  19:20:21  P 0480 0007
+  19:20:39  P 0500 0007
+  19:20:57  P 0580 0007
+  19:21:15  P 0600 0007
+  19:21:33  P 0680 0008
+  19:21:51  P 0700 0008
+  19:22:09  P 0780 0008
+  19:22:27  P 0800 0008
+  19:22:27  C F3 0008
+  19:22:27  R F3 BC AD AD 7C
+  19:22:27  R F3 0A 2E FB 60
+  19:22:27  R F3 A0 64 64 4C
+  19:22:27  R F3 E9 18 18 1F
+  19:22:27  R F3 D2 06 06 50
+  19:22:27  R F3 0A 2E FB 60
+  19:22:27  R F3 BF 85 85 10
+  19:22:27  R F3 84 60 A9 0D
+  19:22:27  T 0008
+  19:22:27  !
+  19:22:27  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 8,
+  "pages": {
+    "F3": 8
+  },
+  "progress": [
+    [
+      128,
+      3
+    ],
+    [
+      256,
+      5
+    ],
+    [
+      384,
+      5
+    ],
+    [
+      512,
+      5
+    ],
+    [
+      640,
+      5
+    ],
+    [
+      768,
+      6
+    ],
+    [
+      896,
+      7
+    ],
+    [
+      1024,
+      7
+    ],
+    [
+      1152,
+      7
+    ],
+    [
+      1280,
+      7
+    ],
+    [
+      1408,
+      7
+    ],
+    [
+      1536,
+      7
+    ],
+    [
+      1664,
+      8
+    ],
+    [
+      1792,
+      8
+    ],
+    [
+      1920,
+      8
+    ],
+    [
+      2048,
+      8
+    ]
+  ],
+  "records": 8,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 3,
+    "cmpWasWrong": 5
+  },
+  "others": [
+    "F30A: read 2E, true FB, A13-flipped 60",
+    "F30A: read 2E, true FB, A13-flipped 60",
+    "F384: read 60, true A9, A13-flipped 0D"
+  ],
+  "recordsDisagreeingWithBiosBin": 8,
+  "label": "KIM_2MHz_RAM2039_base2",
+  "started": "2026-11-10T19:17:34.108Z",
+  "finished": "2026-11-10T19:22:27.099Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T19-17-34-KIM_2MHz_RAM2039_base2.txt and .json

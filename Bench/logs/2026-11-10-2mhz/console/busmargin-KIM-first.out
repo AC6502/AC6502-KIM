@@ -1,0 +1,88 @@
+busmargin.prg: 1556 bytes
+LOAD over XMODEM ...
+  block 4/13  block 8/13  block 12/13  block 13/13
+RUN; waiting for the program
+  20:19:08  RUN
+  20:19:08  STABILITY BUSMARGIN: (ZP),Y POINTER SWEEP, P $00-$FF, H $40-$7F $C0-$FF
+  20:19:34  P 0010 0000
+  20:20:00  P 0020 0000
+  20:20:26  P 0030 0001
+  20:20:52  P 0040 0001
+  20:21:18  P 0050 0001
+  20:21:44  P 0060 0001
+  20:22:10  P 0070 0001
+  20:22:36  P 0080 0001
+  20:23:02  P 0090 0001
+  20:23:28  P 00A0 0001
+  20:23:54  P 00B0 0001
+  20:24:20  P 00C0 0001
+  20:24:46  P 00D0 0002
+  20:25:12  P 00E0 0002
+  20:25:38  P 00F0 0002
+  20:26:04  P 0100 0002
+  20:26:04  H 43 0001
+  20:26:04  H 53 0001
+  20:26:04  L EC 0001
+  20:26:04  L FD 0001
+  20:26:04  R EC 53 73 53
+  20:26:04  R FD 43 43 43
+  20:26:04  T 0002
+  20:26:04  !
+  20:26:04  OK
+
+{
+  "step": "busmargin",
+  "passes": 256,
+  "total": 2,
+  "pages": {
+    "43": 1,
+    "53": 1
+  },
+  "lows": {
+    "EC": 1,
+    "FD": 1
+  },
+  "records": 2,
+  "kinds": {
+    "decoded": 1,
+    "cmpWasWrong": 1,
+    "ambiguous": 0,
+    "undecoded": 0
+  },
+  "bitUp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "flippedBitLowInBoth": 0,
+  "meanRisingLines": 3,
+  "topPairs": [
+    [
+      "EC->53 read as 73",
+      1
+    ]
+  ],
+  "examples": [
+    "P EC, H 53: latched 73 (bits 20)"
+  ],
+  "label": "KIM_2MHz_RAM2039_first_hw",
+  "started": "2026-11-10T20:19:03.036Z",
+  "finished": "2026-11-10T20:26:04.756Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/busmargin-2026-11-10T20-19-03-KIM_2MHz_RAM2039_first_hw.txt and .json

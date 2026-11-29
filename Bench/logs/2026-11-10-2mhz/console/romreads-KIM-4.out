@@ -1,0 +1,199 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  16:33:11  RUN
+  16:33:11  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  16:33:29  P 0080 0006
+  16:33:46  P 0100 0009
+  16:34:05  P 0180 000C
+  16:34:22  P 0200 0012
+  16:34:40  P 0280 0015
+  16:34:58  P 0300 0019
+  16:35:16  P 0380 001C
+  16:35:34  P 0400 001D
+  16:35:52  P 0480 001E
+  16:36:10  P 0500 0021
+  16:36:28  P 0580 0023
+  16:36:46  P 0600 0027
+  16:37:04  P 0680 002D
+  16:37:21  P 0700 002F
+  16:37:40  P 0780 0032
+  16:37:57  P 0800 0036
+  16:37:57  C F3 0036
+  16:37:57  R F3 5E 18 03 85
+  16:37:57  R F3 F6 8F 8F 03
+  16:37:57  R F3 F4 08 08 78
+  16:37:58  R F3 7B 2E 2E 0C
+  16:37:58  R F3 3F 4C 4C 49
+  16:37:58  R F3 3B 4A CA C8
+  16:37:58  R F3 2E 35 35 01
+  16:37:58  R F3 14 02 02 00
+  16:37:58  R F3 24 C9 C8 85
+  16:37:58  R F3 15 A9 A9 98
+  16:37:58  R F3 CE BD BD A9
+  16:37:58  R F3 31 AB AB A5
+  16:37:58  R F3 3A 20 20 01
+  16:37:58  R F3 F6 A9 8F 03
+  16:37:58  R F3 FD 35 35 8A
+  16:37:58  R F3 81 25 25 B1
+  16:37:58  R F3 90 24 A5 F0
+  16:37:58  R F3 E1 20 D0 91
+  16:37:58  R F3 C0 A0 2F 02
+  16:37:58  R F3 69 BD 05 3C
+  16:37:58  R F3 8B 23 25 D1
+  16:37:58  R F3 55 2E 03 63
+  16:37:58  R F3 A9 6C 6C 20
+  16:37:58  R F3 8E A0 85 A5
+  16:37:58  R F3 96 03 03 FA
+  16:37:58  R F3 FB A9 F9 78
+  16:37:58  R F3 E3 F7 A5 20
+  16:37:58  R F3 48 03 03 66
+  16:37:58  R F3 F7 29 03 4C
+  16:37:58  R F3 4D 49 49 85
+  16:37:58  R F3 EE A9 8D F0
+  16:37:58  R F3 8F A9 30 63
+  16:37:58  R F3 A7 20 DA FA
+  16:37:58  R F3 51 B1 B1 65
+  16:37:58  R F3 BC A9 AD 7C
+  16:37:58  R F3 59 04 8D AD
+  16:37:58  R F3 96 B1 03 FA
+  16:37:58  R F3 47 20 48 84
+  16:37:58  R F3 7A F6 A5 B1
+  16:37:58  R F3 53 8D 8D 7F
+  16:37:58  R F3 58 24 24 03
+  16:37:58  R F3 E0 A0 00 8A
+  16:37:58  R F3 A2 AE AE D4
+  16:37:58  R F3 86 41 85 D5
+  16:37:58  R F3 4A A5 B1 4E
+  16:37:58  R F3 50 0E 0E 85
+  16:37:58  R F3 DA 00 6D 69
+  16:37:58  R F3 A1 29 29 3D
+  16:37:58  R F3 E8 0F 0F 85
+  16:37:58  R F3 2A 00 00 02
+  16:37:58  R F3 65 03 03 EC
+  16:37:58  R F3 F1 00 A5 CC
+  16:37:58  R F3 BC A9 AD 7C
+  16:37:58  R F3 82 D9 80 0C
+  16:37:58  T 0036
+  16:37:58  !
+  16:37:58  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 54,
+  "pages": {
+    "F3": 54
+  },
+  "progress": [
+    [
+      128,
+      6
+    ],
+    [
+      256,
+      9
+    ],
+    [
+      384,
+      12
+    ],
+    [
+      512,
+      18
+    ],
+    [
+      640,
+      21
+    ],
+    [
+      768,
+      25
+    ],
+    [
+      896,
+      28
+    ],
+    [
+      1024,
+      29
+    ],
+    [
+      1152,
+      30
+    ],
+    [
+      1280,
+      33
+    ],
+    [
+      1408,
+      35
+    ],
+    [
+      1536,
+      39
+    ],
+    [
+      1664,
+      45
+    ],
+    [
+      1792,
+      47
+    ],
+    [
+      1920,
+      50
+    ],
+    [
+      2048,
+      54
+    ]
+  ],
+  "records": 54,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 29,
+    "cmpWasWrong": 25
+  },
+  "others": [
+    "F35E: read 18, true 03, A13-flipped 85",
+    "F33B: read 4A, true CA, A13-flipped C8",
+    "F324: read C9, true C8, A13-flipped 85",
+    "F3F6: read A9, true 8F, A13-flipped 03",
+    "F390: read 24, true A5, A13-flipped F0",
+    "F3E1: read 20, true D0, A13-flipped 91",
+    "F3C0: read A0, true 2F, A13-flipped 02",
+    "F369: read BD, true 05, A13-flipped 3C",
+    "F38B: read 23, true 25, A13-flipped D1",
+    "F355: read 2E, true 03, A13-flipped 63",
+    "F38E: read A0, true 85, A13-flipped A5",
+    "F3FB: read A9, true F9, A13-flipped 78",
+    "F3E3: read F7, true A5, A13-flipped 20",
+    "F3F7: read 29, true 03, A13-flipped 4C",
+    "F3EE: read A9, true 8D, A13-flipped F0",
+    "F38F: read A9, true 30, A13-flipped 63",
+    "F3A7: read 20, true DA, A13-flipped FA",
+    "F3BC: read A9, true AD, A13-flipped 7C",
+    "F359: read 04, true 8D, A13-flipped AD",
+    "F396: read B1, true 03, A13-flipped FA",
+    "F347: read 20, true 48, A13-flipped 84",
+    "F37A: read F6, true A5, A13-flipped B1",
+    "F3E0: read A0, true 00, A13-flipped 8A",
+    "F386: read 41, true 85, A13-flipped D5",
+    "F34A: read A5, true B1, A13-flipped 4E",
+    "F3DA: read 00, true 6D, A13-flipped 69",
+    "F3F1: read 00, true A5, A13-flipped CC",
+    "F3BC: read A9, true AD, A13-flipped 7C",
+    "F382: read D9, true 80, A13-flipped 0C"
+  ],
+  "recordsDisagreeingWithBiosBin": 54,
+  "label": "KIM_2MHz_bios16_run4",
+  "started": "2026-11-10T16:33:04.966Z",
+  "finished": "2026-11-10T16:37:58.331Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T16-33-04-KIM_2MHz_bios16_run4.txt and .json

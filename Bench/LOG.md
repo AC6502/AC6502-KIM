@@ -1,0 +1,126 @@
+# Bench log
+
+Every bench session on the KIM, newest first, one entry per session. Each entry gives the machine and its boards,
+the parts that matter with their date codes or lots, the jumpers and switches, the clock, the ROM, the program, the
+result, the session's log folder, and a one-line conclusion. A session that used a board from another AC6502
+repository says so, and that repository's `Bench/LOG.md` has a pointer back here. How the folders are laid out is in
+[README.md](README.md).
+
+**The machine these entries name, "today's KIM":** the VCS Main Board Rev 1.0 (6502-VCS), which carries the CPU, the
+RAM, the ROM and the clock; the Backplane Helper Rev 1.0 and the Serial Card Rev 1.0 (both 6502-COB); and the Keypad
+Card Rev 1.0, with the Keypad Helper Rev 1.0 and the Keypad LCD Helper Rev 1.0. The KIM Board Rev 1.0, which replaces
+them all, isn't built yet. A COB Sound Card Rev 1.0 holding an ARMSID, and a COB Storage Card Rev 1.0, go in its slot
+when an entry says so.
+
+**The parts these entries name:**
+- **The RAM** on the Main Board: an Alliance AS6C62256-55PCN, date code 2039, lot CT45002B05W1G ("the 2039"),
+  socketed. Also tried there: the ACE's Alliance, date code 2303 ("the 2303"), and a Hitachi HM62256LP-70 ("the
+  Hitachi").
+- **The RAM's `RB` and `WB` gate:** U5 on the Main Board, a surface-mounted 74HC00, lot not known.
+- **The ROMs:** the Main Board's AT28C256 (the BIOS), and the Keypad Card's ROM (the KC Monitor), an AT28C64 or a
+  One ROM standing in for it.
+
+---
+
+## 2026-11-23 · The EEPROM to BIOS 1.8
+
+- **Machine:** no machine: the Main Board's AT28C256, out of the KIM, in the TL866II+.
+- **Program:** `minipro`: written, verified, and read back to the image twice.
+- **Result:** BIOS 1.7 → 1.8, SHA-256 `0343d53e…`, every read-back matching.
+- **Log:** none; the reads are binary and stay on the bench machine.
+- **Conclusion:** the KIM runs BIOS 1.8 from here on. A `kimctl compare` against KIMULATOR 1.5.0, for a new baseline,
+  is still to be run.
+
+## 2026-11-15 · The Clock Card Rev 1.0
+
+- **Machine:** today's KIM, with the Clock Card in the Main Board's card slot.
+- **Other boards:** the Clock Card Rev 1.0 (6502-COB).
+- **Parts:** the Main Board's 1 MHz oscillator moved to the Clock Card.
+- **Supply:** the Clock Card's barrel jack.
+- **Clock:** 1 MHz, from the Clock Card.
+- **ROM:** BIOS 1.7, KC Monitor v1.1.
+- **Program:** by hand.
+- **Result:** the KIM ran on the card's clock and power, and the card's reset button reset it.
+- **Log:** none kept.
+- **Conclusion:** the Clock Card Rev 1.0 works: recorded as Tested in 6502-COB.
+
+## 2026-11-11 · BIOS 1.7 and the KC Monitor v1.1
+
+- **Machine:** today's KIM; the Sound Card (ARMSID) in its slot or not, as the results say, and for the CF probe a
+  Storage Card.
+- **Other boards:** the Sound Card Rev 1.0 and the Storage Card Rev 1.0 (both 6502-COB).
+- **Parts:** the 2039 in the Main Board's RAM socket. CF cards: a Promaster 128 MB and two SanDisk Ultra II 2 GB.
+- **Clock:** 1 MHz.
+- **ROM:** bench builds of BIOS 1.x (`c7f6f6b4…` for the SID probe, `729b6ace…` for the CF probe), then the released
+  BIOS 1.7 (`49be5865…`); the KC Monitor v1.1 (`4defbbea…`) in the One ROM.
+- **Program:** `kimctl` (`Tests/kimctl.mjs`): `read` at the KC Monitor after each boot, with the bytes set to `$FF`
+  first; `info` and `compare` against the KIMULATOR.
+- **Result:**
+  - The SID probe: slot empty, `HW_PRESENT` `$10` on 10 of 10 boots (BIOS 1.6 read `$50`); the ARMSID Sound Card,
+    `$50` on 10 of 10.
+  - The CF probe, time to ready: the Promaster 425.6–425.9 ms, the SanDisks up to 545.1 ms; no card or an empty
+    socket, the full 50,000 polls; a busy card answered `$80` on every boot.
+  - The KC Monitor v1.1: the program's first character is no longer lost (Hello, KIM says `0800: ADHELLO, KIM`).
+  - In its standard setup (the Serial Card only; BIOS 1.7, KC Monitor v1.1) against KIMULATOR 1.4.0: both ROMs match
+    their files, all 15 series programs behave alike, the empty windows read alike, 0 differences.
+  - The TL866II+ dropped I/O5 on reads until the EEPROM was reseated; three reads then matched exactly.
+- **Log:** [`logs/2026-11-11-bios/`](logs/2026-11-11-bios/): `kim-baseline-2026-11-11.json` (with the ARMSID) and
+  `kim-baseline-2026-11-11-kimulator-1.4.0.json`, the baseline the KIM Board's bring-up is compared with
+- **Conclusion:** BIOS 1.7 and the KC Monitor v1.1 pass on the KIM; the KIM's ROMs hold them, and move to the KIM Board
+  when it's built.
+
+## 2026-11-10 · The read fault at 2 MHz
+
+- **Machine:** today's KIM with no cart and the 2 MHz oscillator. The same serial cable went between it and the ACE
+  (6502-ACE's log for the day).
+- **Parts:** the RAM in turn: the 2039; the 2303; the Hitachi; the 2039 again.
+- **Clock:** 2 MHz.
+- **ROM:** BIOS 1.6, KC Monitor v1.0.
+- **Program:** `romreads` (2,048 passes a run), and `busmargin` once (with BIOS 1.6's image, so ROM pages decode).
+- **Result:**
+
+  | UTC | RAM | `romreads` |
+  |---|---|---|
+  | 16:18–16:38 | the 2039, cold to warm | 34, 53, 42, 54 |
+  | 19:12 | the 2039 | 16, 8 |
+  | 19:41 | the 2303 | 10, 0 |
+  | 19:55 | the Hitachi | 0, 0 |
+  | 20:09 | the 2039 again | 2, 6 |
+
+  With the 2039 every bad read was the pointer `$F3` (or `$F1`) read with D2 set; with the 2303, `$E5` with D4 set.
+  `busmargin`, its first run on hardware: 2 in about 67 million reads.
+- **Log:** [`logs/2026-11-10-2mhz/`](logs/2026-11-10-2mhz/), with each run's console output in `console/`
+- **Conclusion:** the KIM has the ACE's read fault at 2 MHz, on another bit, with either Alliance chip, and not with
+  the Hitachi. The KIM isn't cleared for 2 MHz: its `RB`/`WB` gate is surface-mounted, so no other gate was tried.
+  6502-ACE's `Bench/2MHZ.md` has the rest.
+
+## 2026-11-10 · The 1 MB Flash Cart in the KIM
+
+- **Machine:** today's KIM with only the CPU, the RAM, the ROM and the Serial Card on the bus: the Keypad Card and the
+  breadboard disabled. The 1 MB Flash Cart in the Main Board's slot, with `CartReads-1M.crt`.
+- **Other boards:** the Flash Cart Rev 1.0, 1 MB build (6502-VCS).
+- **Parts:** the 2039.
+- **Clock:** 1 MHz.
+- **ROM:** BIOS 1.6, with the cart's loader.
+- **Program:** `step4d` through `daemon.mjs`.
+- **Result:** 0 in every condition, about a million reads each. The same cart had failed hundreds to thousands of
+  times a run in the ACE that evening.
+- **Log:** [`logs/2026-11-10-cart/`](logs/2026-11-10-cart/)
+- **Conclusion:** the 1 MB cart reads cleanly in the KIM. On 2026-11-21 the ACE's misreads were traced to its RAM, not
+  the cart.
+
+## 2026-11-03 · A baseline against KIMULATOR 1.3.0
+
+- **Machine:** today's KIM, with the Sound Card (an ARMSID) in the slot for part of the session.
+- **Other boards:** the Sound Card Rev 1.0 (6502-COB).
+- **Clock:** 1 MHz.
+- **ROM:** BIOS 1.6, KC Monitor v1.0.
+- **Program:** `kimctl`: `read`, `info`, and `compare` against KIMULATOR 1.3.0.
+- **Result:**
+  - Empty I/O windows read their own high address byte: `$981B` and `$9800` both `$98`, ten times running.
+  - `HW_PRESENT` read `$50` with or without the Sound Card; with it empty it should read `$10`: the SID probe finds a
+    SID in an empty slot.
+  - Both ROMs match their files, and all 15 series programs load, run and come back alike, but for two differences:
+    the SID probe's, and the KC Monitor losing the first character a program prints.
+- **Log:** [`logs/2026-11-03-baseline/`](logs/2026-11-03-baseline/)
+- **Conclusion:** two BIOS faults to fix, both fixed in BIOS 1.7 and the KC Monitor v1.1 (2026-11-11).

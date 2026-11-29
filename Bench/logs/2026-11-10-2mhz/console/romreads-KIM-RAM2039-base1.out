@@ -1,0 +1,138 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  19:12:39  RUN
+  19:12:39  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  19:12:57  P 0080 0003
+  19:13:15  P 0100 0005
+  19:13:33  P 0180 0007
+  19:13:51  P 0200 0008
+  19:14:09  P 0280 0009
+  19:14:27  P 0300 000A
+  19:14:45  P 0380 000A
+  19:15:02  P 0400 000C
+  19:15:21  P 0480 000D
+  19:15:38  P 0500 000E
+  19:15:56  P 0580 000E
+  19:16:14  P 0600 000E
+  19:16:32  P 0680 000E
+  19:16:50  P 0700 000E
+  19:17:08  P 0780 0010
+  19:17:26  P 0800 0010
+  19:17:26  C F3 0010
+  19:17:26  R F3 43 0C 0C C9
+  19:17:26  R F3 97 85 85 D2
+  19:17:26  R F3 13 20 85 A0
+  19:17:26  R F3 C1 20 20 CA
+  19:17:26  R F3 7E A0 A5 0C
+  19:17:26  R F3 93 A0 31 86
+  19:17:26  R F3 22 F0 F0 7B
+  19:17:26  R F3 43 0C 0C C9
+  19:17:26  R F3 07 A0 60 77
+  19:17:26  R F3 46 A0 8D CE
+  19:17:26  R F3 8B 25 25 D1
+  19:17:26  R F3 85 A9 00 90
+  19:17:26  R F3 89 08 08 4C
+  19:17:26  R F3 40 CC CC 20
+  19:17:26  R F3 90 A5 A5 F0
+  19:17:26  R F3 08 4C 4C 84
+  19:17:26  T 0010
+  19:17:26  !
+  19:17:26  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 16,
+  "pages": {
+    "F3": 16
+  },
+  "progress": [
+    [
+      128,
+      3
+    ],
+    [
+      256,
+      5
+    ],
+    [
+      384,
+      7
+    ],
+    [
+      512,
+      8
+    ],
+    [
+      640,
+      9
+    ],
+    [
+      768,
+      10
+    ],
+    [
+      896,
+      10
+    ],
+    [
+      1024,
+      12
+    ],
+    [
+      1152,
+      13
+    ],
+    [
+      1280,
+      14
+    ],
+    [
+      1408,
+      14
+    ],
+    [
+      1536,
+      14
+    ],
+    [
+      1664,
+      14
+    ],
+    [
+      1792,
+      14
+    ],
+    [
+      1920,
+      16
+    ],
+    [
+      2048,
+      16
+    ]
+  ],
+  "records": 16,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 6,
+    "cmpWasWrong": 10
+  },
+  "others": [
+    "F313: read 20, true 85, A13-flipped A0",
+    "F37E: read A0, true A5, A13-flipped 0C",
+    "F393: read A0, true 31, A13-flipped 86",
+    "F307: read A0, true 60, A13-flipped 77",
+    "F346: read A0, true 8D, A13-flipped CE",
+    "F385: read A9, true 00, A13-flipped 90"
+  ],
+  "recordsDisagreeingWithBiosBin": 16,
+  "label": "KIM_2MHz_RAM2039_base1",
+  "started": "2026-11-10T19:12:33.475Z",
+  "finished": "2026-11-10T19:17:26.612Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T19-12-33-KIM_2MHz_RAM2039_base1.txt and .json

@@ -1,0 +1,93 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 16,
+  "pages": {
+    "F3": 16
+  },
+  "progress": [
+    [
+      128,
+      3
+    ],
+    [
+      256,
+      5
+    ],
+    [
+      384,
+      7
+    ],
+    [
+      512,
+      8
+    ],
+    [
+      640,
+      9
+    ],
+    [
+      768,
+      10
+    ],
+    [
+      896,
+      10
+    ],
+    [
+      1024,
+      12
+    ],
+    [
+      1152,
+      13
+    ],
+    [
+      1280,
+      14
+    ],
+    [
+      1408,
+      14
+    ],
+    [
+      1536,
+      14
+    ],
+    [
+      1664,
+      14
+    ],
+    [
+      1792,
+      14
+    ],
+    [
+      1920,
+      16
+    ],
+    [
+      2048,
+      16
+    ]
+  ],
+  "records": 16,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 6,
+    "cmpWasWrong": 10
+  },
+  "others": [
+    "F313: read 20, true 85, A13-flipped A0",
+    "F37E: read A0, true A5, A13-flipped 0C",
+    "F393: read A0, true 31, A13-flipped 86",
+    "F307: read A0, true 60, A13-flipped 77",
+    "F346: read A0, true 8D, A13-flipped CE",
+    "F385: read A9, true 00, A13-flipped 90"
+  ],
+  "recordsDisagreeingWithBiosBin": 16,
+  "label": "KIM_2MHz_RAM2039_base1",
+  "started": "2026-11-10T19:12:33.475Z",
+  "finished": "2026-11-10T19:17:26.612Z"
+}

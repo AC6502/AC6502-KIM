@@ -1,0 +1,99 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 34,
+  "pages": {
+    "F1": 1,
+    "F3": 33
+  },
+  "progress": [
+    [
+      128,
+      1
+    ],
+    [
+      256,
+      1
+    ],
+    [
+      384,
+      3
+    ],
+    [
+      512,
+      4
+    ],
+    [
+      640,
+      4
+    ],
+    [
+      768,
+      6
+    ],
+    [
+      896,
+      8
+    ],
+    [
+      1024,
+      11
+    ],
+    [
+      1152,
+      16
+    ],
+    [
+      1280,
+      18
+    ],
+    [
+      1408,
+      20
+    ],
+    [
+      1536,
+      23
+    ],
+    [
+      1664,
+      26
+    ],
+    [
+      1792,
+      29
+    ],
+    [
+      1920,
+      32
+    ],
+    [
+      2048,
+      34
+    ]
+  ],
+  "records": 34,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 11,
+    "cmpWasWrong": 23
+  },
+  "others": [
+    "F398: read 4C, true 26, A13-flipped A5",
+    "F3CD: read A0, true 00, A13-flipped 0B",
+    "F326: read F0, true F4, A13-flipped 68",
+    "F344: read 20, true B1, A13-flipped 2C",
+    "F3F8: read 4C, true 60, A13-flipped 3F",
+    "F32F: read 09, true 20, A13-flipped 01",
+    "F38B: read 23, true 25, A13-flipped D1",
+    "F3CF: read B1, true AA, A13-flipped 00",
+    "F317: read 68, true 69, A13-flipped A5",
+    "F3AF: read A9, true D0, A13-flipped 85",
+    "F343: read 30, true 0C, A13-flipped C9"
+  ],
+  "recordsDisagreeingWithBiosBin": 34,
+  "label": "KIM_2MHz_bios16_run1",
+  "started": "2026-11-10T16:18:24.352Z",
+  "finished": "2026-11-10T16:23:17.600Z"
+}

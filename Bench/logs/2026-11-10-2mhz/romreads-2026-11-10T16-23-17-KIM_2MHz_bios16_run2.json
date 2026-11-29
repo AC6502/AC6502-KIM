@@ -1,0 +1,116 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 53,
+  "pages": {
+    "F1": 8,
+    "F3": 45
+  },
+  "progress": [
+    [
+      128,
+      7
+    ],
+    [
+      256,
+      11
+    ],
+    [
+      384,
+      18
+    ],
+    [
+      512,
+      23
+    ],
+    [
+      640,
+      24
+    ],
+    [
+      768,
+      25
+    ],
+    [
+      896,
+      27
+    ],
+    [
+      1024,
+      29
+    ],
+    [
+      1152,
+      29
+    ],
+    [
+      1280,
+      32
+    ],
+    [
+      1408,
+      35
+    ],
+    [
+      1536,
+      39
+    ],
+    [
+      1664,
+      40
+    ],
+    [
+      1792,
+      41
+    ],
+    [
+      1920,
+      48
+    ],
+    [
+      2048,
+      53
+    ]
+  ],
+  "records": 53,
+  "kinds": {
+    "ldaReadFlipped": 1,
+    "ldaReadFF": 0,
+    "ldaReadOther": 28,
+    "cmpWasWrong": 24
+  },
+  "others": [
+    "F33A: read 34, true 20, A13-flipped 01",
+    "F393: read A0, true 31, A13-flipped 86",
+    "F39C: read 24, true 85, A13-flipped D1",
+    "F321: read F7, true 22, A13-flipped 85",
+    "F1C4: read 90, true A9, A13-flipped 7A",
+    "F3C6: read A0, true FA, A13-flipped 66",
+    "F360: read 38, true 8D, A13-flipped CD",
+    "F164: read 32, true 03, A13-flipped 08",
+    "F37A: read F6, true A5, A13-flipped B1",
+    "F348: read 68, true 03, A13-flipped 66",
+    "F3B8: read 2C, true 4A, A13-flipped 01",
+    "F326: read F0, true F4, A13-flipped 68",
+    "F3C7: read 02, true 60, A13-flipped C8",
+    "F124: read 24, true AE, A13-flipped A2",
+    "F359: read 04, true 8D, A13-flipped AD",
+    "F32F: read 09, true 20, A13-flipped 01",
+    "F3C7: read 02, true 60, A13-flipped C8",
+    "F390: read 24, true A5, A13-flipped F0",
+    "F3C8: read B1, true FA, A13-flipped C8",
+    "F387: read 4C, true 24, A13-flipped B0",
+    "F16E: read F0, true 08, A13-flipped B0",
+    "F382: read D9, true 80, A13-flipped 0C",
+    "F302: read 90, true DD, A13-flipped 0D",
+    "F3A5: read 43, true F0, A13-flipped D1",
+    "F1C4: read 90, true A9, A13-flipped 7A",
+    "F3F0: read 20, true 03, A13-flipped 4C",
+    "F132: read 03, true 48, A13-flipped 4C",
+    "F396: read B1, true 03, A13-flipped FA"
+  ],
+  "recordsDisagreeingWithBiosBin": 53,
+  "label": "KIM_2MHz_bios16_run2",
+  "started": "2026-11-10T16:23:17.713Z",
+  "finished": "2026-11-10T16:28:11.294Z"
+}

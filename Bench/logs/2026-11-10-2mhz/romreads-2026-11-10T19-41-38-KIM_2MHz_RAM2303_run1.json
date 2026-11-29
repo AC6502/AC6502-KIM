@@ -1,0 +1,91 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 10,
+  "pages": {
+    "E5": 10
+  },
+  "progress": [
+    [
+      128,
+      0
+    ],
+    [
+      256,
+      0
+    ],
+    [
+      384,
+      1
+    ],
+    [
+      512,
+      1
+    ],
+    [
+      640,
+      2
+    ],
+    [
+      768,
+      3
+    ],
+    [
+      896,
+      4
+    ],
+    [
+      1024,
+      6
+    ],
+    [
+      1152,
+      6
+    ],
+    [
+      1280,
+      8
+    ],
+    [
+      1408,
+      8
+    ],
+    [
+      1536,
+      8
+    ],
+    [
+      1664,
+      9
+    ],
+    [
+      1792,
+      10
+    ],
+    [
+      1920,
+      10
+    ],
+    [
+      2048,
+      10
+    ]
+  ],
+  "records": 10,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 4,
+    "cmpWasWrong": 6
+  },
+  "others": [
+    "E590: read 39, true F0, A13-flipped C7",
+    "E5A1: read FB, true 85, A13-flipped A5",
+    "E549: read 91, true 52, A13-flipped 6F",
+    "E522: read 01, true 25, A13-flipped 80"
+  ],
+  "recordsDisagreeingWithBiosBin": 10,
+  "label": "KIM_2MHz_RAM2303_run1",
+  "started": "2026-11-10T19:41:38.194Z",
+  "finished": "2026-11-10T19:46:31.278Z"
+}

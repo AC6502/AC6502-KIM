@@ -1,0 +1,121 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  20:09:22  RUN
+  20:09:23  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  20:09:40  P 0080 0000
+  20:09:58  P 0100 0000
+  20:10:16  P 0180 0000
+  20:10:34  P 0200 0000
+  20:10:52  P 0280 0000
+  20:11:10  P 0300 0000
+  20:11:28  P 0380 0000
+  20:11:46  P 0400 0000
+  20:12:04  P 0480 0000
+  20:12:22  P 0500 0000
+  20:12:40  P 0580 0000
+  20:12:57  P 0600 0000
+  20:13:15  P 0680 0000
+  20:13:33  P 0700 0001
+  20:13:51  P 0780 0002
+  20:14:09  P 0800 0002
+  20:14:09  C F2 0001
+  20:14:09  C F3 0001
+  20:14:09  R F2 B1 E6 FA 64
+  20:14:09  R F3 CA 39 39 91
+  20:14:09  T 0002
+  20:14:09  !
+  20:14:09  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 2,
+  "pages": {
+    "F2": 1,
+    "F3": 1
+  },
+  "progress": [
+    [
+      128,
+      0
+    ],
+    [
+      256,
+      0
+    ],
+    [
+      384,
+      0
+    ],
+    [
+      512,
+      0
+    ],
+    [
+      640,
+      0
+    ],
+    [
+      768,
+      0
+    ],
+    [
+      896,
+      0
+    ],
+    [
+      1024,
+      0
+    ],
+    [
+      1152,
+      0
+    ],
+    [
+      1280,
+      0
+    ],
+    [
+      1408,
+      0
+    ],
+    [
+      1536,
+      0
+    ],
+    [
+      1664,
+      0
+    ],
+    [
+      1792,
+      1
+    ],
+    [
+      1920,
+      2
+    ],
+    [
+      2048,
+      2
+    ]
+  ],
+  "records": 2,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 1,
+    "cmpWasWrong": 1
+  },
+  "others": [
+    "F2B1: read E6, true FA, A13-flipped 64"
+  ],
+  "recordsDisagreeingWithBiosBin": 2,
+  "label": "KIM_2MHz_RAM2039_close1",
+  "started": "2026-11-10T20:09:16.685Z",
+  "finished": "2026-11-10T20:14:09.751Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T20-09-16-KIM_2MHz_RAM2039_close1.txt and .json

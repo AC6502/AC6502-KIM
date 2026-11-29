@@ -1,0 +1,181 @@
+romreads.prg: 2685 bytes
+LOAD over XMODEM ...
+  block 4/21  block 8/21  block 12/21  block 16/21  block 20/21  block 21/21
+RUN; waiting for the program
+  16:28:17  RUN
+  16:28:17  CART-READS STEP 1: ROM (ZP),Y READ-TWICE, PAGES C0-FF
+  16:28:35  P 0080 0003
+  16:28:53  P 0100 0004
+  16:29:11  P 0180 0007
+  16:29:29  P 0200 000A
+  16:29:47  P 0280 000D
+  16:30:05  P 0300 000D
+  16:30:23  P 0380 0011
+  16:30:41  P 0400 0013
+  16:30:58  P 0480 0017
+  16:31:16  P 0500 0018
+  16:31:34  P 0580 0019
+  16:31:52  P 0600 0019
+  16:32:10  P 0680 001E
+  16:32:28  P 0700 0023
+  16:32:46  P 0780 0028
+  16:33:04  P 0800 002A
+  16:33:04  C F1 0005
+  16:33:04  C F3 0025
+  16:33:04  R F3 1B FB B9 7B
+  16:33:04  R F3 C9 4C 4C C8
+  16:33:04  R F3 10 18 18 A5
+  16:33:04  R F1 14 20 20 11
+  16:33:04  R F3 D1 F0 F0 63
+  16:33:04  R F3 D0 FB FB 24
+  16:33:04  R F3 52 68 24 29
+  16:33:04  R F3 79 0A 0A C8
+  16:33:04  R F3 13 20 85 A0
+  16:33:04  R F3 68 D0 D0 F0
+  16:33:04  R F3 19 20 85 48
+  16:33:04  R F3 6F A0 EE C5
+  16:33:04  R F3 E6 20 08 86
+  16:33:04  R F3 3B CA CA C8
+  16:33:04  R F3 2B 04 04 01
+  16:33:04  R F1 AC 35 35 90
+  16:33:04  R F3 BB 2E 2E A5
+  16:33:04  R F3 96 B1 03 FA
+  16:33:04  R F3 22 A5 F0 7B
+  16:33:04  R F3 C9 2E 4C C8
+  16:33:04  R F3 66 65 29 63
+  16:33:04  R F1 98 C9 C9 CB
+  16:33:04  R F3 0B E6 E6 A5
+  16:33:04  R F3 9D 27 27 0C
+  16:33:04  R F3 9B 03 03 04
+  16:33:04  R F3 EA 59 A5 A4
+  16:33:04  R F3 D4 20 00 68
+  16:33:04  R F3 6F EE EE C5
+  16:33:04  R F3 D8 F5 F5 AA
+  16:33:04  R F3 A8 9B 20 D2
+  16:33:04  R F1 7B 45 45 80
+  16:33:04  R F3 22 A5 F0 7B
+  16:33:04  R F3 F8 60 60 3F
+  16:33:04  R F3 81 25 25 B1
+  16:33:04  R F3 EF 28 8E 03
+  16:33:04  R F3 A3 2E 4C 4C
+  16:33:04  R F3 34 20 AB 02
+  16:33:04  R F3 17 68 69 A5
+  16:33:04  R F3 8B 23 25 D1
+  16:33:04  R F3 A6 FB 10 20
+  16:33:04  R F3 DA 6D 6D 69
+  16:33:04  R F1 8A 20 C9 30
+  16:33:04  T 002A
+  16:33:04  !
+  16:33:04  OK
+
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 42,
+  "pages": {
+    "F1": 5,
+    "F3": 37
+  },
+  "progress": [
+    [
+      128,
+      3
+    ],
+    [
+      256,
+      4
+    ],
+    [
+      384,
+      7
+    ],
+    [
+      512,
+      10
+    ],
+    [
+      640,
+      13
+    ],
+    [
+      768,
+      13
+    ],
+    [
+      896,
+      17
+    ],
+    [
+      1024,
+      19
+    ],
+    [
+      1152,
+      23
+    ],
+    [
+      1280,
+      24
+    ],
+    [
+      1408,
+      25
+    ],
+    [
+      1536,
+      25
+    ],
+    [
+      1664,
+      30
+    ],
+    [
+      1792,
+      35
+    ],
+    [
+      1920,
+      40
+    ],
+    [
+      2048,
+      42
+    ]
+  ],
+  "records": 42,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 21,
+    "cmpWasWrong": 21
+  },
+  "others": [
+    "F31B: read FB, true B9, A13-flipped 7B",
+    "F352: read 68, true 24, A13-flipped 29",
+    "F313: read 20, true 85, A13-flipped A0",
+    "F319: read 20, true 85, A13-flipped 48",
+    "F36F: read A0, true EE, A13-flipped C5",
+    "F3E6: read 20, true 08, A13-flipped 86",
+    "F396: read B1, true 03, A13-flipped FA",
+    "F322: read A5, true F0, A13-flipped 7B",
+    "F3C9: read 2E, true 4C, A13-flipped C8",
+    "F366: read 65, true 29, A13-flipped 63",
+    "F3EA: read 59, true A5, A13-flipped A4",
+    "F3D4: read 20, true 00, A13-flipped 68",
+    "F3A8: read 9B, true 20, A13-flipped D2",
+    "F322: read A5, true F0, A13-flipped 7B",
+    "F3EF: read 28, true 8E, A13-flipped 03",
+    "F3A3: read 2E, true 4C, A13-flipped 4C",
+    "F334: read 20, true AB, A13-flipped 02",
+    "F317: read 68, true 69, A13-flipped A5",
+    "F38B: read 23, true 25, A13-flipped D1",
+    "F3A6: read FB, true 10, A13-flipped 20",
+    "F18A: read 20, true C9, A13-flipped 30"
+  ],
+  "recordsDisagreeingWithBiosBin": 42,
+  "label": "KIM_2MHz_bios16_run3",
+  "started": "2026-11-10T16:28:11.407Z",
+  "finished": "2026-11-10T16:33:04.844Z"
+}
+
+saved /Users/acwright/Desktop/6502-WORKING/cart-reads/logs/romreads-2026-11-10T16-28-11-KIM_2MHz_bios16_run3.txt and .json
