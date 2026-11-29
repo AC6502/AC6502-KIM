@@ -19,8 +19,7 @@
       "openings": [
        {"refs": ["U13"], "kind": "lcd", "why": "the LCD"},
        {"refs": ["J6"], "kind": "access", "why": "the breadboard headers, for jumper wires"},
-       {"block": {"name": "breadboards", "at": [8, 100.85], "size": [165, 108]}, "kind": "window", "why": "the two breadboards"},
-       {"lever": {"ref": "U3", "above": 16, "length": 20, "towards": "back"}, "kind": "tall", "margin": 2.0, "why": "the ZIF socket's lever, which swings down towards the back to lock the chip: 20 mm from the centre of its knob, with 2 mm round it for fingers, pliers or tweezers (owner)"}
+       {"block": {"name": "breadboards", "at": [8, 100.85], "size": [165, 108]}, "kind": "window", "why": "the two breadboards"}
       ],
       "holes": [{"ref": "VR1", "d": 5.5, "why": "the LCD's contrast trimmer"}]},
      "_breadboards": "Two BusBoard BB830s snapped together: 165 × 108 mm (each 54 mm deep), and 9.5 mm tall with the double-sided tape that holds them down, so they stay under the top; measured by the owner with a caliper (2026-11-07, CAD.md C6a). The top's window is for reaching them. They sit 8 mm from the board's left edge, centred front to back on the line between the two breadboards that the Rev 1.0 silkscreen draws, 154.85 mm from the board's back edge (owner, 2026-11-07). Rev 1.1's silkscreen and BREADBOARDS keep-out area are drawn at this size and place.",
