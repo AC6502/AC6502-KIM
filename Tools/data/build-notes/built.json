@@ -1,0 +1,138 @@
+{
+ "rev10": {
+  "calls": [
+   {
+    "args": [
+     [
+      "KIM",
+      "KIM Board",
+      "1.0"
+     ]
+    ],
+    "fn": "labels",
+    "sha1": "022a2bbde79de2c58435e6768eb1089207c3f9fc"
+   },
+   {
+    "args": [
+     [
+      "KIM",
+      "Keypad Card",
+      "1.0"
+     ],
+     [
+      "KIM",
+      "Keypad Helper",
+      "1.0"
+     ],
+     [
+      "KIM",
+      "Keypad LCD Helper",
+      "1.0"
+     ]
+    ],
+    "fn": "labels",
+    "sha1": "652398de3b1c02cc164090a8a7c33494ae0a448b"
+   },
+   {
+    "args": [
+     [
+      "KIM",
+      "KIM Board",
+      "1.0"
+     ],
+     [
+      "KIM",
+      "Keypad Card",
+      "1.0"
+     ],
+     [
+      "KIM",
+      "Keypad Helper",
+      "1.0"
+     ],
+     [
+      "KIM",
+      "Keypad LCD Helper",
+      "1.0"
+     ]
+    ],
+    "fn": "jumpers",
+    "sha1": "db874889801345de82a5ae26ff3f24cd33c2ed8d"
+   }
+  ],
+  "pages": 4,
+  "pdf": "Docs/Build Guide/Rev 1.0/KIM Build Guide.pdf",
+  "read": [
+   "6502-KIM/CAD/Images/KIM Board/Rev 1.0/Front.png"
+  ],
+  "sha1": "caa66a9c52f064fa3c7b8bb55889af0885266d14"
+ },
+ "rev11": {
+  "calls": [
+   {
+    "args": [
+     [
+      "KIM",
+      "KIM Board",
+      "1.1"
+     ]
+    ],
+    "fn": "labels",
+    "sha1": "3b197e839d48f1b789480f80f8effed283f3c2e6"
+   },
+   {
+    "args": [
+     [
+      "KIM",
+      "Keypad Card",
+      "1.1"
+     ],
+     [
+      "KIM",
+      "Keypad Helper",
+      "1.1"
+     ],
+     [
+      "KIM",
+      "Keypad LCD Helper",
+      "1.1"
+     ]
+    ],
+    "fn": "labels",
+    "sha1": "ea8bfc85abf79ae7b40e87ecd78c1181f0b6a898"
+   },
+   {
+    "args": [
+     [
+      "KIM",
+      "KIM Board",
+      "1.1"
+     ],
+     [
+      "KIM",
+      "Keypad Card",
+      "1.1"
+     ],
+     [
+      "KIM",
+      "Keypad Helper",
+      "1.1"
+     ],
+     [
+      "KIM",
+      "Keypad LCD Helper",
+      "1.1"
+     ]
+    ],
+    "fn": "jumpers",
+    "sha1": "8eb7643af45d95571fb65ee8e9acccc57e5a33f6"
+   }
+  ],
+  "pages": 4,
+  "pdf": "Docs/Build Guide/Rev 1.1/KIM Build Guide.pdf",
+  "read": [
+   "6502-KIM/CAD/Images/KIM Board/Rev 1.1/Front.png"
+  ],
+  "sha1": "27de09167678f60d993a3cd53f27814049afd763"
+ }
+}

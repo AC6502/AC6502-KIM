@@ -47,6 +47,8 @@ How to build each board, where it needs more than its parts list.
 
 <!-- Build notes: hand-written. Tools/bom/gen_bom.py keeps everything between these two markers. -->
 
+**Build guides:** each revision of the KIM has a printed guide for the whole computer, in `Docs/Build Guide/`: the [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) and the [KIM Rev 1.1 Build Guide](Docs/Build%20Guide/Rev%201.1/KIM%20Build%20Guide.pdf). Each follows these notes, step by step, with figures, the jumpers, the meter checks and the first power-on.
+
 **KIM Board**
 
 The keycaps are clear, with a separate cap, so a printed legend sits inside each one. [`CAD/Keycaps/KIM Keycaps.pdf`](./CAD/Keycaps/KIM%20Keycaps.pdf) is the sheet to print.
@@ -55,7 +57,7 @@ The base plate, the screws, the standoffs and the feet are in the [plate mountin
 
 U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [6502-BIOS](https://github.com/acwright/6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
 
-**Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. No KIM Board has been built yet, so anything the first build finds goes into this note. Rev 1.1's changes:
+**Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. No KIM Board has been built yet, so anything the first build finds goes into this note. Rev 1.1's changes: The [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) has D5's link as change 1, with a figure.
 - **D5: fit a wire link in its place,** from one pad to the other, not a 1N5819. The diode dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. On a board already built with the diode, remove it and fit the link. Use a centre-positive 5 V supply: nothing on the board protects it from a reversed one.
 - **U2: fit the Hitachi HM62256LP-70 the parts list orders,** from Jameco, where the silkscreen says `AS6C62256` (see [Known issues](#known-issues)). Rev 1.1's silkscreen names the Hitachi.
 - **The ACIA's crystal jumpers can't be added.** Rev 1.1's R24, C27, JP2 and JP3 let an R65C51P or a W65C51 run; a Rev 1.0 has no pads for them, so fit the R6551AP, which needs none.
@@ -67,7 +69,7 @@ U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [6502
 
 **Keypad Helper**
 
-**Building a Rev 1.0:** fit U1 and U2 in sockets, as Rev 1.1 does: an 18-pin and a 14-pin, both 0.3 in, the ones in Rev 1.1's parts list. They fit Rev 1.0's holes; Rev 1.1 only adds their outline to the silkscreen. Rev 1.1's other changes need nothing on a built board: fit the 5 mm pitch capacitors in Rev 1.0's parts list, and use Rev 1.0's own top, whose key windows are cut for its keys. Rev 1.0's silkscreen numbers the keys 0–23, where Rev 1.1's names them as the KIM Board's keypad does. The keys and the codes they send are the same, so the KIM's keycap sheet, [`CAD/Keycaps/KIM Keycaps.pdf`](./CAD/Keycaps/KIM%20Keycaps.pdf), labels a Rev 1.0 too.
+**Building a Rev 1.0:** fit U1 and U2 in sockets, as Rev 1.1 does: an 18-pin and a 14-pin, both 0.3 in, the ones in Rev 1.1's parts list. They fit Rev 1.0's holes; Rev 1.1 only adds their outline to the silkscreen. Rev 1.1's other changes need nothing on a built board: fit the 5 mm pitch capacitors in Rev 1.0's parts list, and use Rev 1.0's own top, whose key windows are cut for its keys. Rev 1.0's silkscreen numbers the keys 0–23, where Rev 1.1's names them as the KIM Board's keypad does. The keys and the codes they send are the same, so the KIM's keycap sheet, [`CAD/Keycaps/KIM Keycaps.pdf`](./CAD/Keycaps/KIM%20Keycaps.pdf), labels a Rev 1.0 too. It is change 2 in the [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf).
 
 **Keypad LCD Helper**
 
