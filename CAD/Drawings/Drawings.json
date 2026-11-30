@@ -4,11 +4,23 @@
   "approved": "2026-11-29"
  },
  "tops": {
-  "KIM Board/Rev 1.0": {},
-  "Keypad LCD Helper/Rev 1.1": {},
-  "Keypad Helper/Rev 1.1": {},
-  "Keypad LCD Helper/Rev 1.0": {},
-  "KIM Board/Rev 1.1": {},
-  "Keypad Helper/Rev 1.0": {}
+  "KIM Board/Rev 1.0": {
+   "approved": "2026-11-29"
+  },
+  "Keypad LCD Helper/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Keypad Helper/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Keypad LCD Helper/Rev 1.0": {
+   "approved": "2026-11-29"
+  },
+  "KIM Board/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Keypad Helper/Rev 1.0": {
+   "approved": "2026-11-29"
+  }
  }
 }
