@@ -22,5 +22,8 @@
   "Keypad Helper/Rev 1.0": {
    "approved": "2026-11-29"
   }
+ },
+ "parts": {
+  "Keypad Jig": {}
  }
 }
