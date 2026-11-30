@@ -5,7 +5,7 @@
  "KIM|Keypad Card|1.1": "0311ba75f392bf029e43e3e013302bbc6f91fefd",
  "KIM|Keypad Helper|1.0": "3d77af2b370d86e65e976809ec5387227bc21d3e",
  "KIM|Keypad Helper|1.1": "502747d36a183f2688088747f03e0988b54535e9",
- "KIM|Keypad LCD Helper|1.0": "5c6d9d4b3c7b5e4b9ba6db7a2cd5a6c1285dcde8",
+ "KIM|Keypad LCD Helper|1.0": "6982f31a497626aee4e33693719b2c3d8d8026cb",
  "KIM|Keypad LCD Helper|1.1": "ad0e6c3adb9702a1c8916fd8c7ead43c57735651",
  "_about": "What each revision's PCB looked like when its images were rendered. Tools/board-images/render.py writes it, and derived-check.py compares."
 }
