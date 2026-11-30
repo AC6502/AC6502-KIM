@@ -71,9 +71,6 @@
  },
  "printed_parts": [
   {"name": "Corner", "holes": "corners", "builds": ["KIM Board", "Four-board build"], "note": "Corners fit both builds."},
-  {"name": "Hanger", "optional": true, "holes": [[135, 25], [165, 25]], "builds": ["KIM Board", "Four-board build"],
-   "outline": {"at": [130, 20], "size": [40, 10]},
-   "note": "Optional on both builds, for hanging the computer on a wall. The Hanger goes on the back of the plate and the Hanger Retainer on top."},
   {"name": "Cable Bridge", "holes": [[196, 33.5], [196, 106.5]], "builds": ["Four-board build"],
    "outline": {"at": [190, 27.5], "size": [12, 85]},
    "note": "Only for the four-board build. Standoffs at S1 and S2 would block the 40-pin BUS ribbon cable, which runs under the boards from the Backplane Helper to the Breadboard Helper, so those two board holes screw to the bridge instead. The bridge goes on top of the plate and the Cable Bridge Retainer on the back."}
