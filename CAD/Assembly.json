@@ -54,10 +54,7 @@
  "alternatives": [
   {"board": "Keypad LCD Helper", "rev": "1.0", "in_place_of": "Keypad LCD Helper", "at": [189.75, 10.32],
    "_at": "Rev 1.0's outline is 100.26 × 64.69 and sits a little off its holes, which are in the same place as Rev 1.1's: its back-left corner is 0.25 mm left of Rev 1.1's and 0.32 mm behind.",
-   "top": {"generated": true, "draft": true, "openings": [{"refs": ["U2"], "kind": "lcd", "why": "the LCD"},
-                                                {"refs": ["J1"], "kind": "tall", "outline": [8.89, 22.86], "why": "PORT A: Rev 1.0 has a 2×6 pin header's 3D model where the box header for the ribbon cable goes, so its opening is the box header's (the family's 6502 GPIO Connector model), as Rev 1.1 has it (owner)"},
-                                                {"refs": ["J2"], "kind": "tall", "outline": [8.89, 22.86], "why": "PORT B: Rev 1.0 has a 2×6 pin header's 3D model where the box header for the ribbon cable goes, so its opening is the box header's (the family's 6502 GPIO Connector model), as Rev 1.1 has it (owner)"},
-                                                {"refs": ["J3"], "kind": "tall", "outline": [8.89, 22.86], "why": "the Keypad Helper's connector: Rev 1.0 has a 2×6 pin header's 3D model where the box header for the ribbon cable goes, so its opening is the box header's (the family's 6502 GPIO Connector model), as Rev 1.1 has it (owner)"}],
+   "top": {"generated": true, "draft": true, "openings": [{"refs": ["U2"], "kind": "lcd", "why": "the LCD"}],
            "holes": [{"ref": "VR1", "d": 5.5, "why": "the LCD's contrast trimmer"}]}}
  ],
  "positions": {
