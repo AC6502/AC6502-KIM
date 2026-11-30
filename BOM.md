@@ -51,7 +51,7 @@ How to build each board, where it needs more than its parts list.
 
 **KIM Board**
 
-The keycaps are clear, with a separate cap, so a printed legend sits inside each one. [`CAD/Keycaps/KIM Keycaps.pdf`](./CAD/Keycaps/KIM%20Keycaps.pdf) is the sheet to print.
+The keycaps are clear, with a separate cap, so a printed legend sits inside each one. [`CAD/Parts/Keycaps/KIM Keycaps.pdf`](./CAD/Parts/Keycaps/KIM%20Keycaps.pdf) is the sheet to print, at 100%.
 
 The base plate, the screws, the standoffs and the feet are in the [plate mounting drawing](./CAD/Bases/Plate%20Mounting%20Drawing.png).
 

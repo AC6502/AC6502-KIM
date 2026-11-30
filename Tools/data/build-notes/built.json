@@ -65,7 +65,7 @@
   "read": [
    "6502-KIM/CAD/Images/KIM Board/Rev 1.0/Front.png"
   ],
-  "sha1": "caa66a9c52f064fa3c7b8bb55889af0885266d14"
+  "sha1": "e6cd43e0c5cf316d15f1d0be9f1e631d2d820e6c"
  },
  "rev11": {
   "calls": [
@@ -133,6 +133,6 @@
   "read": [
    "6502-KIM/CAD/Images/KIM Board/Rev 1.1/Front.png"
   ],
-  "sha1": "27de09167678f60d993a3cd53f27814049afd763"
+  "sha1": "5ead170febc5d0826b93b393f9b04cd834c47b01"
  }
 }

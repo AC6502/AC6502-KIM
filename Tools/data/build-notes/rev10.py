@@ -21,7 +21,7 @@ PARTS = [
     ['X1', '1 MHz DIP-14 oscillator', 'The KIM\'s clock. A faster can is at the builder\'s risk.'],
     ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female standoffs with a washer on each: the plate mounting drawing has the hardware.'],
     ['VR1', '10 kΩ trimmer', 'The LCD\'s contrast. R19 beside it is not fitted: it is only for a larger trimmer.'],
-    ['The keys', '24 Cherry MX switches, clear keycaps', 'Print the legends from <code>CAD/Keycaps/KIM Keycaps.pdf</code> and fit one inside each cap.'],
+    ['The keys', '24 Cherry MX switches, clear keycaps', 'Print the legends from <code>CAD/Parts/Keycaps/KIM Keycaps.pdf</code> and fit one inside each cap.'],
 ]
 
 
@@ -41,7 +41,7 @@ def pages(G):
     p3 = f'''
 <h2>The parts that matter</h2>
 {table(["Where", "Fit", "Why"], PARTS, ["86pt", "150pt", None])}
-<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Bases/Plate Mounting Drawing</code>.</p>
+<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Drawings/Plate Mounting Drawing</code>.</p>
 {h2(1, "KIM Board: a wire link in place of D5")}
 <p>D5 is a 1N5819 between the barrel jack and the power switch in Rev 1.0's files. It dropped <code>VCC</code> to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. Fit a wire link from one of its pads to the other instead: a clipped resistor leg does. On a board already built with the diode, remove it and fit the link.</p>
 <div class="side" style="grid-template-columns:3.2in 1fr">
