@@ -24,6 +24,8 @@
   }
  },
  "parts": {
-  "Keypad Jig": {}
+  "Keypad Jig": {
+   "approved": "2026-12-01"
+  }
  }
 }
