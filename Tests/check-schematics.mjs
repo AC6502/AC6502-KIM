@@ -152,8 +152,8 @@ const kids = (node, key) => node.filter(c => Array.isArray(c) && c[0] === key)
 const kid = (node, key) => kids(node, key)[0]
 
 function netlist(cli, sch, dir) {
-  const out = join(dir, 'kim.net')
-  execFileSync(cli, ['sch', 'export', 'netlist', '--format', 'kicadsexpr', '-o', out, sch], { stdio: 'ignore' })
+  // the netlist forge's shared KiCad exports made (Tools/forge/kicad.py), once for this schematic's content
+  const out = execFileSync('python3', [join(ROOT, 'Tools', 'forge', 'kicad.py'), 'netlist', sch], { encoding: 'utf8' }).trim()
   const root = sexpr(readFileSync(out, 'utf8'))
   const comps = new Map()
   for (const c of kids(kid(root, 'components'), 'comp')) comps.set(kid(c, 'ref')[1], kid(c, 'value')[1])
