@@ -16,7 +16,7 @@
    "phrase": "the KIM Board",
    "boards": [
     {"board": "KIM Board", "rev": "1.0", "at": [10, 10], "rot": 0,
-     "_breadboards": "Two BusBoard BB830s snapped together: 165 × 108 mm (each 54 mm deep), and 9.5 mm tall with the double-sided tape that holds them down, so they stay under the top; measured by the owner with a caliper (2026-11-07, CAD.md C6a). The top's window is for reaching them. They sit 8 mm from the board's left edge, centred front to back on the line between the two breadboards that the Rev 1.0 silkscreen draws, 154.85 mm from the board's back edge (owner, 2026-11-07). Rev 1.1's silkscreen and BREADBOARDS keep-out area are drawn at this size and place.",
+     "_breadboards": "Two BusBoard BB830s snapped together: 165 × 108 mm (each 54 mm deep), and 9.5 mm tall with the double-sided tape that holds them down, so they stay under the top; measured by the owner with a caliper (2026-11-07). The top's window is for reaching them. They sit 8 mm from the board's left edge, centred front to back on the line between the two breadboards that the Rev 1.0 silkscreen draws, 154.85 mm from the board's back edge (owner, 2026-11-07). Rev 1.1's silkscreen and BREADBOARDS keep-out area are drawn at this size and place.",
      "label": [100, 62],
      "features": [
       {"label": "LCD", "refs": ["U13"]},

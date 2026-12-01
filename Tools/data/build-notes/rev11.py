@@ -1,6 +1,6 @@
 """The KIM Rev 1.1 build guide: the KIM Board Rev 1.1, and the KIM boards of the four-board build at Rev 1.1. Rev 1.1
 needs no hand work, so the guide gives the parts that matter, the jumpers, the programmed parts, the meter check and
-the first power-on. Tools/build-notes/make.py builds it into Docs/Build Guide/Rev 1.1/KIM Build Guide.pdf."""
+the first power-on. Tools/build-notes/guides.py builds it into Docs/Build Guide/Rev 1.1/KIM Build Guide.pdf."""
 from guide import *  # noqa: F401,F403
 from _kim_common import boards_page, power_on_page
 

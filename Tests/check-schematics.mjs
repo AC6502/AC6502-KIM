@@ -376,7 +376,7 @@ function checkClock(net) {
 const pullUps = (board, n, vcc) => [...board.comps].filter(([ref]) => /^R\d+$/.test(ref) &&
   ((board.net(ref, 1) === n && board.net(ref, 2) === vcc) || (board.net(ref, 2) === n && board.net(ref, 1) === vcc)))
 
-// One 10 k pull-up on each shared line, on this board (PLAN.md P1.1); SOB tied to VCC, as the
+// One 10 k pull-up on each shared line, on this board; SOB tied to VCC, as the
 // W65C02S datasheet asks of an unused input-only pin; and RESB pulled low only by the reset
 // transistor, or by whatever is in the slot or wired on the breadboards.
 function checkSharedLines(net) {

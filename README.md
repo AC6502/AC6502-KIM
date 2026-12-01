@@ -422,7 +422,7 @@ None of this repository's boards has an off-board header at its newest revision.
 - **[KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf)**: the KIM Board Rev 1.0, and the KIM boards of the four-board build at Rev 1.0, with the two changes they take: the KIM Board's wire link for D5 and the Keypad Helper's sockets. Then the jumpers, the programmed parts, the meter checks and the first power-on.
 - **[KIM Rev 1.1 Build Guide](Docs/Build%20Guide/Rev%201.1/KIM%20Build%20Guide.pdf)**: the KIM Board Rev 1.1, and the four-board build's KIM boards at Rev 1.1. Rev 1.1 needs no hand work, and the guide says so: it gives the parts that matter, the jumpers, the programmed parts, the meter check and the first power-on.
 
-`Tools/build-notes/make.py` builds both from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
+`Tools/forge/forge build` builds both (with `Tools/build-notes/`) from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
 
 ## Bench
 

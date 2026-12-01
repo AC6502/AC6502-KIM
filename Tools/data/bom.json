@@ -1,0 +1,148 @@
+{
+ "_about": "Each board revision's parts-list data the KiCad files can't hold (bom/apply.py, bom/gen_bom.py): fit, a reference's catalogue part where the build notes fit something else; dnp, a reference's Value when it's not fitted; extra, rows not on the board (shunts come from jumpers.json); skip, references left out; note, a line under its table; strip, header pins cut from a strip a footprint doesn't count; notes, a line on one reference's row; issues, a known issue on one reference; board_issue, one on the whole revision; silk_says, what the parts list says the silk prints, where the silk alone doesn't tell.",
+ "KIM|KIM Board|1.0": {
+  "extra": [
+   {
+    "part": "Female header 1×20, 2.54 mm",
+    "digikey": "S7018-ND",
+    "mouser": "",
+    "qty": 2,
+    "refs": "J6",
+    "other": ""
+   },
+   {
+    "part": "Female header 1×10, 2.54 mm",
+    "digikey": "S7008-ND",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J6",
+    "other": ""
+   },
+   {
+    "part": "Shunt, 2.54 mm",
+    "digikey": "S9337-ND",
+    "mouser": "",
+    "qty": 2,
+    "refs": "J1, J3",
+    "other": ""
+   },
+   {
+    "part": "Female header 1×16, 2.54 mm",
+    "digikey": "S7014-ND",
+    "mouser": "",
+    "qty": 1,
+    "refs": "U13",
+    "other": ""
+   },
+   {
+    "part": "BusBoard BB830 breadboard",
+    "digikey": "4526-BB830-ND",
+    "mouser": "854-BB830",
+    "qty": 2,
+    "refs": "The breadboards",
+    "other": ""
+   },
+   {
+    "part": "Clear two-piece keycap for Cherry MX switches",
+    "digikey": "",
+    "mouser": "",
+    "qty": 24,
+    "refs": "SW1–SW24",
+    "other": "https://www.amazon.com/dp/B0G2WJBLBC"
+   },
+   {
+    "part": "5 V DC power supply, centre positive",
+    "digikey": "",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J7",
+    "other": ""
+   },
+   {
+    "part": "Straight-through DB-9 serial cable",
+    "digikey": "",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J2",
+    "other": ""
+   }
+  ],
+  "note": "J6 is one footprint, built from three strips of header. U13 also takes a 1×16 pin header, cut from the strip above.",
+  "strip": 16
+ },
+ "KIM|KIM Board|1.1": {
+  "extra": [
+   {
+    "part": "Female header 1×20, 2.54 mm",
+    "digikey": "S7018-ND",
+    "mouser": "",
+    "qty": 2,
+    "refs": "J6",
+    "other": ""
+   },
+   {
+    "part": "Female header 1×10, 2.54 mm",
+    "digikey": "S7008-ND",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J6",
+    "other": ""
+   },
+   {
+    "part": "Shunt, 2.54 mm",
+    "digikey": "S9337-ND",
+    "mouser": "",
+    "qty": 2,
+    "refs": "J1, J3",
+    "other": ""
+   },
+   {
+    "part": "Female header 1×16, 2.54 mm",
+    "digikey": "S7014-ND",
+    "mouser": "",
+    "qty": 1,
+    "refs": "U13",
+    "other": ""
+   },
+   {
+    "part": "BusBoard BB830 breadboard",
+    "digikey": "4526-BB830-ND",
+    "mouser": "854-BB830",
+    "qty": 2,
+    "refs": "The breadboards",
+    "other": ""
+   },
+   {
+    "part": "Clear two-piece keycap for Cherry MX switches",
+    "digikey": "",
+    "mouser": "",
+    "qty": 24,
+    "refs": "SW1–SW24",
+    "other": "https://www.amazon.com/dp/B0G2WJBLBC"
+   },
+   {
+    "part": "5 V DC power supply, centre positive",
+    "digikey": "",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J7",
+    "other": ""
+   },
+   {
+    "part": "Straight-through DB-9 serial cable",
+    "digikey": "",
+    "mouser": "",
+    "qty": 1,
+    "refs": "J2",
+    "other": ""
+   }
+  ],
+  "note": "J6 is one footprint, built from three strips of header. U13 also takes a 1×16 pin header, cut from the strip above.",
+  "strip": 16
+ },
+ "KIM|Keypad Card|1.0": {
+  "issues": {
+   "U3": "The silk says 65C21; fit the W65C21N listed here."
+  }
+ }
+}

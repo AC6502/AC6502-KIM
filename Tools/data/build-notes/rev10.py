@@ -1,5 +1,5 @@
 """The KIM Rev 1.0 build guide: the KIM Board Rev 1.0, and the KIM boards of the four-board build at Rev 1.0.
-Tools/build-notes/make.py builds it into Docs/Build Guide/Rev 1.0/KIM Build Guide.pdf. The text follows BOM.md's build
+Tools/build-notes/guides.py builds it into Docs/Build Guide/Rev 1.0/KIM Build Guide.pdf. The text follows BOM.md's build
 notes; the figures are drawn from the boards' PCB files."""
 from guide import *  # noqa: F401,F403
 from figs import marked
