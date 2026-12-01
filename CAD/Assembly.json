@@ -1,5 +1,5 @@
 {
- "_about": "How the KIM is put together: which boards, at which revision, where each sits on the plate and which way round, and where the printed parts go. Tools/cad/ reads it, and each top's data file beside the top (CAD/Tops/, CAD/Enclosures/) is the top itself; plate_drawing.approved is the date the owner approved the plate's dimensioned drawing; with the family's standards in Tools/cad/standards.json. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down.",
+ "_about": "How the KIM is put together: which boards, at which revision, where each sits on the plate and which way round, and where the printed parts go. Tools/cad/ reads it, and each top's data file beside the top (CAD/Tops/, CAD/Enclosures/) is the top itself; inputs names the boards from other repositories it places, whose PCBs the plate is made from (forge reads it); plate_drawing.approved is the date the owner approved the plate's dimensioned drawing; with the family's standards in Tools/cad/standards.json. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down.",
  "machine": "KIM",
  "drawing": {
   "title": "KIM base plate: mounting drawing",
@@ -8,6 +8,7 @@
  "plate": {
   "added": [{"at": [16, 224], "note": "Added for the KIM Board. On an older plate, drill this hole by hand through all three layers: Ø3.2 at (16, 224)."}]
  },
+ "inputs": ["COB:Hardware/Backplane Helper/Rev 1.0/Backplane Helper.kicad_pcb", "VCS:Hardware/Main Board/Rev 1.1/Main Board.kicad_pcb"],
  "plate_drawing": {"approved": "2026-11-30"},
  "builds": [
   {
