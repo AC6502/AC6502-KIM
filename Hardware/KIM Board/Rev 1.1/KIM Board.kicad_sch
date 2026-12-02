@@ -35396,7 +35396,7 @@
 			)
 		)
 		(property "Value" "HM62256LP-70"
-			(at 52.07 142.748 0)
+			(at 54.356 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53627,10 +53627,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e825f283-e920-4daa-9283-b3f1f8bbf523")
 		(property "Reference" "U8"
-			(at 214.63 36.83 0)
+			(at 205.994 37.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53640,7 +53639,7 @@
 			)
 		)
 		(property "Value" "W65C21N"
-			(at 214.63 39.37 0)
+			(at 209.804 39.878 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -53878,7 +53877,7 @@
 		(dnp no)
 		(uuid "eb79e86c-e5a1-4674-b9eb-efcbf4f52199")
 		(property "Reference" "U9"
-			(at 276.606 45.212 0)
+			(at 277.368 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
