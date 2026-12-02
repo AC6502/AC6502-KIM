@@ -281,7 +281,7 @@
  "KIM|KIM Board|1.1|SW14": "keyswitch-mx",
  "KIM|KIM Board|1.1|C25": "100nF|disc-p2.5",
  "KIM|KIM Board|1.1|J3": "pinheader-1x03-2.54-vertical",
- "KIM|KIM Board|1.1|U1": "65C02|DIP-40_W15.24mm",
+ "KIM|KIM Board|1.1|U1": "W65C02S|DIP-40_W15.24mm",
  "KIM|KIM Board|1.1|R10": "1k|axial",
  "KIM|KIM Board|1.1|SW1": "keyswitch-mx",
  "KIM|KIM Board|1.1|C20": "100nF|disc-p2.5",

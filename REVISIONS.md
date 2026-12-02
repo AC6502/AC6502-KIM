@@ -64,6 +64,7 @@ What changed in each revision of each board, newest first. The table above has t
 - U5, the 74HC00 that makes the RAM's and ROM's `RB` and `WB` from `PHI2` and `RWB`, and U2's `/OE` (pin 22), on `RB`, are as on Rev 1.0. U2's value is `HM62256LP-70`, the Hitachi the parts list orders for both revisions, where Rev 1.0's silkscreen says `AS6C62256` (owner, 2026-11-28). Rev 1.1 was drawn with a 74HCT00 at U5 (2026-11-11) and with U2's `/OE` on the inverted `RWB`, the one-wire fix (2026-11-23), after an Alliance AS6C62256 misread on the ACE and on today's KIM. Both came out on 2026-11-28 (owner), when the RAM became the Hitachi, which hasn't misread in testing.
 - Adds the ACIA's optional crystal parts, as on the COB Serial Card: `R24` (1M) across XTLI and XTLO through solder jumper `JP2`, and `C27` (22 pF) from XTLI to ground through `JP3`. Both jumpers ship open, for the R6551AP. Close both for a Rockwell R65C51P1 or R65C51P2, whose oscillator won't start on a bare crystal (an R65C51P2 ran clean this way on a Serial Card on 2026-11-11), or for a WDC W65C51.
 - Rev 1.1 stays open until Rev 1.0 has been brought up. Anything the bring-up finds that the board needs is drawn here. From 2026-11-23 to 2026-11-28 Rev 1.1 was to be built in place of Rev 1.0, for the one-wire fix above; with that reversed, Rev 1.0 is built first again (owner, 2026-11-28).
+- The silkscreen and the schematic name U1 `W65C02S`, the WDC part the parts list orders, where Rev 1.0's say `65C02` (2026-12-02).
 
 **Rev 1.0**
 

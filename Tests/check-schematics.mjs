@@ -25,7 +25,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const sheet = rev => join(ROOT, 'Hardware', 'KIM Board', `Rev ${rev}`, 'KIM Board.kicad_sch')
 // Rev 1.1's RAM value names the Hitachi HM62256LP-70 its parts list orders (2026-11-28); Rev 1.0's is as made. Both
 // revisions take the RAM's /OE from RB.
-const REV11 = { ram: 'HM62256LP-70' }
+const REV11 = { cpu: 'W65C02S', ram: 'HM62256LP-70' }
 const CONFIGS = process.argv[2]
   ? [{ name: process.argv[2], board: process.argv[2], values: REV11 }]
   : [{ name: 'KIM Board Rev 1.1', board: sheet('1.1'), values: REV11 }, { name: 'KIM Board Rev 1.0', board: sheet('1.0') }]

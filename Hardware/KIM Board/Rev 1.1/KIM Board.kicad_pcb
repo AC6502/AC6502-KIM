@@ -38023,7 +38023,7 @@
 				)
 			)
 		)
-		(property "Value" "65C02"
+		(property "Value" "W65C02S"
 			(at 7.62 50.59 0)
 			(layer "F.SilkS")
 			(uuid "c875158f-0b94-496c-9fdc-c51ee0949d67")
