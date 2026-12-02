@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486.52 632" width="486.52mm" height="632mm" font-family="Helvetica, Arial, sans-serif"><!-- Made by Tools/forge from CAD/Enclosures/Keypad/Base.json. Edit that, not this file. --><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker></defs><rect width="486.52" height="632" fill="#fff"/><g transform="translate(58 66) scale(2)">
-<path d="M7,0 H97.26 A7,7 0 0,1 104.26,7 V217 A7,7 0 0,1 97.26,224 H7 A7,7 0 0,1 0,217 V7 A7,7 0 0,1 7,0z" fill="#c9d3de" stroke="#16202c" stroke-width="0.225"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 486.52 626.016" width="486.52mm" height="626.016mm" font-family="Helvetica, Arial, sans-serif"><!-- Made by Tools/forge from CAD/Enclosures/Keypad/Base.json. Edit that, not this file. --><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker></defs><rect width="486.52" height="626.016" fill="#fff"/><g transform="translate(58 66) scale(2)">
+<path d="M7,0 H97.26 A7,7 0 0,1 104.26,7 V214.008 A7,7 0 0,1 97.26,221.008 H7 A7,7 0 0,1 0,214.008 V7 A7,7 0 0,1 7,0z" fill="#c9d3de" stroke="#16202c" stroke-width="0.225"/>
 <path d="M7,2 H97.26 A5,5 0 0,1 102.26,7 V62.008 A5,5 0 0,1 97.26,67.008 H7 A5,5 0 0,1 2,62.008 V7 A5,5 0 0,1 7,2z" fill="#eef2f6" stroke="#16202c" stroke-width="0.15"/>
-<path d="M7.25,72 H97.25 A5,5 0 0,1 102.25,77 V217 A5,5 0 0,1 97.25,222 H7.25 A5,5 0 0,1 2.25,217 V77 A5,5 0 0,1 7.25,72z" fill="#eef2f6" stroke="#16202c" stroke-width="0.15"/>
+<path d="M7.25,69.008 H97.25 A5,5 0 0,1 102.25,74.008 V214.008 A5,5 0 0,1 97.25,219.008 H7.25 A5,5 0 0,1 2.25,214.008 V74.008 A5,5 0 0,1 7.25,69.008z" fill="#eef2f6" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="8.25" cy="8" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="96.25" cy="8" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="8.25" cy="61" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="96.25" cy="61" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="8.25" cy="78" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="96.25" cy="78" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="8.25" cy="216" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="96.25" cy="216" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="8.25" cy="75.0084" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="96.25" cy="75.0084" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="8.25" cy="213.008" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="96.25" cy="213.008" r="5" fill="#c9d3de" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="8.25" cy="8" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="96.25" cy="8" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="8.25" cy="61" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
 <circle cx="96.25" cy="61" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="8.25" cy="78" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="96.25" cy="78" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="8.25" cy="216" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
-<circle cx="96.25" cy="216" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="8.25" cy="75.0084" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="96.25" cy="75.0084" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="8.25" cy="213.008" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
+<circle cx="96.25" cy="213.008" r="1.6" fill="#fff" stroke="#16202c" stroke-width="0.15"/>
 </g>
 <circle cx="83.1" cy="73.4" r="2.4" fill="#1f5fbf"/>
 <text x="83.1" y="74.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
@@ -27,14 +27,14 @@
 <text x="83.1" y="180.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
 <circle cx="259.1" cy="179.4" r="2.4" fill="#1f5fbf"/>
 <text x="259.1" y="180.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
-<circle cx="83.1" cy="213.4" r="2.4" fill="#1f5fbf"/>
-<text x="83.1" y="214.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
-<circle cx="259.1" cy="213.4" r="2.4" fill="#1f5fbf"/>
-<text x="259.1" y="214.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">6</text>
-<circle cx="83.1" cy="489.4" r="2.4" fill="#1f5fbf"/>
-<text x="83.1" y="490.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">7</text>
-<circle cx="259.1" cy="489.4" r="2.4" fill="#1f5fbf"/>
-<text x="259.1" y="490.45" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">8</text>
+<circle cx="83.1" cy="207.417" r="2.4" fill="#1f5fbf"/>
+<text x="83.1" y="208.467" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">5</text>
+<circle cx="259.1" cy="207.417" r="2.4" fill="#1f5fbf"/>
+<text x="259.1" y="208.467" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">6</text>
+<circle cx="83.1" cy="483.417" r="2.4" fill="#1f5fbf"/>
+<text x="83.1" y="484.467" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">7</text>
+<circle cx="259.1" cy="483.417" r="2.4" fill="#1f5fbf"/>
+<text x="259.1" y="484.467" font-size="2.8" text-anchor="middle" fill="#fff" font-weight="bold">8</text>
 <line x1="70.3" y1="82" x2="78.7" y2="82" stroke="#7b8794" stroke-width="0.12"/>
 <line x1="74.5" y1="77.8" x2="74.5" y2="86.2" stroke="#7b8794" stroke-width="0.12"/>
 <line x1="74.5" y1="82" x2="74.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
@@ -51,22 +51,22 @@
 <line x1="250.5" y1="183.8" x2="250.5" y2="192.2" stroke="#7b8794" stroke-width="0.12"/>
 <line x1="250.5" y1="188" x2="250.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
 <line x1="250.5" y1="188" x2="58" y2="188" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="70.3" y1="222" x2="78.7" y2="222" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="74.5" y1="217.8" x2="74.5" y2="226.2" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="74.5" y1="222" x2="74.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="74.5" y1="222" x2="58" y2="222" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="246.3" y1="222" x2="254.7" y2="222" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="250.5" y1="217.8" x2="250.5" y2="226.2" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="250.5" y1="222" x2="250.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="250.5" y1="222" x2="58" y2="222" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="70.3" y1="498" x2="78.7" y2="498" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="74.5" y1="493.8" x2="74.5" y2="502.2" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="74.5" y1="498" x2="74.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="74.5" y1="498" x2="58" y2="498" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="246.3" y1="498" x2="254.7" y2="498" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="250.5" y1="493.8" x2="250.5" y2="502.2" stroke="#7b8794" stroke-width="0.12"/>
-<line x1="250.5" y1="498" x2="250.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
-<line x1="250.5" y1="498" x2="58" y2="498" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="70.3" y1="216.017" x2="78.7" y2="216.017" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="74.5" y1="211.817" x2="74.5" y2="220.217" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="74.5" y1="216.017" x2="74.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="74.5" y1="216.017" x2="58" y2="216.017" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="246.3" y1="216.017" x2="254.7" y2="216.017" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="250.5" y1="211.817" x2="250.5" y2="220.217" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="250.5" y1="216.017" x2="250.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="250.5" y1="216.017" x2="58" y2="216.017" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="70.3" y1="492.017" x2="78.7" y2="492.017" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="74.5" y1="487.817" x2="74.5" y2="496.217" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="74.5" y1="492.017" x2="74.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="74.5" y1="492.017" x2="58" y2="492.017" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="246.3" y1="492.017" x2="254.7" y2="492.017" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="250.5" y1="487.817" x2="250.5" y2="496.217" stroke="#7b8794" stroke-width="0.12"/>
+<line x1="250.5" y1="492.017" x2="250.5" y2="66" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
+<line x1="250.5" y1="492.017" x2="58" y2="492.017" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
 <text x="58" y="51.5" font-size="3.2" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 58 51.5)">0</text>
 <line x1="58" y1="65" x2="58" y2="54" stroke="#1f5fbf" stroke-width="0.15"/>
 <polyline points="74.5,65 74.5,60 74.5,57 74.5,54" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
@@ -79,56 +79,56 @@
 <text x="45" y="83.1" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">8</text>
 <polyline points="57,188 52,188 49,188 46,188" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
 <text x="45" y="189.1" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">61</text>
-<polyline points="57,222 52,222 49,222 46,222" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
-<text x="45" y="223.1" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">78</text>
-<polyline points="57,498 52,498 49,498 46,498" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
-<text x="45" y="499.1" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">216</text>
+<polyline points="57,216.02 52,216.02 49,216.02 46,216.02" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
+<text x="45" y="217.12" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">75.01</text>
+<polyline points="57,492.02 52,492.02 49,492.02 46,492.02" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
+<text x="45" y="493.12" font-size="3.2" text-anchor="end" fill="#1f5fbf" font-weight="normal">213.01</text>
 <line x1="58" y1="50" x2="58" y2="30.5" stroke="#1f5fbf" stroke-width="0.15"/>
 <line x1="266.52" y1="65" x2="266.52" y2="30.5" stroke="#1f5fbf" stroke-width="0.15"/>
 <line x1="58" y1="32" x2="266.52" y2="32" stroke="#1f5fbf" stroke-width="0.22" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="162.26" y="30.7" font-size="3.4" text-anchor="middle" fill="#1f5fbf" font-weight="normal">104.26</text>
 <line x1="32" y1="66" x2="16.5" y2="66" stroke="#1f5fbf" stroke-width="0.15"/>
-<line x1="57" y1="514" x2="16.5" y2="514" stroke="#1f5fbf" stroke-width="0.15"/>
-<line x1="18" y1="66" x2="18" y2="514" stroke="#1f5fbf" stroke-width="0.22" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="16.7" y="290" font-size="3.4" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 16.7 290)">224</text>
-<text x="266.52" y="520" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">R7, 4 corners. Rim 2 thick; inside it, a pocket for each board:</text>
-<text x="266.52" y="524" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">Keypad LCD Helper, 100.26 × 65.01, R5, at (2, 2)</text>
-<text x="266.52" y="528" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">Keypad Helper, 100 × 150, R5, at (2.25, 72)</text>
-<text x="58" y="520" font-size="3.2" text-anchor="start" fill="#7b8794" font-weight="normal">Seen from above, as the boards sit in it. Scale 2:1.</text>
+<line x1="57" y1="508.016" x2="16.5" y2="508.016" stroke="#1f5fbf" stroke-width="0.15"/>
+<line x1="18" y1="66" x2="18" y2="508.016" stroke="#1f5fbf" stroke-width="0.22" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="16.7" y="287.008" font-size="3.4" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 16.7 287.008)">221.008</text>
+<text x="266.52" y="514.016" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">R7, 4 corners. Rim 2 thick; inside it, a pocket for each board:</text>
+<text x="266.52" y="518.016" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">Keypad LCD Helper, 100.26 × 65.01, R5, at (2, 2)</text>
+<text x="266.52" y="522.016" font-size="3" text-anchor="end" fill="#1f5fbf" font-weight="normal">Keypad Helper, 100 × 150, R5, at (2.25, 69.01)</text>
+<text x="58" y="514.016" font-size="3.2" text-anchor="start" fill="#7b8794" font-weight="normal">Seen from above, as the boards sit in it. Scale 2:1.</text>
 <g>
-<path d="M58,586 L134,586 L134,578 L114,578 L113.478,577.966 L112.965,577.864 L112.469,577.696 L112,577.464 L111.565,577.173 L111.172,576.828 L110.827,576.435 L110.536,576 L110.304,575.531 L110.136,575.035 L110.034,574.522 L110,574 L110,572 L96.4,572 L96.4,586 L83.6,586 L83.6,572 L70,572 L70,574 L69.9658,574.522 L69.8637,575.035 L69.6955,575.531 L69.4641,576 L69.1734,576.435 L68.8284,576.828 L68.435,577.173 L68,577.464 L67.5307,577.696 L67.0353,577.864 L66.5221,577.966 L66,578 L66,578 L66,566 L58,566z" fill="#c9d3de" stroke="#16202c" stroke-width="0.35" fill-rule="evenodd"/>
-<rect x="66" y="565.6" width="68" height="6.4" fill="none" stroke="#7b8794" stroke-width="0.3" stroke-dasharray="2 1.2"/>
-<text x="133" y="564.1" font-size="2.8" text-anchor="end" fill="#7b8794" font-weight="normal">the board</text>
-<line x1="90" y1="589.2" x2="90" y2="555.6" stroke="#7b8794" stroke-width="0.15" stroke-dasharray="3 1 0.6 1"/>
+<path d="M58,580.016 L134,580.016 L134,572.016 L114,572.016 L113.478,571.982 L112.965,571.88 L112.469,571.712 L112,571.48 L111.565,571.189 L111.172,570.844 L110.827,570.451 L110.536,570.016 L110.304,569.547 L110.136,569.051 L110.034,568.538 L110,568.016 L110,566.016 L96.4,566.016 L96.4,580.016 L83.6,580.016 L83.6,566.016 L70,566.016 L70,568.016 L69.9658,568.538 L69.8637,569.051 L69.6955,569.547 L69.4641,570.016 L69.1734,570.451 L68.8284,570.844 L68.435,571.189 L68,571.48 L67.5307,571.712 L67.0353,571.88 L66.5221,571.982 L66,572.016 L66,572.016 L66,560.016 L58,560.016z" fill="#c9d3de" stroke="#16202c" stroke-width="0.35" fill-rule="evenodd"/>
+<rect x="66" y="559.616" width="68" height="6.4" fill="none" stroke="#7b8794" stroke-width="0.3" stroke-dasharray="2 1.2"/>
+<text x="133" y="558.116" font-size="2.8" text-anchor="end" fill="#7b8794" font-weight="normal">the board</text>
+<line x1="90" y1="583.216" x2="90" y2="549.616" stroke="#7b8794" stroke-width="0.15" stroke-dasharray="3 1 0.6 1"/>
 </g>
-<line x1="51" y1="578" x2="57" y2="578" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="51" y1="572" x2="57" y2="572" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="51" y1="566" x2="57" y2="566" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="51" y1="586" x2="57" y2="586" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="48" y1="586" x2="48" y2="578" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="46.8" y="582" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 46.8 582)">2</text>
-<line x1="41" y1="586" x2="41" y2="572" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="39.8" y="579" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 39.8 579)">3.5</text>
-<line x1="34" y1="586" x2="34" y2="566" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="32.8" y="576" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 32.8 576)">5</text>
-<line x1="83.6" y1="587" x2="83.6" y2="596.2" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="96.4" y1="587" x2="96.4" y2="596.2" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="83.6" y1="595.2" x2="96.4" y2="595.2" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="97.9" y="596.3" font-size="3" text-anchor="start" fill="#1f5fbf" font-weight="normal">Ø3.2</text>
-<line x1="58" y1="587" x2="58" y2="606.2" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="90" y1="596.2" x2="90" y2="606.2" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="58" y1="605.2" x2="90" y2="605.2" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="74" y="609.6" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">8</text>
-<line x1="110" y1="571" x2="110" y2="551.6" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="70" y1="571" x2="70" y2="551.6" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="70" y1="552.6" x2="110" y2="552.6" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="90" y="551.2" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">Ø10</text>
-<line x1="58" y1="565" x2="58" y2="551.6" stroke="#1f5fbf" stroke-width="0.12"/>
-<line x1="58" y1="552.6" x2="66" y2="552.6" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
-<text x="62" y="551.2" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">2</text>
-<polyline points="111.2,576.8 117.2,568.8 125.2,568.8" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
-<text x="125.7" y="569.6" font-size="3" text-anchor="start" fill="#1f5fbf" font-weight="normal">R1</text>
-<text x="58" y="543.6" font-size="3.6" text-anchor="start" fill="#16202c" font-weight="bold">Section through hole 1, a boss beside the rim, 4:1</text>
+<line x1="51" y1="572.016" x2="57" y2="572.016" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="51" y1="566.016" x2="57" y2="566.016" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="51" y1="560.016" x2="57" y2="560.016" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="51" y1="580.016" x2="57" y2="580.016" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="48" y1="580.016" x2="48" y2="572.016" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="46.8" y="576.016" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 46.8 576.016)">2</text>
+<line x1="41" y1="580.016" x2="41" y2="566.016" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="39.8" y="573.016" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 39.8 573.016)">3.5</text>
+<line x1="34" y1="580.016" x2="34" y2="560.016" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="32.8" y="570.016" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 32.8 570.016)">5</text>
+<line x1="83.6" y1="581.016" x2="83.6" y2="590.216" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="96.4" y1="581.016" x2="96.4" y2="590.216" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="83.6" y1="589.216" x2="96.4" y2="589.216" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="97.9" y="590.316" font-size="3" text-anchor="start" fill="#1f5fbf" font-weight="normal">Ø3.2</text>
+<line x1="58" y1="581.016" x2="58" y2="600.216" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="90" y1="590.216" x2="90" y2="600.216" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="58" y1="599.216" x2="90" y2="599.216" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="74" y="603.616" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">8</text>
+<line x1="110" y1="565.016" x2="110" y2="545.616" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="70" y1="565.016" x2="70" y2="545.616" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="70" y1="546.616" x2="110" y2="546.616" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="90" y="545.216" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">Ø10</text>
+<line x1="58" y1="559.016" x2="58" y2="545.616" stroke="#1f5fbf" stroke-width="0.12"/>
+<line x1="58" y1="546.616" x2="66" y2="546.616" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="62" y="545.216" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal">2</text>
+<polyline points="111.2,570.816 117.2,562.816 125.2,562.816" fill="none" stroke="#1f5fbf" stroke-width="0.15"/>
+<text x="125.7" y="563.616" font-size="3" text-anchor="start" fill="#1f5fbf" font-weight="normal">R1</text>
+<text x="58" y="537.616" font-size="3.6" text-anchor="start" fill="#16202c" font-weight="bold">Section through hole 1, a boss beside the rim, 4:1</text>
 <text x="296.52" y="46" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">Holes and bosses</text>
 <text x="342.52" y="46" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">centres from the back-left corner</text>
 <text x="296.52" y="53" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">No.</text>
@@ -166,32 +166,32 @@
 <text x="305.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø3.2 through</text>
 <text x="326.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø10</text>
 <text x="344.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8.25</text>
-<text x="358.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">78.00</text>
+<text x="358.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">75.01</text>
 <text x="372.52" y="79.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad Helper H1</text>
 <text x="296.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">6</text>
 <text x="305.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø3.2 through</text>
 <text x="326.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø10</text>
 <text x="344.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">96.25</text>
-<text x="358.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">78.00</text>
+<text x="358.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">75.01</text>
 <text x="372.52" y="84.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad Helper H2</text>
 <text x="296.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">7</text>
 <text x="305.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø3.2 through</text>
 <text x="326.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø10</text>
 <text x="344.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8.25</text>
-<text x="358.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">216.00</text>
+<text x="358.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">213.01</text>
 <text x="372.52" y="89.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad Helper H3</text>
 <text x="296.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">8</text>
 <text x="305.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø3.2 through</text>
 <text x="326.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Ø10</text>
 <text x="344.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">96.25</text>
-<text x="358.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">216.00</text>
+<text x="358.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">213.01</text>
 <text x="372.52" y="94.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad Helper H4</text>
 <text x="296.52" y="106.4" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">Fits</text>
 <text x="296.52" y="112.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad LCD Helper Rev 1.1 and 1.0</text>
 <text x="296.52" y="117.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Keypad Helper Rev 1.1 and 1.0</text>
 <text x="296.52" y="130" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">Notes</text>
-<text x="296.52" y="136.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">3D-printed, flat, floor down: 104.26 × 224 × 5. A floor 2 thick, the boards' area grown by 2 on</text>
-<text x="296.52" y="140.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">every side, and a rim at least 2 thick round each board, 3 above the floor.</text>
+<text x="296.52" y="136.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">3D-printed, flat, floor down: 104.26 × 221.008 × 5. A floor 2 thick, the boards' area grown by 2</text>
+<text x="296.52" y="140.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">on every side, and a rim at least 2 thick round each board, 3 above the floor.</text>
 <text x="296.52" y="145.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Each board drops into its own pocket and rests on the bosses, 1.5 above the floor: trim the</text>
 <text x="296.52" y="149.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">leads to clear the floor. A pocket is the box round every revision of its board, so each one</text>
 <text x="296.52" y="153.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">fits.</text>
@@ -199,24 +199,24 @@
 <text x="296.52" y="164.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Printed whole, as drawn, even where it is bigger than a printer's bed: a builder with a smaller</text>
 <text x="296.52" y="168.6" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">bed splits it.</text>
 <text x="296.52" y="174.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All dimensions in mm.</text>
-<rect x="296.52" y="568" width="178" height="37" fill="none" stroke="#16202c" stroke-width="0.4"/>
-<text x="299.02" y="573" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Part</text>
-<text x="322.52" y="573" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="bold">Keypad enclosure base</text>
-<line x1="296.52" y1="575.4" x2="474.52" y2="575.4" stroke="#16202c" stroke-width="0.2"/>
-<text x="299.02" y="580.4" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Material</text>
-<text x="322.52" y="580.4" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">3D-printed, 5 mm tall</text>
-<line x1="296.52" y1="582.8" x2="474.52" y2="582.8" stroke="#16202c" stroke-width="0.2"/>
-<text x="299.02" y="587.8" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Print file</text>
-<text x="322.52" y="587.8" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">CAD/Enclosures/Keypad/Base.stl</text>
-<line x1="296.52" y1="590.2" x2="474.52" y2="590.2" stroke="#16202c" stroke-width="0.2"/>
-<text x="299.02" y="595.2" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Scale</text>
-<text x="322.52" y="595.2" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">2:1, sections 4:1, printed at full size</text>
-<line x1="296.52" y1="597.6" x2="474.52" y2="597.6" stroke="#16202c" stroke-width="0.2"/>
-<text x="299.02" y="602.6" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Status</text>
-<text x="322.52" y="602.6" font-size="3.3" text-anchor="start" fill="#b4561e" font-weight="normal">Draft, for the owner’s approval</text>
-<line x1="320.02" y1="568" x2="320.02" y2="605" stroke="#16202c" stroke-width="0.2"/>
+<rect x="296.52" y="562.016" width="178" height="37" fill="none" stroke="#16202c" stroke-width="0.4"/>
+<text x="299.02" y="567.016" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Part</text>
+<text x="322.52" y="567.016" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="bold">Keypad enclosure base</text>
+<line x1="296.52" y1="569.416" x2="474.52" y2="569.416" stroke="#16202c" stroke-width="0.2"/>
+<text x="299.02" y="574.416" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Material</text>
+<text x="322.52" y="574.416" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">3D-printed, 5 mm tall</text>
+<line x1="296.52" y1="576.816" x2="474.52" y2="576.816" stroke="#16202c" stroke-width="0.2"/>
+<text x="299.02" y="581.816" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Print file</text>
+<text x="322.52" y="581.816" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">CAD/Enclosures/Keypad/Base.stl</text>
+<line x1="296.52" y1="584.216" x2="474.52" y2="584.216" stroke="#16202c" stroke-width="0.2"/>
+<text x="299.02" y="589.216" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Scale</text>
+<text x="322.52" y="589.216" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">2:1, sections 4:1, printed at full size</text>
+<line x1="296.52" y1="591.616" x2="474.52" y2="591.616" stroke="#16202c" stroke-width="0.2"/>
+<text x="299.02" y="596.616" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Status</text>
+<text x="322.52" y="596.616" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">Approved by the owner, 2026-12-01</text>
+<line x1="320.02" y1="562.016" x2="320.02" y2="599.016" stroke="#16202c" stroke-width="0.2"/>
 <text x="12" y="17" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">Keypad enclosure base: dimensioned drawing</text>
 <text x="12" y="25" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">The base as it is printed, each hole numbered, and sections through its bosses.</text>
-<line x1="12" y1="621" x2="474.52" y2="621" stroke="#16202c" stroke-width="0.25"/>
-<text x="12" y="626" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/Keypad/Keypad Enclosure Base Drawing.svg</text>
-<text x="474.52" y="626" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>
+<line x1="12" y1="615.016" x2="474.52" y2="615.016" stroke="#16202c" stroke-width="0.25"/>
+<text x="12" y="620.016" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/Keypad/Keypad Enclosure Base Drawing.svg</text>
+<text x="474.52" y="620.016" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

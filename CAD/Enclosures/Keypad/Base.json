@@ -1,9 +1,11 @@
 {
- "_about": "The keypad's enclosure: one printed base for the Keypad LCD Helper and the Keypad Helper together, and one top over both (Top.json beside this file), so the keypad can be used off the KIM's plate, with the COB and the Keypad Card. forge makes the base (cad/groups.py) from this file and the boards' PCBs. build is the build in CAD/Assembly.json whose layout the enclosure keeps: the LCD board behind the keypad, edges in line, 5 mm apart (owner, 2026-12-01). boards lists each board with the revisions the base holds; each board drops into its own pocket, the box round its revisions' outlines. approved is the date the owner approves the base's drawing; Base.stl is made only then. The numbers are the COB helpers' bases' (Fusion's, measured 2026-11-30): floor, wall and height in mm, a boss's diameter for each mounting hole's drill, its height above the floor, and the radius its foot is rounded with.",
+ "_about": "The keypad's enclosure: one printed base for the Keypad LCD Helper and the Keypad Helper together, and one top over both (Top.json beside this file), so the keypad can be used off the KIM's plate, with the COB and the Keypad Card. forge makes the base (cad/groups.py) from this file and the boards' PCBs. build is the build in CAD/Assembly.json whose layout the enclosure keeps: the LCD board behind the keypad, edges in line (owner, 2026-12-01); gap closes them up front to back, to 2 mm between the boards' outlines, as the old Fusion enclosure had them (owner, 2026-12-01). boards lists each board with the revisions the base holds; each board drops into its own pocket, the box round its revisions' outlines. approved is the date the owner approved the base's drawing; Base.stl is made only then. The numbers are the COB helpers' bases' (Fusion's, measured 2026-11-30): floor, wall and height in mm, a boss's diameter for each mounting hole's drill, its height above the floor, and the radius its foot is rounded with.",
  "kind": "group enclosure base",
  "name": "Keypad",
  "build": "Four-board build",
  "boards": {"Keypad LCD Helper": ["1.1", "1.0"], "Keypad Helper": ["1.1", "1.0"]},
+ "gap": 2,
+ "approved": "2026-12-01",
  "floor": 2,
  "wall": 2,
  "height": 5,
