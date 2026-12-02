@@ -19,7 +19,7 @@ PARTS = [
     ['U15, the ACIA', 'Rockwell R6551AP, from Jameco', 'Out of production. Leave JP2 and JP3 open for it. Close both only for a Rockwell R65C51P1 or R65C51P2, whose oscillator needs R24 and C27.'],
     ['U8, the PIA', 'W65C21N', 'As the parts list orders.'],
     ['X1', '1 MHz DIP-14 oscillator', 'The KIM\'s clock. A faster can is at the builder\'s risk.'],
-    ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female standoffs with a washer on each: the plate mounting drawing has the hardware.'],
+    ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female nylon standoffs with a washer on each: the plate mounting drawing has the hardware.'],
     ['VR1', '10 kΩ trimmer', 'The LCD\'s contrast. R19 beside it is not fitted: it is only for a larger trimmer.'],
     ['The keys', '24 Cherry MX switches, clear keycaps', 'Print the legends from <code>CAD/Parts/Keycaps/KIM Keycaps.pdf</code> and fit one inside each cap.'],
     ['The breadboards', 'Two BusBoard BB830s', 'Snapped together and held down with double-sided tape, in the area the silkscreen draws.'],

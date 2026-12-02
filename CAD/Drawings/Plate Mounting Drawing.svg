@@ -379,10 +379,10 @@
 <text x="488" y="325" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">KIM Board</text>
 <text x="516" y="325" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Four-board</text>
 <line x1="396" y1="326.4" x2="704" y2="326.4" stroke="#16202c" stroke-width="0.25"/>
-<text x="396" y="331" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-male</text>
+<text x="396" y="331" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-male</text>
 <text x="488" y="331" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">11</text>
 <text x="516" y="331" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">14</text>
-<text x="396" y="336.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-female</text>
+<text x="396" y="336.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-female</text>
 <text x="488" y="336.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">11</text>
 <text x="516" y="336.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">16</text>
 <text x="396" y="341.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 pan head</text>
@@ -400,7 +400,7 @@
 <text x="396" y="361.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nut</text>
 <text x="488" y="361.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">4</text>
 <text x="516" y="361.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">6</text>
-<text x="396" y="366.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M2.5 × 10 standoff, female-female, for the LCD</text>
+<text x="396" y="366.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M2.5 × 10 nylon standoff, female-female, for the LCD</text>
 <text x="488" y="366.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">4</text>
 <text x="516" y="366.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">4</text>
 <text x="396" y="371.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M2.5 × 6 pan head, for the LCD</text>
@@ -414,15 +414,15 @@
 <text x="516" y="381.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">4</text>
 <text x="396" y="392.55" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
 <text x="396" y="399.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 pan head through the back of the plate, a female-male</text>
-<text x="396" y="402.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">standoff, the board, a female-female standoff, the top, and an M3 × 6 pan head.</text>
+<text x="396" y="402.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 pan head.</text>
 <text x="396" y="408.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">S1 and S2 on the four-board build: an M3 × 8 countersunk screw comes up through the Cable Bridge and the</text>
-<text x="396" y="412.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board into a female-female standoff, then the top.</text>
-<text x="396" y="418.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">S2 on the KIM Board: a female-male standoff stands on the plate with no screw below it.</text>
+<text x="396" y="412.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board into a female-female nylon standoff, then the top.</text>
+<text x="396" y="418.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">S2 on the KIM Board: a female-male nylon standoff stands on the plate with no screw below it.</text>
 <text x="396" y="423.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Cable Bridge: an M3 × 16 countersunk screw from the top, through the plate, into a nut</text>
 <text x="396" y="427.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">in the part below.</text>
-<text x="396" y="433.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The LCD stands on a standard socket and pin header, on female-female M2.5 × 10 standoffs with an M2.5</text>
-<text x="396" y="437.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">washer on each to make up the height. An M2.5 × 6 pan head goes in each end of each standoff, above the</text>
-<text x="396" y="441.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">LCD and under the board.</text>
+<text x="396" y="433.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The LCD stands on a standard socket and pin header, on female-female M2.5 × 10 nylon standoffs with an</text>
+<text x="396" y="437.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M2.5 washer on each to make up the height. An M2.5 × 6 pan head goes in each end of each standoff, above</text>
+<text x="396" y="441.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">the LCD and under the board.</text>
 <text x="396" y="447.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner.</text>
 <text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">KIM base plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">One plate takes either build. Looking down on the plate, as the computer is used. All dimensions in mm.</text>

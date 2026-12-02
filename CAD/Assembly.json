@@ -66,10 +66,10 @@
    "note": "Only for the four-board build. Standoffs at S1 and S2 would block the 40-pin BUS ribbon cable, which runs under the boards from the Backplane Helper to the Breadboard Helper, so those two board holes screw to the bridge instead. The bridge goes on top of the plate and the Cable Bridge Retainer on the back."}
  ],
  "hardware": {
-  "KIM Board": [["M2.5 × 10 standoff, female-female, for the LCD", 4], ["M2.5 × 6 pan head, for the LCD", 8], ["M2.5 washer, for the LCD", 4]],
-  "Keypad LCD Helper": [["M2.5 × 10 standoff, female-female, for the LCD", 4], ["M2.5 × 6 pan head, for the LCD", 8], ["M2.5 washer, for the LCD", 4]]
+  "KIM Board": [["M2.5 × 10 nylon standoff, female-female, for the LCD", 4], ["M2.5 × 6 pan head, for the LCD", 8], ["M2.5 washer, for the LCD", 4]],
+  "Keypad LCD Helper": [["M2.5 × 10 nylon standoff, female-female, for the LCD", 4], ["M2.5 × 6 pan head, for the LCD", 8], ["M2.5 washer, for the LCD", 4]]
  },
  "notes": [
-  "The LCD stands on a standard socket and pin header, on female-female M2.5 × 10 standoffs with an M2.5 washer on each to make up the height. An M2.5 × 6 pan head goes in each end of each standoff, above the LCD and under the board."
+  "The LCD stands on a standard socket and pin header, on female-female M2.5 × 10 nylon standoffs with an M2.5 washer on each to make up the height. An M2.5 × 6 pan head goes in each end of each standoff, above the LCD and under the board."
  ]
 }

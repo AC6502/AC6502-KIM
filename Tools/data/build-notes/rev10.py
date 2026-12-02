@@ -19,7 +19,7 @@ PARTS = [
     ['U15, the ACIA', 'Rockwell R6551AP, from Jameco', 'Out of production. Rev 1.0 has no pads for the crystal jumpers Rev 1.1 adds, so a Rockwell R65C51P or a W65C51 can\'t run here.'],
     ['U8, the PIA', 'W65C21N', 'As the parts list orders.'],
     ['X1', '1 MHz DIP-14 oscillator', 'The KIM\'s clock. A faster can is at the builder\'s risk.'],
-    ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female standoffs with a washer on each: the plate mounting drawing has the hardware.'],
+    ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female nylon standoffs with a washer on each: the plate mounting drawing has the hardware.'],
     ['VR1', '10 kΩ trimmer', 'The LCD\'s contrast. R19 beside it is not fitted: it is only for a larger trimmer.'],
     ['The keys', '24 Cherry MX switches, clear keycaps', 'Print the legends from <code>CAD/Parts/Keycaps/KIM Keycaps.pdf</code> and fit one inside each cap.'],
 ]
