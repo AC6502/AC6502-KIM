@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567.50 318.00" width="567.50mm" height="318.00mm" font-family="Helvetica, Arial, sans-serif"><!-- Made by Tools/forge from the part's data file. Edit that, not this file. --><rect width="567.50" height="318.00" fill="#fff"/><text x="34.00" y="34.00" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">From above</text>
+<g stroke="#16202c" stroke-width="0.28" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="34.00,56.00 34.00,222.00"/>
+<polyline points="34.00,56.00 34.04,55.61 34.15,55.23 34.34,54.89 34.59,54.59 34.89,54.34 35.23,54.15 35.61,54.04 36.00,54.00"/>
+<polyline points="36.00,224.00 35.61,223.96 35.23,223.85 34.89,223.66 34.59,223.41 34.34,223.11 34.15,222.77 34.04,222.39 34.00,222.00"/>
+<polyline points="36.00,224.00 56.00,224.00"/>
+<polyline points="49.40,212.00 49.38,211.61 49.31,211.22 49.19,210.84 49.04,210.47 48.84,210.13 48.60,209.81 48.33,209.53 48.03,209.27 47.70,209.06 47.35,208.88 46.98,208.74 46.59,208.65 46.20,208.61 45.80,208.61 45.41,208.65 45.02,208.74 44.65,208.88 44.30,209.06 43.97,209.27 43.67,209.53 43.40,209.81 43.16,210.13 42.96,210.47 42.81,210.84 42.69,211.22 42.62,211.61 42.60,212.00 42.62,212.39 42.69,212.78 42.81,213.16 42.96,213.53 43.16,213.87 43.40,214.19 43.67,214.47 43.97,214.73 44.30,214.94 44.65,215.12 45.02,215.26 45.41,215.35 45.80,215.39 46.20,215.39 46.59,215.35 46.98,215.26 47.35,215.12 47.70,214.94 48.03,214.73 48.33,214.47 48.60,214.19 48.84,213.87 49.04,213.53 49.19,213.16 49.31,212.78 49.38,212.39 49.40,212.00"/>
+<polyline points="49.40,66.00 49.38,65.61 49.31,65.22 49.19,64.84 49.04,64.47 48.84,64.13 48.60,63.81 48.33,63.53 48.03,63.27 47.70,63.06 47.35,62.88 46.98,62.74 46.59,62.65 46.20,62.61 45.80,62.61 45.41,62.65 45.02,62.74 44.65,62.88 44.30,63.06 43.97,63.27 43.67,63.53 43.40,63.81 43.16,64.13 42.96,64.47 42.81,64.84 42.69,65.22 42.62,65.61 42.60,66.00 42.62,66.39 42.69,66.78 42.81,67.16 42.96,67.53 43.16,67.87 43.40,68.19 43.67,68.47 43.97,68.73 44.30,68.94 44.65,69.12 45.02,69.26 45.41,69.35 45.80,69.39 46.20,69.39 46.59,69.35 46.98,69.26 47.35,69.12 47.70,68.94 48.03,68.73 48.33,68.47 48.60,68.19 48.84,67.87 49.04,67.53 49.19,67.16 49.31,66.78 49.38,66.39 49.40,66.00"/>
+<polyline points="56.00,54.00 36.00,54.00"/>
+<polyline points="56.00,54.00 56.39,54.04 56.77,54.15 57.11,54.34 57.41,54.59 57.66,54.89 57.85,55.23 57.96,55.61 58.00,56.00"/>
+<polyline points="58.00,222.00 57.96,222.39 57.85,222.77 57.66,223.11 57.41,223.41 57.11,223.66 56.77,223.85 56.39,223.96 56.00,224.00"/>
+<polyline points="58.00,222.00 58.00,56.00"/>
+</g>
+<polyline points="34.00,225.00 34.00,229.00 34.00,232.00 34.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="34.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 34.90 234.80)">0</text>
+<polyline points="46.00,225.00 46.00,229.00 46.00,232.00 46.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="46.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 46.90 234.80)">6</text>
+<polyline points="58.00,225.00 58.00,229.00 58.00,232.00 58.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="58.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 58.90 234.80)">12</text>
+<line x1="58.00" y1="139.00" x2="70.00" y2="139.00" stroke="#7b8794" stroke-width="0.14"/>
+<circle cx="58.00" cy="139.00" r="0.5" fill="#7b8794"/><circle cx="72.60" cy="139.00" r="2.6" fill="#1f5fbf"/>
+<text x="72.60" y="140.05" font-size="2.9" text-anchor="middle" fill="#fff" font-weight="bold">1</text>
+<line x1="49.40" y1="212.00" x2="70.00" y2="212.00" stroke="#7b8794" stroke-width="0.14"/>
+<circle cx="49.40" cy="212.00" r="0.5" fill="#7b8794"/><circle cx="72.60" cy="212.00" r="2.6" fill="#1f5fbf"/>
+<text x="72.60" y="213.05" font-size="2.9" text-anchor="middle" fill="#fff" font-weight="bold">4</text>
+<text x="120.00" y="34.00" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">From below</text>
+<g stroke="#16202c" stroke-width="0.28" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="144.00,56.00 144.00,222.00"/>
+<polyline points="144.00,56.00 143.96,55.61 143.85,55.23 143.66,54.89 143.41,54.59 143.11,54.34 142.77,54.15 142.39,54.04 142.00,54.00"/>
+<polyline points="142.00,224.00 142.39,223.96 142.77,223.85 143.11,223.66 143.41,223.41 143.66,223.11 143.85,222.77 143.96,222.39 144.00,222.00"/>
+<polyline points="142.00,224.00 122.00,224.00"/>
+<polyline points="139.60,216.39 132.00,220.78"/>
+<polyline points="139.60,207.61 139.60,216.39"/>
+<polyline points="139.60,70.39 132.00,74.78"/>
+<polyline points="139.60,61.61 139.60,70.39"/>
+<polyline points="137.60,215.23 132.00,218.47"/>
+<polyline points="137.60,208.77 137.60,215.23"/>
+<polyline points="137.60,69.23 132.00,72.47"/>
+<polyline points="137.60,62.77 137.60,69.23"/>
+<polyline points="132.00,220.78 124.40,216.39"/>
+<polyline points="132.00,218.47 126.40,215.23"/>
+<polyline points="132.00,205.53 137.60,208.77"/>
+<polyline points="132.00,203.22 139.60,207.61"/>
+<polyline points="132.00,74.78 124.40,70.39"/>
+<polyline points="132.00,72.47 126.40,69.23"/>
+<polyline points="132.00,59.53 137.60,62.77"/>
+<polyline points="132.00,57.22 139.60,61.61"/>
+<polyline points="128.60,212.00 128.62,211.61 128.69,211.22 128.81,210.84 128.96,210.47 129.16,210.13 129.40,209.81 129.67,209.53 129.97,209.27 130.30,209.06 130.65,208.88 131.02,208.74 131.41,208.65 131.80,208.61 132.20,208.61 132.59,208.65 132.98,208.74 133.35,208.88 133.70,209.06 134.03,209.27 134.33,209.53 134.60,209.81 134.84,210.13 135.04,210.47 135.19,210.84 135.31,211.22 135.38,211.61 135.40,212.00 135.38,212.39 135.31,212.78 135.19,213.16 135.04,213.53 134.84,213.87 134.60,214.19 134.33,214.47 134.03,214.73 133.70,214.94 133.35,215.12 132.98,215.26 132.59,215.35 132.20,215.39 131.80,215.39 131.41,215.35 131.02,215.26 130.65,215.12 130.30,214.94 129.97,214.73 129.67,214.47 129.40,214.19 129.16,213.87 128.96,213.53 128.81,213.16 128.69,212.78 128.62,212.39 128.60,212.00"/>
+<polyline points="128.60,66.00 128.62,65.61 128.69,65.22 128.81,64.84 128.96,64.47 129.16,64.13 129.40,63.81 129.67,63.53 129.97,63.27 130.30,63.06 130.65,62.88 131.02,62.74 131.41,62.65 131.80,62.61 132.20,62.61 132.59,62.65 132.98,62.74 133.35,62.88 133.70,63.06 134.03,63.27 134.33,63.53 134.60,63.81 134.84,64.13 135.04,64.47 135.19,64.84 135.31,65.22 135.38,65.61 135.40,66.00 135.38,66.39 135.31,66.78 135.19,67.16 135.04,67.53 134.84,67.87 134.60,68.19 134.33,68.47 134.03,68.73 133.70,68.94 133.35,69.12 132.98,69.26 132.59,69.35 132.20,69.39 131.80,69.39 131.41,69.35 131.02,69.26 130.65,69.12 130.30,68.94 129.97,68.73 129.67,68.47 129.40,68.19 129.16,67.87 128.96,67.53 128.81,67.16 128.69,66.78 128.62,66.39 128.60,66.00"/>
+<polyline points="126.40,215.23 126.40,208.77"/>
+<polyline points="126.40,208.77 132.00,205.53"/>
+<polyline points="126.40,69.23 126.40,62.77"/>
+<polyline points="126.40,62.77 132.00,59.53"/>
+<polyline points="124.40,216.39 124.40,207.61"/>
+<polyline points="124.40,207.61 132.00,203.22"/>
+<polyline points="124.40,70.39 124.40,61.61"/>
+<polyline points="124.40,61.61 132.00,57.22"/>
+<polyline points="122.00,54.00 142.00,54.00"/>
+<polyline points="122.00,54.00 121.61,54.04 121.23,54.15 120.89,54.34 120.59,54.59 120.34,54.89 120.15,55.23 120.04,55.61 120.00,56.00"/>
+<polyline points="120.00,222.00 120.04,222.39 120.15,222.77 120.34,223.11 120.59,223.41 120.89,223.66 121.23,223.85 121.61,223.96 122.00,224.00"/>
+<polyline points="120.00,222.00 120.00,56.00"/>
+</g>
+<polyline points="120.00,225.00 120.00,229.00 120.00,232.00 120.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="120.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 120.90 234.80)">12</text>
+<polyline points="132.00,225.00 132.00,229.00 132.00,232.00 132.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="132.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 132.90 234.80)">6</text>
+<polyline points="144.00,225.00 144.00,229.00 144.00,232.00 144.00,234.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="144.90" y="234.80" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 144.90 234.80)">0</text>
+<line x1="137.60" y1="212.00" x2="156.00" y2="208.90" stroke="#7b8794" stroke-width="0.14"/>
+<circle cx="137.60" cy="212.00" r="0.5" fill="#7b8794"/><circle cx="158.60" cy="208.90" r="2.6" fill="#1f5fbf"/>
+<text x="158.60" y="209.95" font-size="2.9" text-anchor="middle" fill="#fff" font-weight="bold">3</text>
+<line x1="139.60" y1="212.00" x2="156.00" y2="215.10" stroke="#7b8794" stroke-width="0.14"/>
+<circle cx="139.60" cy="212.00" r="0.5" fill="#7b8794"/><circle cx="158.60" cy="215.10" r="2.6" fill="#1f5fbf"/>
+<text x="158.60" y="216.15" font-size="2.9" text-anchor="middle" fill="#fff" font-weight="bold">2</text>
+<polyline points="33.00,54.00 29.00,54.00 26.00,54.00 24.00,54.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="54.90" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">85</text>
+<polyline points="33.00,66.00 29.00,66.00 26.00,66.00 24.00,66.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="66.90" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">79</text>
+<polyline points="33.00,212.00 29.00,212.00 26.00,212.00 24.00,212.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="212.90" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">6</text>
+<polyline points="33.00,224.00 29.00,224.00 26.00,224.00 24.00,224.00" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="224.90" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">0</text>
+<line x1="30.00" y1="212.00" x2="62.00" y2="212.00" stroke="#c0392b" stroke-width="0.2" stroke-dasharray="4 1.2 0.8 1.2"/>
+<text x="62.60" y="210.80" font-size="3.4" text-anchor="start" fill="#c0392b" font-weight="bold">A</text>
+<line x1="46.00" y1="50.00" x2="46.00" y2="228.00" stroke="#c0392b" stroke-width="0.2" stroke-dasharray="4 1.2 0.8 1.2"/>
+<text x="47.00" y="49.00" font-size="3.4" text-anchor="start" fill="#c0392b" font-weight="bold">B</text>
+<text x="34.00" y="268.00" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Section A: cut at y = 6, seen from the front</text>
+<path d="M37.30,282.00 L37.30,280.50 L37.30,280.50 L34.00,280.50 L34.00,280.50 L34.00,276.00 L34.00,276.00 L40.45,276.00 L40.45,276.00 L40.45,278.25 L40.45,278.25 L38.80,278.25 L38.80,278.25 L38.80,282.00 L38.80,282.00 L37.30,282.00z" fill="#dfe5ec" fill-rule="evenodd" stroke="#16202c" stroke-width="0.28" stroke-linejoin="round"/>
+<path d="M47.20,278.25 L45.55,278.25 L45.55,278.25 L45.55,276.00 L45.55,276.00 L52.00,276.00 L52.00,276.00 L52.00,280.50 L52.00,280.50 L48.70,280.50 L48.70,280.50 L48.70,282.00 L48.70,282.00 L47.20,282.00 L47.20,282.00 L47.20,278.25z" fill="#dfe5ec" fill-rule="evenodd" stroke="#16202c" stroke-width="0.28" stroke-linejoin="round"/>
+<polyline points="33.00,276.00 29.00,276.00 26.00,274.39 24.00,274.39" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="275.29" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">0</text>
+<polyline points="33.00,278.25 29.00,278.25 26.00,277.59 24.00,277.59" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="278.49" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-1.5</text>
+<polyline points="33.00,280.50 29.00,280.50 26.00,280.79 24.00,280.79" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="281.69" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-3</text>
+<polyline points="33.00,282.00 29.00,282.00 26.00,283.99 24.00,283.99" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="23.20" y="284.89" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-4</text>
+<text x="162.00" y="268.00" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Section B: cut at x = 6, seen from the right</text>
+<path d="M164.42,280.50 L164.42,282.00 L164.42,282.00 L166.15,282.00 L166.15,282.00 L166.15,278.25 L166.15,278.25 L168.45,278.25 L168.45,278.25 L168.45,276.00 L168.45,276.00 L162.00,276.00 L162.00,276.00 L162.00,280.50 L162.00,280.50 L164.42,280.50z" fill="#dfe5ec" fill-rule="evenodd" stroke="#16202c" stroke-width="0.28" stroke-linejoin="round"/>
+<path d="M175.85,282.00 L177.58,282.00 L177.58,282.00 L177.58,280.50 L177.58,280.50 L273.92,280.50 L273.92,280.50 L273.92,282.00 L273.92,282.00 L275.65,282.00 L275.65,282.00 L275.65,278.25 L275.65,278.25 L277.95,278.25 L277.95,278.25 L277.95,276.00 L277.95,276.00 L173.55,276.00 L173.55,276.00 L173.55,278.25 L173.55,278.25 L175.85,278.25 L175.85,278.25 L175.85,282.00z" fill="#dfe5ec" fill-rule="evenodd" stroke="#16202c" stroke-width="0.28" stroke-linejoin="round"/>
+<path d="M285.35,282.00 L287.08,282.00 L287.08,282.00 L287.08,280.50 L287.08,280.50 L289.50,280.50 L289.50,280.50 L289.50,276.00 L289.50,276.00 L283.05,276.00 L283.05,276.00 L283.05,278.25 L283.05,278.25 L285.35,278.25 L285.35,278.25 L285.35,282.00z" fill="#dfe5ec" fill-rule="evenodd" stroke="#16202c" stroke-width="0.28" stroke-linejoin="round"/>
+<polyline points="161.00,276.00 157.00,276.00 154.00,274.39 152.00,274.39" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="151.20" y="275.29" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">0</text>
+<polyline points="161.00,278.25 157.00,278.25 154.00,277.59 152.00,277.59" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="151.20" y="278.49" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-1.5</text>
+<polyline points="161.00,280.50 157.00,280.50 154.00,280.79 152.00,280.79" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="151.20" y="281.69" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-3</text>
+<polyline points="161.00,282.00 157.00,282.00 154.00,283.99 152.00,283.99" fill="none" stroke="#1f5fbf" stroke-width="0.12"/>
+<text x="151.20" y="284.89" font-size="2.7" text-anchor="end" fill="#1f5fbf" font-weight="normal">-4</text>
+<text x="323.50" y="34.00" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How it is made up, in order</text>
+<text x="323.50" y="41.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">No.</text>
+<text x="332.50" y="41.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold"></text>
+<text x="347.50" y="41.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">What it is</text>
+<text x="435.50" y="41.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">Shape</text>
+<text x="531.50" y="41.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">Heights</text>
+<line x1="323.50" y1="42.40" x2="555.50" y2="42.40" stroke="#16202c" stroke-width="0.2"/>
+<text x="323.50" y="47.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">1</text>
+<text x="332.50" y="47.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">add</text>
+<text x="347.50" y="47.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The block</text>
+<text x="435.50" y="47.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12 × 85, R1</text>
+<text x="531.50" y="47.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">-3 to 0</text>
+<text x="323.50" y="53.20" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">2</text>
+<text x="332.50" y="53.20" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">add</text>
+<text x="347.50" y="53.20" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A rim round each nut</text>
+<text x="435.50" y="53.20" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">2 × hexagon, 7.6 across flats, at (6, 6), (6, 79)</text>
+<text x="531.50" y="53.20" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">-4 to -3</text>
+<text x="323.50" y="59.40" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">3</text>
+<text x="332.50" y="59.40" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">cut out</text>
+<text x="347.50" y="59.40" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Each M3 nut's place</text>
+<text x="435.50" y="59.40" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">2 × hexagon, 5.6 across flats, at (6, 6), (6, 79)</text>
+<text x="531.50" y="59.40" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">-4 to -1.5</text>
+<text x="323.50" y="65.60" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">4</text>
+<text x="332.50" y="65.60" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">cut out</text>
+<text x="347.50" y="65.60" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Each M3 screw's hole</text>
+<text x="435.50" y="65.60" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">2 × Ø3.4, at (6, 6), (6, 79)</text>
+<text x="531.50" y="65.60" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">-1.5 to 0</text>
+<text x="323.50" y="77.80" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Notes</text>
+<text x="323.50" y="83.80" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">3D-printed, one piece, 12 × 85 × 4 overall.</text>
+<text x="323.50" y="88.20" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Measured from its front-left corner; z 0 is the plate's underside. x to the right, y towards the back, z up.</text>
+<text x="323.50" y="92.60" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The section lines A and B are red; the numbers on the views are the rows above.</text>
+<text x="323.50" y="103.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">Part</text>
+<text x="341.50" y="103.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Cable Bridge Retainer</text>
+<text x="323.50" y="108.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">Data</text>
+<text x="341.50" y="108.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">the part's own .json, which its STL is made from</text>
+<text x="323.50" y="113.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">Scale</text>
+<text x="341.50" y="113.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">views 2:1, sections 1.5:1</text>
+<text x="323.50" y="118.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">Status</text>
+<text x="341.50" y="118.00" font-size="3" text-anchor="start" fill="#16202c" font-weight="bold">Draft, for the owner’s approval</text>
+<text x="12.00" y="15.00" font-size="7" text-anchor="start" fill="#16202c" font-weight="bold">Cable Bridge Retainer: dimensioned drawing</text>
+<text x="12.00" y="22.50" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Goes under the plate, below the Cable Bridge, and holds its nuts. All dimensions in mm.</text>
+<line x1="12.00" y1="307.00" x2="555.50" y2="307.00" stroke="#16202c" stroke-width="0.2"/>
+<text x="12.00" y="312.00" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">AC6502 · Cable Bridge Retainer Drawing.svg</text>
+<text x="555.50" y="312.00" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

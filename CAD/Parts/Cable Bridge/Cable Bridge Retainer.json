@@ -1,0 +1,14 @@
+{
+ "_about": "A printed part, which forge makes from this file (Tools/printed/printed.py explains the steps). Measured once from Fusion's model, 2026-12-02. approved is the date the owner approved its drawing; the STL is made from then on.",
+ "kind": "printed part",
+ "name": "Cable Bridge Retainer",
+ "what": "Goes under the plate, below the Cable Bridge, and holds its nuts.",
+ "approved": "",
+ "frame": "from its front-left corner; z 0 is the plate's underside",
+ "steps": [
+  {"do": "add", "what": "the block", "z": [-3, 0], "plan": {"rect": [0, 0, 12, 85], "r": 1}},
+  {"do": "add", "what": "a rim round each nut", "z": [-4, -3], "plan": {"hex": [0, 0], "flats": 7.6, "point": 90}, "at": [[6, 6], [6, 79]]},
+  {"do": "cut", "what": "each M3 nut's place", "z": [-4, -1.5], "plan": {"hex": [0, 0], "flats": 5.6, "point": 90}, "at": [[6, 6], [6, 79]]},
+  {"do": "cut", "what": "each M3 screw's hole", "z": [-1.5, 0], "plan": {"circle": [0, 0], "d": 3.4}, "at": [[6, 6], [6, 79]]}
+ ]
+}
