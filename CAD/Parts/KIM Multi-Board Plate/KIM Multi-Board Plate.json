@@ -1,11 +1,10 @@
 {
- "_about": "The four-board KIM's plate: the Backplane Helper, the Main Board, the Keypad LCD Helper and the Keypad Helper. Where each board sits and which way round, and where the printed parts go, are here; the rest is the family's standards, in Tools/cad/standards.json. Tools/cad/README.md explains the keys. holes_of names the KIM's other plate: the two have the same holes, so a plate cut from either takes either build. inputs names the other files the plate is made from: the boards from other repositories and the other plate's data (forge reads it). Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
+ "_about": "The four-board KIM's plate: the Backplane Helper, the Main Board, the Keypad LCD Helper and the Keypad Helper. Where each board sits and which way round, and where the printed parts go, are here; the rest is the family's standards, in Tools/cad/standards.json. Tools/cad/README.md explains the keys. same_holes_as names the KIM's other plate: the two are cut the same, so either takes either build. its_own lists the holes only the other plate's build uses. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down. A feature's box is in mm from its board's back-left corner. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
  "kind": "plate",
  "drawing": {
   "subtitle": "Looking down on the plate, as the computer is used. All dimensions in mm."
  },
- "holes_of": "KIM Single-Board Plate",
- "inputs": ["CAD/Parts/KIM Single-Board Plate/KIM Single-Board Plate.json", "COB:Hardware/Backplane Helper/Rev 1.0/Backplane Helper.kicad_pcb", "VCS:Hardware/Main Board/Rev 1.1/Main Board.kicad_pcb"],
+ "same_holes_as": {"plate": "KIM Single-Board Plate", "its_own": [[16.0, 224.0]]},
  "plate_drawing": {"approved": "2026-11-30"},
  "builds": [
   {
