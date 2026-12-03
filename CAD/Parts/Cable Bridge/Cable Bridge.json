@@ -3,7 +3,7 @@
  "kind": "printed part",
  "name": "Cable Bridge",
  "what": "Holds two of the boards' screws over the BUS ribbon cable, where standoffs would be in its way (the four-board build).",
- "approved": "",
+ "approved": "2026-12-02",
  "frame": "from its front-left corner; z 0 is the top of the plate",
  "sections": {"y": 6, "x": 6},
  "steps": [
@@ -13,9 +13,9 @@
   {"do": "add", "what": "the other riser", "z": [0, 10], "plan": {"rect": [0, 70, 12, 73]}},
   {"do": "add", "what": "the bridge", "z": [7, 10], "plan": {"rect": [0, 12, 12, 73]}},
   {"do": "cut", "what": "the notch in the bridge's edge", "z": [7, 10], "plan": {"circle": [12.4, 55.5], "d": 8}},
-  {"do": "cut", "what": "the holes for its screws to the plate", "z": [0, 3], "plan": {"circle": [0, 0], "d": 3.4}, "at": [[6, 6], [6, 79]]},
-  {"do": "cut", "what": "their countersinks", "z": [1.55, 3], "plan": {"circle": [0, 0], "d": 3.4, "d_top": 6.3}, "at": [[6, 6], [6, 79]]},
-  {"do": "cut", "what": "the holes for the two boards' screws", "z": [7, 10], "plan": {"circle": [0, 0], "d": 3.4}, "at": [[6, 26.5], [6, 43.5]]},
-  {"do": "cut", "what": "their countersinks, from below", "z": [7, 8.45], "plan": {"circle": [0, 0], "d": 6.3, "d_top": 3.4}, "at": [[6, 26.5], [6, 43.5]]}
+  {"do": "cut", "what": "the holes for its screws to the plate", "z": [0, 3], "plan": {"circle": [0, 0], "d": 3.2}, "at": [[6, 6], [6, 79]]},
+  {"do": "cut", "what": "their countersinks", "z": [1.45, 3], "plan": {"circle": [0, 0], "d": 3.2, "d_top": 6.3}, "at": [[6, 6], [6, 79]]},
+  {"do": "cut", "what": "the holes for the two boards' screws", "z": [7, 10], "plan": {"circle": [0, 0], "d": 3.2}, "at": [[6, 26.5], [6, 43.5]]},
+  {"do": "cut", "what": "their countersinks, from below", "z": [7, 8.55], "plan": {"circle": [0, 0], "d": 6.3, "d_top": 3.2}, "at": [[6, 26.5], [6, 43.5]]}
  ]
 }
