@@ -53,7 +53,7 @@ How to build each board, where it needs more than its parts list.
 
 The keycaps are clear, with a separate cap, so a printed legend sits inside each one. [`CAD/Parts/Keycaps/KIM Keycaps.pdf`](./CAD/Parts/Keycaps/KIM%20Keycaps.pdf) is the sheet to print, at 100%.
 
-The base plate, the screws, the standoffs and the feet are in the [plate mounting drawing](./CAD/Bases/Plate%20Mounting%20Drawing.png).
+The base plate, the screws, the standoffs and the feet are in the [KIM Single-Board Plate's mounting drawing](./CAD/Drawings/KIM%20Single-Board%20Plate%20Mounting%20Drawing.png).
 
 U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [6502-BIOS](https://github.com/acwright/6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
 
@@ -69,7 +69,7 @@ U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [6502
 
 **Keypad Helper**
 
-**Building a Rev 1.0:** fit U1 and U2 in sockets, as Rev 1.1 does: an 18-pin and a 14-pin, both 0.3 in, the ones in Rev 1.1's parts list. They fit Rev 1.0's holes; Rev 1.1 only adds their outline to the silkscreen. Rev 1.1's other changes need nothing on a built board: fit the 5 mm pitch capacitors in Rev 1.0's parts list, and use Rev 1.0's own top, whose key windows are cut for its keys. Rev 1.0's silkscreen numbers the keys 0–23, where Rev 1.1's names them as the KIM Board's keypad does. The keys and the codes they send are the same, so the KIM's keycap sheet, [`CAD/Keycaps/KIM Keycaps.pdf`](./CAD/Keycaps/KIM%20Keycaps.pdf), labels a Rev 1.0 too. It is change 2 in the [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf).
+**Building a Rev 1.0:** fit U1 and U2 in sockets, as Rev 1.1 does: an 18-pin and a 14-pin, both 0.3 in, the ones in Rev 1.1's parts list. They fit Rev 1.0's holes; Rev 1.1 only adds their outline to the silkscreen. Rev 1.1's other changes need nothing on a built board: fit the 5 mm pitch capacitors in Rev 1.0's parts list, and use Rev 1.0's own top, whose key windows are cut for its keys. Rev 1.0's silkscreen numbers the keys 0–23, where Rev 1.1's names them as the KIM Board's keypad does. The keys and the codes they send are the same, so the KIM's keycap sheet, [`CAD/Parts/Keycaps/KIM Keycaps.pdf`](./CAD/Parts/Keycaps/KIM%20Keycaps.pdf), labels a Rev 1.0 too. It is change 2 in the [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf).
 
 **Keypad LCD Helper**
 

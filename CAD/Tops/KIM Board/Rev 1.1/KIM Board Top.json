@@ -86,7 +86,7 @@
    "Hardware/KIM Board/Rev 1.0/KIM Board.kicad_pcb",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Assembly.json",
+  "placed_by": "CAD/Parts/KIM Single-Board Plate/KIM Single-Board Plate.json",
   "notes": [
    "J5: one side pulled back 0.25 mm to keep 3.5 mm round a mounting hole",
    "J2: opening reaches the board's edge, a notch in the outline",

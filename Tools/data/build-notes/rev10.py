@@ -41,7 +41,7 @@ def pages(G):
     p3 = f'''
 <h2>The parts that matter</h2>
 {table(["Where", "Fit", "Why"], PARTS, ["86pt", "150pt", None])}
-<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Drawings/Plate Mounting Drawing</code>.</p>
+<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Drawings/KIM Single-Board Plate Mounting Drawing</code>.</p>
 {h2(1, "KIM Board: a wire link in place of D5")}
 <p>D5 is a 1N5819 between the barrel jack and the power switch in Rev 1.0's files. It dropped <code>VCC</code> to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. Fit a wire link from one of its pads to the other instead: a clipped resistor leg does. On a board already built with the diode, remove it and fit the link.</p>
 <div class="side" style="grid-template-columns:3.2in 1fr">

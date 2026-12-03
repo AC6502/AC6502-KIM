@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 362" width="518mm" height="362mm" font-family="Helvetica, Arial, sans-serif"><!-- Made by Tools/forge from CAD/Assembly.json. Edit that, not this file. --><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#16202c"/></marker></defs><rect width="518" height="362" fill="#fff"/><g transform="translate(58 66)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 518 362" width="518mm" height="362mm" font-family="Helvetica, Arial, sans-serif"><!-- Made by Tools/forge from CAD/Parts/KIM Single-Board Plate/KIM Single-Board Plate.json. Edit that, not this file. --><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#16202c"/></marker></defs><rect width="518" height="362" fill="#fff"/><g transform="translate(58 66)">
 <line x1="5" y1="5" x2="5" y2="0" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
 <line x1="5" y1="5" x2="0" y2="5" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
 <line x1="295" y1="5" x2="295" y2="0" stroke="#c9d1da" stroke-width="0.12" stroke-dasharray="1 0.8"/>
@@ -185,7 +185,7 @@
 <line x1="308" y1="266" x2="308" y2="269" stroke="#1f5fbf" stroke-width="0.22" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="312.3" y="267.5" font-size="3.4" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 312.3 267.5)"></text>
 <text x="311" y="268.6" font-size="3.4" text-anchor="start" fill="#1f5fbf" font-weight="normal">3</text>
-<text x="150" y="276" font-size="3.2" text-anchor="middle" fill="#7b8794" font-weight="normal">Edge, from the front: one layer. A plate is three layers, each cut from Plate.svg, 9 mm in all.</text>
+<text x="150" y="276" font-size="3.2" text-anchor="middle" fill="#7b8794" font-weight="normal">Edge, from the front: one layer. A plate is three layers, each cut from KIM Single-Board Plate.svg, 9 mm in all.</text>
 </g>
 <text x="388" y="46" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">Holes</text>
 <text x="406" y="46" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">centres from the plate's back-left corner</text>
@@ -282,18 +282,19 @@
 <text x="388" y="179.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Outline 300 × 240, corners R5. Every hole goes through.</text>
 <text x="388" y="185.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Hole numbers are the mounting drawing’s, which says what each</text>
 <text x="388" y="189.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">hole is for.</text>
-<text x="388" y="194.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Material: 3 mm clear acrylic. Cut three layers from Plate.svg,</text>
-<text x="388" y="198.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">the cut file generated with this drawing, and stack them.</text>
-<text x="388" y="204.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All dimensions in mm.</text>
+<text x="388" y="194.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Material: 3 mm clear acrylic. Cut three layers from KIM</text>
+<text x="388" y="198.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Single-Board Plate.svg, the cut file generated with this</text>
+<text x="388" y="202.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">drawing, and stack them.</text>
+<text x="388" y="208.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All dimensions in mm.</text>
 <rect x="388" y="290" width="118" height="37" fill="none" stroke="#16202c" stroke-width="0.4"/>
 <text x="390.5" y="295" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Part</text>
-<text x="414" y="295" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="bold">KIM base plate</text>
+<text x="414" y="295" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="bold">KIM Single-Board Plate</text>
 <line x1="388" y1="297.4" x2="506" y2="297.4" stroke="#16202c" stroke-width="0.2"/>
 <text x="390.5" y="302.4" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Material</text>
 <text x="414" y="302.4" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">3 mm clear acrylic, three layers</text>
 <line x1="388" y1="304.8" x2="506" y2="304.8" stroke="#16202c" stroke-width="0.2"/>
 <text x="390.5" y="309.8" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Cut file</text>
-<text x="414" y="309.8" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">CAD/Parts/Plate/Plate.svg</text>
+<text x="414" y="309.8" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">KIM Single-Board Plate.svg, in CAD/Parts</text>
 <line x1="388" y1="312.2" x2="506" y2="312.2" stroke="#16202c" stroke-width="0.2"/>
 <text x="390.5" y="317.2" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Scale</text>
 <text x="414" y="317.2" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">1:1 printed at full size</text>
@@ -301,8 +302,8 @@
 <text x="390.5" y="324.6" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Status</text>
 <text x="414" y="324.6" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="normal">Approved by the owner, 2026-11-30</text>
 <line x1="411.5" y1="290" x2="411.5" y2="327" stroke="#16202c" stroke-width="0.2"/>
-<text x="12" y="17" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">KIM base plate: dimensioned drawing</text>
+<text x="12" y="17" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">KIM Single-Board Plate: dimensioned drawing</text>
 <text x="12" y="25" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">The plate as it is cut. Where its holes are for, and how it goes together, is the mounting drawing.</text>
 <line x1="12" y1="351" x2="506" y2="351" stroke="#16202c" stroke-width="0.25"/>
-<text x="12" y="356" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/Plate Drawing.svg · three layers of 3 mm clear acrylic</text>
+<text x="12" y="356" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/KIM Single-Board Plate Drawing.svg · three layers of 3 mm clear acrylic</text>
 <text x="506" y="356" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

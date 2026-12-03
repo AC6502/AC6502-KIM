@@ -39,7 +39,7 @@ def pages(G):
     p3 = f'''
 <h2>The parts that matter</h2>
 {table(["Where", "Fit", "Why"], PARTS, ["86pt", "150pt", None])}
-<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Drawings/Plate Mounting Drawing</code>. Both revisions of the KIM Board fit the same plate.</p>
+<p style="margin-top:4pt">The base plate, the screws, the standoffs and the feet are in <code>CAD/Drawings/KIM Single-Board Plate Mounting Drawing</code>. Both revisions of the KIM Board fit the same plate.</p>
 <h2>Check the KIM Board with the meter, with no power on</h2>
 <p>Use the continuity beep, with every chip in its socket.</p>
 {table(["From", "To", "What this checks", "Expect"], [

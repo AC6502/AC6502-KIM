@@ -22,7 +22,7 @@ def boards_page(G):
              'A KIM Board Rev 1.0 is in the KIM Rev 1.0 guide: it takes a wire link this guide doesn\'t cover.')
     return f'''
 {h2(None, "The boards in this build")}
-<p>The KIM is built one of two ways on the same base plate. <b>The KIM Board</b> is the whole computer on one board, and the build this guide is for. <b>The four-board build</b> is the KIM as it was first made, from cards and helpers: the Keypad Card in a COB Backplane Helper, a VCS Main Board, the Keypad LCD Helper and the Keypad Helper, with two breadboards and the COB's Breadboard Helper. Its KIM boards are below; the Backplane Helper and the Breadboard Helper are in the COB's guides, and the Main Board in the VCS's.</p>
+<p>The KIM is built one of two ways, each with its own base plate; the two plates have the same holes. <b>The KIM Board</b> is the whole computer on one board, and the build this guide is for. <b>The four-board build</b> is the KIM as it was first made, from cards and helpers: the Keypad Card in a COB Backplane Helper, a VCS Main Board, the Keypad LCD Helper and the Keypad Helper, with two breadboards and the COB's Breadboard Helper. Its KIM boards are below; the Backplane Helper and the Breadboard Helper are in the COB's guides, and the Main Board in the VCS's.</p>
 <h3>The KIM Board build</h3>
 {boards_table(G, NEEDS, kim)}
 <h3>The four-board build: its KIM boards</h3>

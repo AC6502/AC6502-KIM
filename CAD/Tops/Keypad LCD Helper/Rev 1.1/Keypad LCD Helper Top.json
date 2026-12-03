@@ -45,7 +45,7 @@
    "CAD/Models/Keypad LCD Helper/Rev 1.1/Keypad LCD Helper.step",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Assembly.json",
+  "placed_by": "CAD/Parts/KIM Multi-Board Plate/KIM Multi-Board Plate.json",
   "notes": [
    "J3+J1+J2: 2.05 mm of acrylic left at the board's edge, kept, because it holds the top together",
    "J3+J1+J2: opening reaches the board's edge, a notch in the outline",
