@@ -12822,6 +12822,28 @@
 			(uuid "a0cac570-84ea-4193-affa-5569f393a0e4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../../Models/Breadboard 830 White.stpZ"
+			(offset
+				(xyz 84.5 -33.85 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+		(model "${KIPRJMOD}/../../../Models/Breadboard 830 White.stpZ"
+			(offset
+				(xyz 84.5 -87.85 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal"
 		(layer "F.Cu")
