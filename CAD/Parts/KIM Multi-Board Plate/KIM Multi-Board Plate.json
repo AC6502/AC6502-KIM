@@ -21,7 +21,7 @@
     {"board": "Keypad Helper", "rev": "1.1", "at": [190, 80], "rot": 0, "label": [240, 156]}
    ],
    "space": [
-    {"at": [10, 125], "size": [165, 95], "text": "Two breadboards and the Breadboard Helper go here. No holes."}
+    {"at": [10, 118.5], "size": [165, 108], "text": "Two breadboards and the Breadboard Helper go here. No holes."}
    ]
   }
  ],
