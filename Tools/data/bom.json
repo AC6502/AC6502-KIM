@@ -19,14 +19,6 @@
     "other": ""
    },
    {
-    "part": "Shunt, 2.54 mm",
-    "digikey": "S9337-ND",
-    "mouser": "",
-    "qty": 2,
-    "refs": "J1, J3",
-    "other": ""
-   },
-   {
     "part": "Female header 1×16, 2.54 mm",
     "digikey": "S7014-ND",
     "mouser": "",
@@ -86,14 +78,6 @@
     "mouser": "",
     "qty": 1,
     "refs": "J6",
-    "other": ""
-   },
-   {
-    "part": "Shunt, 2.54 mm",
-    "digikey": "S9337-ND",
-    "mouser": "",
-    "qty": 2,
-    "refs": "J1, J3",
     "other": ""
    },
    {
