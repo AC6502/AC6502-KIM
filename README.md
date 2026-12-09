@@ -3,7 +3,7 @@
 
 ![6502-KIM.png](./Images/6502-KIM.png)
 
-*(Image shows the alternative Main Board configuration — preferred Backplane/Backplane Pro build pictured separately)*
+*A render of the KIM Board Rev 1.1. Photos of real builds are under [Photos](#photos).*
 
 An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 
@@ -34,6 +34,7 @@ An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 - [Which revision to make](#which-revision-to-make)
 - [Works with the stock BIOS](#works-with-the-stock-bios)
 - [Firmware](#firmware)
+- [Photos](#photos)
 - [CAD](#cad)
 - [Production](#production)
 - [Schematics](#schematics)
@@ -309,6 +310,13 @@ Whether each board works with the stock BIOS, and what it takes if not. The stoc
 The **KC Monitor** is a 6502 assembly language cartridge ROM for the KIM system. It burns to the Keypad Card's AT28C64 and turns the card into a KIM-1-style hex monitor: browse and edit memory and execute code from the 24-key keypad and 16×2 LCD, with a concurrent Wozmon-compatible serial monitor over the Serial Card when one is fitted. See [`Firmware/KC Monitor/README.md`](./Firmware/KC%20Monitor/README.md).
 
 It is the only firmware in this repository — the Keypad Helper and Keypad LCD Helper are hardware-only boards and run no code.
+
+## Photos
+
+Photos of the KIM as it was built, from separate boards (the KIM Board isn't built yet). They're in `Images/Photos/`, a folder for each revision, and each is named for the build it shows, since some are of builds that have changed since. The picture at the top of this README is a render.
+
+- **[KIM from above](Images/Photos/Rev%201.0/KIM%20from%20above.jpg)** (Rev 1.0): The KIM Rev 1.0 as built from separate boards, from above, with the LED latch wired on its breadboard.
+- **[KIM with GPIO Card](Images/Photos/Rev%201.0/KIM%20with%20GPIO%20Card.png)** (Rev 1.0): An early KIM Rev 1.0, built from separate boards with the GPIO Card driving the keypad and the LCD, before the Keypad Card. No longer the recommended build.
 
 ## CAD
 `CAD/`
