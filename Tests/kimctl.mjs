@@ -7,7 +7,7 @@
 //   kimctl read AAAA[.BBBB]      memory, as the monitor shows it
 //   kimctl write AAAA HH HH ...  deposit bytes
 //   kimctl run AAAA [--ms N]     run a program as a subroutine, then ESC if it hasn't returned
-//   kimctl programs [NAME]       build, load and run the series' programs
+//   kimctl programs [NAME]       build, load and run 6502-ASM's KIM programs
 //   kimctl compare               info and programs on the machine and on the KIMULATOR, side by side
 //
 //   --port PATH   the serial port (default: KIM_PORT, then the first /dev/cu.usbserial-*)
@@ -36,7 +36,7 @@ const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DEV = resolve(REPO, '../..')
 const KC_MONITOR = join(REPO, 'Firmware/KC Monitor/KC Monitor.bin')
 const BIOS = join(DEV, 'NodeJS/6502-KIMULATOR/assets/roms/BIOS.bin')
-const PROGRAMS = join(DEV, 'YouTube/6502-ASSEMBLY/01-KIM/Programs')
+const PROGRAMS = join(DEV, 'Assembly/6502-ASM')
 
 const BAUD = '19200'
 const ESC = '\x1b'
@@ -228,14 +228,14 @@ async function info(kim, options = {}) {
   return result
 }
 
+/** Every program in 6502-ASM built for the KIM: a folder whose Makefile links with
+ *  6502-KIM.cfg. The folder, the source and the .bin share the program's name. */
 function findPrograms(wanted) {
   const found = []
-  for (const episode of readdirSync(PROGRAMS).sort()) {
-    const folder = join(PROGRAMS, episode)
-    if (!/^\d/.test(episode)) continue
-    for (const name of readdirSync(folder)) {
-      if (existsSync(join(folder, name, 'Makefile')) && (!wanted || name === wanted)) found.push({ episode, name, folder: join(folder, name) })
-    }
+  for (const name of readdirSync(PROGRAMS).sort()) {
+    const makefile = join(PROGRAMS, name, 'Makefile')
+    if (!existsSync(makefile) || !/^CONFIG\s*=\s*6502-KIM\s*$/m.test(readFileSync(makefile, 'utf8'))) continue
+    if (!wanted || name === wanted) found.push({ name, folder: join(PROGRAMS, name) })
   }
   return found
 }
