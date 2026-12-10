@@ -7,7 +7,7 @@
 //   kimctl read AAAA[.BBBB]      memory, as the monitor shows it
 //   kimctl write AAAA HH HH ...  deposit bytes
 //   kimctl run AAAA [--ms N]     run a program as a subroutine, then ESC if it hasn't returned
-//   kimctl programs [NAME]       build, load and run 6502-ASM's KIM programs
+//   kimctl programs [NAME]       build, load and run AC6502-ASM's KIM programs
 //   kimctl compare               info and programs on the machine and on the KIMULATOR, side by side
 //
 //   --port PATH   the serial port (default: KIM_PORT, then the first /dev/cu.usbserial-*)
@@ -228,13 +228,13 @@ async function info(kim, options = {}) {
   return result
 }
 
-/** Every program in 6502-ASM built for the KIM: a folder whose Makefile links with
+/** Every program in AC6502-ASM built for the KIM: a folder whose Makefile links with
  *  6502-KIM.cfg. The folder, the source and the .bin share the program's name. */
 function findPrograms(wanted) {
   const found = []
   for (const name of readdirSync(PROGRAMS).sort()) {
     const makefile = join(PROGRAMS, name, 'Makefile')
-    if (!existsSync(makefile) || !/^CONFIG\s*=\s*6502-KIM\s*$/m.test(readFileSync(makefile, 'utf8'))) continue
+    if (!existsSync(makefile) || !/^CONFIG\s*=\s*AC6502-KIM\s*$/m.test(readFileSync(makefile, 'utf8'))) continue
     if (!wanted || name === wanted) found.push({ name, folder: join(PROGRAMS, name) })
   }
   return found

@@ -1,4 +1,4 @@
-# Bill of materials: 6502-KIM
+# Bill of materials: AC6502-KIM
 
 Every part for every board in this repository, by revision, with supplier numbers.
 
@@ -55,7 +55,7 @@ The keycaps are clear, with a separate cap, so a printed legend sits inside each
 
 The base plate, the screws, the standoffs and the feet are in the [KIM Single-Board Plate's mounting drawing](./CAD/Drawings/KIM%20Single-Board%20Plate%20Mounting%20Drawing.png).
 
-U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [6502-BIOS](https://github.com/AC6502/AC6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
+U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
 
 **Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. No KIM Board has been built yet, so anything the first build finds goes into this note. Rev 1.1's changes: The [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) has D5's link as change 1, with a figure.
 - **D5: fit a wire link in its place,** from one pad to the other, not a 1N5819. The diode dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. On a board already built with the diode, remove it and fit the link. Use a centre-positive 5 V supply: nothing on the board protects it from a reversed one.

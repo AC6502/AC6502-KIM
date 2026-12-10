@@ -297,5 +297,5 @@
 <text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">KIM Multi-Board Plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
 <line x1="34" y1="452.15" x2="564" y2="452.15" stroke="#16202c" stroke-width="0.25"/>
-<text x="34" y="457.15" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/KIM Multi-Board Plate Mounting Drawing.svg · three layers of 3 mm opaque acrylic</text>
+<text x="34" y="457.15" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">AC6502-KIM · CAD/Drawings/KIM Multi-Board Plate Mounting Drawing.svg · three layers of 3 mm opaque acrylic</text>
 <text x="564" y="457.15" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

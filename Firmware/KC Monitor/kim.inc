@@ -1,5 +1,5 @@
 ; =============================================================================
-;   kim.inc — Machine include file for the 6502-KIM running KC Monitor
+;   kim.inc — Machine include file for the AC6502-KIM running KC Monitor
 ; =============================================================================
 ;
 ;   CPU:       WDC 65C02S

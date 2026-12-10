@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // check-schematics — evaluate the KIM Board's address decoding from its schematic.
 //
-// Built on 6502-ACE's Tests/check-schematics.mjs, for the same reason: the ACE's bank latch was
+// Built on AC6502-ACE's Tests/check-schematics.mjs, for the same reason: the ACE's bank latch was
 // wrong twice, and both times the logic looked right on paper. So this does not trust anyone's
 // reading of the gates. It asks KiCad for the KIM Board's netlist, builds the glue logic from
 // the parts it finds there, and drives every address, as a read and as a write, with PHI2 high

@@ -984,7 +984,7 @@ SerInit:
 ; =============================================================================
 ;   ScRts, ScRtsLow and ScRxStore are the only places that write the ACIA
 ;   command register after InitSC, so the whole scheme lives here.  It is the
-;   BIOS Kernal's scheme (6502-BIOS v2.0.1 and the reissued v1.6, Kernal.asm),
+;   BIOS Kernal's scheme (AC6502-BIOS v2.0.1 and the reissued v1.6, Kernal.asm),
 ;   not the naive one, and for the reasons the bench found on a real R6551 on
 ;   2026-09-17:
 ;

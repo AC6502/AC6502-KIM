@@ -38,7 +38,7 @@ def power_on_page(G):
     return f'''
 {h2(None, "The programmed parts")}
 {table(["Part", "Program it with", "How"], [
-    ["U3 on the KIM Board, AT28C256", "A BIOS from 6502-BIOS: BIOS 1.x, from its <code>v1.x</code> branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
+    ["U3 on the KIM Board, AT28C256", "A BIOS from AC6502-BIOS: BIOS 1.x, from its <code>v1.x</code> branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
     ["U9 on the KIM Board, AT28C64", "<code>Firmware/KC Monitor/KC Monitor.bin</code> in this repository", "The same programmer"],
     ["The Keypad Card's AT28C64", "The same <code>KC Monitor.bin</code>, for the four-board build", "The same programmer"],
 ], ["110pt", "170pt", None])}

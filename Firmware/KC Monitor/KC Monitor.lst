@@ -6,7 +6,7 @@ Current file: KC Monitor.asm
 000000r 1               
 000000r 1               .include "kim.inc"
 000000r 2               ; =============================================================================
-000000r 2               ;   kim.inc — Machine include file for the 6502-KIM running KC Monitor
+000000r 2               ;   kim.inc — Machine include file for the AC6502-KIM running KC Monitor
 000000r 2               ; =============================================================================
 000000r 2               ;
 000000r 2               ;   CPU:       WDC 65C02S
@@ -1554,7 +1554,7 @@ Current file: KC Monitor.asm
 00031Dr 1               ; =============================================================================
 00031Dr 1               ;   ScRts, ScRtsLow and ScRxStore are the only places that write the ACIA
 00031Dr 1               ;   command register after InitSC, so the whole scheme lives here.  It is the
-00031Dr 1               ;   BIOS Kernal's scheme (6502-BIOS v2.0.1 and the reissued v1.6, Kernal.asm),
+00031Dr 1               ;   BIOS Kernal's scheme (AC6502-BIOS v2.0.1 and the reissued v1.6, Kernal.asm),
 00031Dr 1               ;   not the naive one, and for the reasons the bench found on a real R6551 on
 00031Dr 1               ;   2026-09-17:
 00031Dr 1               ;

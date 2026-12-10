@@ -5,7 +5,7 @@ The KIM's bench record: every bench session on the KIM, what it ran on, what it 
 - **[LOG.md](LOG.md):** the running log, newest first, one entry per session, from 2026-11-03.
 - **`logs/<date>-<label>/`:** each session's raw logs and summaries, as the tools wrote them.
 
-What the KIM's 2 MHz sessions found, with the ACE's, is in 6502-ACE's
+What the KIM's 2 MHz sessions found, with the ACE's, is in AC6502-ACE's
 [`Bench/2MHZ.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/2MHZ.md).
 
 ## What a log entry holds

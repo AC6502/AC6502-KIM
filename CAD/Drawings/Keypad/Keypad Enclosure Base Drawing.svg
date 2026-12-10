@@ -232,5 +232,5 @@
 <text x="12" y="17" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">Keypad enclosure base: dimensioned drawing</text>
 <text x="12" y="25" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">The base as it is printed, each hole numbered, and sections through its bosses.</text>
 <line x1="12" y1="615.016" x2="474.52" y2="615.016" stroke="#16202c" stroke-width="0.25"/>
-<text x="12" y="620.016" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-KIM · CAD/Drawings/Keypad/Keypad Enclosure Base Drawing.svg</text>
+<text x="12" y="620.016" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">AC6502-KIM · CAD/Drawings/Keypad/Keypad Enclosure Base Drawing.svg</text>
 <text x="474.52" y="620.016" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

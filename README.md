@@ -1,4 +1,4 @@
-6502-KIM
+AC6502-KIM
 ========
 
 ![6502-KIM.png](./Images/6502-KIM.png)
@@ -72,24 +72,24 @@ All AC6502 computers share:
 
 | Project | Description |
 |---------|-------------|
-| [6502-ACE](https://github.com/AC6502/AC6502-ACE) | All-in-one Computer Experience — A single board computer |
-| [6502-COB](https://github.com/AC6502/AC6502-COB) | Computer On a Backplane — Modular desktop computer with expandable card slots |
-| [6502-DEV](https://github.com/AC6502/AC6502-DEV) | Development Environment Vehicle — Emulation-based dev system |
-| [6502-KIM](https://github.com/AC6502/AC6502-KIM) | Keypad Input Monitor - KIM-1 inspired minimal computer (YOU ARE HERE) |
-| [6502-VCS](https://github.com/AC6502/AC6502-VCS) | Video Computer System — Cartridge-based retro gaming console |
+| [AC6502-ACE](https://github.com/AC6502/AC6502-ACE) | All-in-one Computer Experience — A single board computer |
+| [AC6502-COB](https://github.com/AC6502/AC6502-COB) | Computer On a Backplane — Modular desktop computer with expandable card slots |
+| [AC6502-DEV](https://github.com/AC6502/AC6502-DEV) | Development Environment Vehicle — Emulation-based dev system |
+| [AC6502-KIM](https://github.com/AC6502/AC6502-KIM) | Keypad Input Monitor - KIM-1 inspired minimal computer (YOU ARE HERE) |
+| [AC6502-VCS](https://github.com/AC6502/AC6502-VCS) | Video Computer System — Cartridge-based retro gaming console |
 
 ## Software
 
 | Project | Description |
 |---------|-------------|
-| [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The shared BIOS (kernel, monitor, BASIC) for all AC6502 computers |
+| [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The shared BIOS (kernel, monitor, BASIC) for all AC6502 computers |
 | [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) | Emulator for the whole family — desktop app, browser build, and a command line for scripted runs |
-| [6502-PRG](https://github.com/AC6502/AC6502-PRG) | Template project for writing assembly language programs |
-| [6502-CRT](https://github.com/AC6502/AC6502-CRT) | Template project for writing assembly language cartridges |
-| [6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly language example programs and demos |
-| [6502-BAS](https://github.com/AC6502/AC6502-BAS) | BASIC program listings |
-| [6502-WOZMON](https://github.com/AC6502/AC6502-WOZMON) | Wozmon as a standalone ROM |
-| [6502-NOP](https://github.com/AC6502/AC6502-NOP) | An all-NOP ROM, for probing a board during bring-up |
+| [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) | Template project for writing assembly language programs |
+| [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Template project for writing assembly language cartridges |
+| [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly language example programs and demos |
+| [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) | BASIC program listings |
+| [AC6502-WOZMON](https://github.com/AC6502/AC6502-WOZMON) | Wozmon as a standalone ROM |
+| [AC6502-NOP](https://github.com/AC6502/AC6502-NOP) | An all-NOP ROM, for probing a board during bring-up |
 | [6502-DOCS](https://github.com/acwright/6502-DOCS) | The documentation site — the guide, the printable reference cards, branding and label artwork |
 | [cffs](https://github.com/AC6502/AC6502-CFFS) | Builds CompactFlash disk images for the BIOS filesystem |
 | [bastok](https://github.com/AC6502/AC6502-BASTOK) | Tokenizes BASIC listings into `.prg` images, and back |
@@ -97,7 +97,7 @@ All AC6502 computers share:
 
 ## Hardware
 
-This repository contains KiCad 7.0+ PCB designs for the KIM-specific hardware. The KIM Board is the whole KIM on one board. Today's KIM, described after it, also uses boards, cards, and helpers from the [6502-COB](https://github.com/AC6502/AC6502-COB) project, and optionally from the [6502-VCS](https://github.com/AC6502/AC6502-VCS) project.
+This repository contains KiCad 7.0+ PCB designs for the KIM-specific hardware. The KIM Board is the whole KIM on one board. Today's KIM, described after it, also uses boards, cards, and helpers from the [AC6502-COB](https://github.com/AC6502/AC6502-COB) project, and optionally from the [AC6502-VCS](https://github.com/AC6502/AC6502-VCS) project.
 
 ### KIM Board
 `Hardware/KIM Board/`
@@ -191,32 +191,32 @@ The **breadboard headers** (J6) bring the whole bus and the eight I/O selects to
 The LED latch's schematic is the one-page KIM Demo sheet in [6502-DOCS](https://github.com/acwright/6502-DOCS). It decodes `$9400` with its own 74HC138 from `A10`–`A15`, so it doesn't need `IO6B`. `IO6B` on the breadboard headers offers the same select ready-made, for later circuits.
 
 ### Backplane / Backplane Pro
-[`Hardware/Backplane/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Backplane) *(6502-COB — preferred)*
+[`Hardware/Backplane/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Backplane) *(AC6502-COB — preferred)*
 
 Passive backplane providing 5 card slots with full bus interconnect across all slots. The **Backplane Pro** is an enhanced variant with integrated clock generation, reset circuitry, and power distribution.
 
 ### CPU Card
-[`Hardware/CPU Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/CPU%20Card) *(6502-COB — preferred)*
+[`Hardware/CPU Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/CPU%20Card) *(AC6502-COB — preferred)*
 
 Hosts the 65C02 CPU in a card form factor. Plugs into the Backplane or Backplane Pro.
 
 ### Memory Card
-[`Hardware/Memory Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Memory%20Card) *(6502-COB — preferred)*
+[`Hardware/Memory Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Memory%20Card) *(AC6502-COB — preferred)*
 
 Provides 32KB SRAM and 32KB EEPROM with address decoding logic. Plugs into the Backplane or Backplane Pro.
 
 ### Serial Card
-[`Hardware/Serial Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Serial%20Card) *(6502-COB)*
+[`Hardware/Serial Card/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Serial%20Card) *(AC6502-COB)*
 
 RS-232 serial communication via R6551AP ACIA and MAX232 level shifter. Optional — usually fitted, and required for the KC Monitor's serial monitor, but the KIM runs keypad-only without it.
 
 ### Backplane Helper
-[`Hardware/Backplane Helper/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Backplane%20Helper) *(6502-COB)*
+[`Hardware/Backplane Helper/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Backplane%20Helper) *(AC6502-COB)*
 
 Adds additional card slots to expand the total backplane configuration.
 
 ### Main Board
-[`Hardware/Main Board/`](https://github.com/AC6502/AC6502-VCS/tree/main/Hardware/Main%20Board) *(6502-VCS — alternative)*
+[`Hardware/Main Board/`](https://github.com/AC6502/AC6502-VCS/tree/main/Hardware/Main%20Board) *(AC6502-VCS — alternative)*
 
 An all-in-one board containing the 65C02 CPU, 32KB SRAM, 32KB EEPROM, clock, and reset circuitry. Can be used in place of the Backplane + CPU Card + Memory Card combination.
 
@@ -287,7 +287,7 @@ Each revision carries one of three labels:
 <!-- Stock BIOS: generated by Tools/bios/gen.py from Tools/data/bios.json. Edit that file, not this section. -->
 ## Works with the stock BIOS
 
-Whether each board works with the stock BIOS, and what it takes if not. The stock BIOS for the KIM is **BIOS 1.x**, from the `v1.x` branch of [6502-BIOS](https://github.com/AC6502/AC6502-BIOS). The ACE runs BIOS 2.x, for a 6502-PICOVDP. The KIM also runs BIOS 2.x: it has no video card, and the KC Monitor calls only Kernal routines (`InitSC`, `KernalInit`) that sit at the same addresses in both. The BIOS looks for each card in its own 1 KB window at boot, and uses only what it finds.
+Whether each board works with the stock BIOS, and what it takes if not. The stock BIOS for the KIM is **BIOS 1.x**, from the `v1.x` branch of [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS). The ACE runs BIOS 2.x, for a 6502-PICOVDP. The KIM also runs BIOS 2.x: it has no video card, and the KC Monitor calls only Kernal routines (`InitSC`, `KernalInit`) that sit at the same addresses in both. The BIOS looks for each card in its own 1 KB window at boot, and uses only what it finds.
 
 - **Compatible:** the BIOS finds the board and uses it, built from its parts list with the jumpers the [Jumpers](#jumpers) table gives. A card counts only on the window the BIOS expects; on another window it's the builder's experiment.
 - **After a step:** it works once the builder does what the entry names, beyond the parts list and the jumpers.
