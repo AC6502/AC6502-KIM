@@ -58,7 +58,7 @@ The base plate, the screws, the standoffs and the feet are in the [KIM Single-Bo
 U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
 
 **Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. No KIM Board has been built yet, so anything the first build finds goes into this note. Rev 1.1's changes: The [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) has D5's link as change 1, with a figure.
-- **D5: fit a wire link in its place,** from one pad to the other, not a 1N5819. The diode dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. On a board already built with the diode, remove it and fit the link. Use a centre-positive 5 V supply: nothing on the board protects it from a reversed one.
+- **D5: fit a wire link in its place,** from one pad to the other, not a 1N5819. The diode dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. On a board already built with the diode, remove it and fit the link. Use a center-positive 5 V supply: nothing on the board protects it from a reversed one.
 - **U2: fit the Hitachi HM62256LP-70 the parts list orders,** from Jameco, where the silkscreen says `AS6C62256` (see [Known issues](#known-issues)). Rev 1.1's silkscreen names the Hitachi.
 - **The ACIA's crystal jumpers can't be added.** Rev 1.1's R24, C27, JP2 and JP3 let an R65C51P or a W65C51 run; a Rev 1.0 has no pads for them, so fit the R6551AP, which needs none.
 - **The silkscreen** says `SERIAL (DCE)` at J2 where a Rev 1.0's says `DB9 FEMALE (DCE)`, and draws the two breadboards at their measured size, 165 × 54 mm each, where a Rev 1.0's outlines are 165.1 × 57.15 mm. The same breadboards fit both.
@@ -138,7 +138,7 @@ Cart files: [digikey.csv](BOM/KIM%20Board/Rev%201.1/digikey.csv), [mouser.csv](B
 | U13 | 1 | | Female header 1×16, 2.54 mm | [S7014-ND](https://www.digikey.com/en/products/filter?keywords=S7014-ND) |  |  |
 | The breadboards | 2 | | BusBoard BB830 breadboard | [4526-BB830-ND](https://www.digikey.com/en/products/filter?keywords=4526-BB830-ND) | [854-BB830](https://www.mouser.com/ProductDetail/854-BB830) |  |
 | SW1–SW24 | 24 | | Clear two-piece keycap for Cherry MX switches |  |  | [Amazon](https://www.amazon.com/dp/B0G2WJBLBC) |
-| J7 | 1 | | 5 V DC power supply, centre positive |  |  |  |
+| J7 | 1 | | 5 V DC power supply, center positive |  |  |  |
 | J2 | 1 | | Straight-through DB-9 serial cable |  |  |  |
 | J1, J3 | 2 | | Shunt, 2.54 mm, white: Amphenol 63429-202LF | [609-2997-ND](https://www.digikey.com/en/products/filter?keywords=609-2997-ND) | [649-63429-202LF](https://www.mouser.com/ProductDetail/649-63429-202LF) |  |
 
@@ -148,7 +148,7 @@ J6 is one footprint, built from three strips of header. U13 also takes a 1×16 p
 
 **Do not fit** R19: parallel with VR1 to make ~10 k.
 
-- **D6:** Green shown. The colour is the builder's choice.
+- **D6:** Green shown. The color is the builder's choice.
 - **J5:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **J7:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
 - **SW1–SW24:** Cherry MX2A RGB Blue, clear housing, as on the owner's Amazon kit. MX1A-E1NN (black housing) is the deeper-stocked alternative; Digi-Key CH196-ND, Mouser 540-MX1A-E1NN.
@@ -216,7 +216,7 @@ Cart files: [digikey.csv](BOM/KIM%20Board/Rev%201.0/digikey.csv), [mouser.csv](B
 | U13 | 1 | | Female header 1×16, 2.54 mm | [S7014-ND](https://www.digikey.com/en/products/filter?keywords=S7014-ND) |  |  |
 | The breadboards | 2 | | BusBoard BB830 breadboard | [4526-BB830-ND](https://www.digikey.com/en/products/filter?keywords=4526-BB830-ND) | [854-BB830](https://www.mouser.com/ProductDetail/854-BB830) |  |
 | SW1–SW24 | 24 | | Clear two-piece keycap for Cherry MX switches |  |  | [Amazon](https://www.amazon.com/dp/B0G2WJBLBC) |
-| J7 | 1 | | 5 V DC power supply, centre positive |  |  |  |
+| J7 | 1 | | 5 V DC power supply, center positive |  |  |  |
 | J2 | 1 | | Straight-through DB-9 serial cable |  |  |  |
 | J1, J3 | 2 | | Shunt, 2.54 mm, white: Amphenol 63429-202LF | [609-2997-ND](https://www.digikey.com/en/products/filter?keywords=609-2997-ND) | [649-63429-202LF](https://www.mouser.com/ProductDetail/649-63429-202LF) |  |
 
@@ -226,7 +226,7 @@ J6 is one footprint, built from three strips of header. U13 also takes a 1×16 p
 
 **Do not fit** D5, R19: parallel with VR1 to make ~10 k.
 
-- **D6:** Green shown. The colour is the builder's choice.
+- **D6:** Green shown. The color is the builder's choice.
 - **J5:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **J7:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
 - **SW1–SW24:** Cherry MX2A RGB Blue, clear housing, as on the owner's Amazon kit. MX1A-E1NN (black housing) is the deeper-stocked alternative; Digi-Key CH196-ND, Mouser 540-MX1A-E1NN.

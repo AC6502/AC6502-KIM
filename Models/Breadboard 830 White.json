@@ -2,25 +2,25 @@
  "_about": "A solderless breadboard's 3D model, which forge makes from this file (Tools/cad/breadboards.py): Models/Breadboard 830 White.stpZ beside it, gzipped STEP. breadboards.py stands two of them, snapped together, where the KIM Board's breadboards are stuck down (Tools/cad/breadboards.json).",
  "kind": "breadboard model",
  "name": "Breadboard 830 White",
- "what": "A full-size solderless breadboard, white, 830 tie points: 63 columns of 5 + 5 holes either side of the centre channel, and a pair of power rails along each long side, 50 holes each in ten groups of five; a red line by each + rail and a blue line by each - rail; column numbers, row letters and the rails' signs printed on it.",
- "source": "The owner's two BusBoard BB830s (the KIM Board's), measured with a caliper (2026-11-07, CAD/Parts/KIM Single-Board Plate): 165 long, 54 deep, 9.5 tall on the double-sided tape that holds them down. The layout (where the rails' groups start and end, which side each line is on, the column numbers at every fifth column with column 1 at the right, row A at the back, the letters at the ends) is read from the owner's photo of the four-board KIM (AC6502-DOCS docs/public/images/photos/kim.jpg). Guessed, from the photo's proportions and breadboards in general, not measured: the split of the 9.5 between breadboard (8.5) and tape (1.0); the holes' 1.0 mm square opening and the 1.5 mm skin they go through; the rails' inner row 7.62 from row A or J; the lines' 0.5 width and 1.75 from their row; the centre channel's 2.0 width and 2.5 depth; the seams' 0.6 width and depth; the corner radius 1.0; the text's 1.6 height. The real breadboard's print is not Bebas Neue; the project's own font stands in for it.",
- "frame": "Centred on the breadboard's middle in x and y, its long side along x, the back (row A's side) towards +y, column 1 towards +x; z 0 the tape's underside, which sits on the board. Millimetres.",
+ "what": "A full-size solderless breadboard, white, 830 tie points: 63 columns of 5 + 5 holes either side of the center channel, and a pair of power rails along each long side, 50 holes each in ten groups of five; a red line by each + rail and a blue line by each - rail; column numbers, row letters and the rails' signs printed on it.",
+ "source": "The owner's two BusBoard BB830s (the KIM Board's), measured with a caliper (2026-11-07, CAD/Parts/KIM Single-Board Plate): 165 long, 54 deep, 9.5 tall on the double-sided tape that holds them down. The layout (where the rails' groups start and end, which side each line is on, the column numbers at every fifth column with column 1 at the right, row A at the back, the letters at the ends) is read from the owner's photo of the four-board KIM (AC6502-DOCS docs/public/images/photos/kim.jpg). Guessed, from the photo's proportions and breadboards in general, not measured: the split of the 9.5 between breadboard (8.5) and tape (1.0); the holes' 1.0 mm square opening and the 1.5 mm skin they go through; the rails' inner row 7.62 from row A or J; the lines' 0.5 width and 1.75 from their row; the center channel's 2.0 width and 2.5 depth; the seams' 0.6 width and depth; the corner radius 1.0; the text's 1.6 height. The real breadboard's print is not Bebas Neue; the project's own font stands in for it.",
+ "frame": "Centered on the breadboard's middle in x and y, its long side along x, the back (row A's side) towards +y, column 1 towards +x; z 0 the tape's underside, which sits on the board. Millimeters.",
  "body": {
   "size": [165.0, 54.0, 9.5],
   "tape": 1.0,
   "tape_inset": 1.0,
   "radius": 1.0,
-  "colour": "plastic",
-  "tape_colour": "tape"
+  "color": "plastic",
+  "tape_color": "tape"
  },
  "pitch": 2.54,
- "hole": {"size": 1.0, "skin": 1.5, "colour": "contacts"},
+ "hole": {"size": 1.0, "skin": 1.5, "color": "contacts"},
  "terminals": {"columns": 63, "rows": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J"], "channel": 7.62},
  "rails": {"gap": 7.62, "groups": 10, "per_group": 5, "first_column": 3, "line_width": 0.5, "line_from_row": 1.75},
  "channel": {"width": 2.0, "depth": 2.5},
  "seams": {"width": 0.6, "depth": 0.6},
- "text": {"height": 1.6, "numbers_every": 5, "letters": true, "signs": true, "colour": "ink"},
- "colours": {
+ "text": {"height": 1.6, "numbers_every": 5, "letters": true, "signs": true, "color": "ink"},
+ "colors": {
   "plastic": [0.94, 0.93, 0.89],
   "tape": [0.85, 0.85, 0.85],
   "contacts": [0.28, 0.28, 0.28],

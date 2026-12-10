@@ -46,7 +46,7 @@ def pages(G):
 <p>D5 is a 1N5819 between the barrel jack and the power switch in Rev 1.0's files. It dropped <code>VCC</code> to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. Fit a wire link from one of its pads to the other instead: a clipped resistor leg does. On a board already built with the diode, remove it and fit the link.</p>
 <div class="side" style="grid-template-columns:3.2in 1fr">
 <div>{fig(marked('kim', [{'ref': 'D5', 'label': 'D5: the link', 'at': 'below'}, {'pad': 'J7:1', 'label': 'J7 pin 1', 'color': BLUE_, 'at': 'right'}, {'pad': 'SW27:2', 'label': 'SW27 pin 2', 'color': BLUE_, 'at': 'left'}], margin=6, min_w=40), "<b>Figure 1.</b> D5's two pads, beside the barrel jack, J7, and the power switch, SW27.")}</div>
-<div>{boxes("A wire link across D5's two pads, soldered on the underside.", "With the meter, power off: J7 pin 1, the jack's centre, beeps to SW27 pin 2.")}</div>
+<div>{boxes("A wire link across D5's two pads, soldered on the underside.", "With the meter, power off: J7 pin 1, the jack's center, beeps to SW27 pin 2.")}</div>
 </div>
 {h2(2, "Keypad Helper: U1 and U2 in sockets")}
 <p>For the four-board build. Rev 1.0's parts list fits U1 and U2 straight to the board. Fit them in sockets instead, as Rev 1.1 does: an 18-pin and a 14-pin, both 0.3 in, the ones in Rev 1.1's parts list. They fit Rev 1.0's holes; Rev 1.1 only adds their outline to the silkscreen. Fit the 5 mm pitch capacitors in Rev 1.0's parts list, and use Rev 1.0's own top, whose key windows are cut for its keys.</p>

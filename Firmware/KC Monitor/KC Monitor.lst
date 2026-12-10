@@ -227,7 +227,7 @@ Current file: KC Monitor.asm
 000000r 2               XFER_REMAIN         := $0317             ; 2 bytes — XModem byte count (output from XModemLoad; input to XModemSave)
 000000r 2               XFER_IO_SAVE        := $0319             ; 1 byte  — Saved IO_MODE during XModem transfer (internal use)
 000000r 2               
-000000r 2               BOOT_VECTOR         := $035B             ; 2 bytes — Boot redirect address, honoured by the BIOS
+000000r 2               BOOT_VECTOR         := $035B             ; 2 bytes — Boot redirect address, honored by the BIOS
 000000r 2                                                        ;   reset flow only.  INERT on a KIM: the cartridge
 000000r 2                                                        ;   owns the RESET vector, so the BIOS boot flow that
 000000r 2                                                        ;   reads this never runs.  KernalInit still zeroes it.
@@ -1352,7 +1352,7 @@ Current file: KC Monitor.asm
 00029Ar 1               ;   Installed in IRQ_PTR by CartReset and reached through the IRQ vector
 00029Ar 1               ;   trampoline (jmp (IRQ_PTR)).  Because the cartridge owns the IRQ, this
 00029Ar 1               ;   handler also dispatches BRK (which shares the vector) to BRK_PTR so
-00029Ar 1               ;   executed user code keeps its clean-return behaviour.
+00029Ar 1               ;   executed user code keeps its clean-return behavior.
 00029Ar 1               ;
 00029Ar 1               ;   The IRQ has two sources sharing the line: the R6551AP serial RX
 00029Ar 1               ;   and the keypad CA1 edge.  Serial is serviced first so a fast host stream

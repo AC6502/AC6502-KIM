@@ -782,7 +782,7 @@ PiaInit:
 ;   Installed in IRQ_PTR by CartReset and reached through the IRQ vector
 ;   trampoline (jmp (IRQ_PTR)).  Because the cartridge owns the IRQ, this
 ;   handler also dispatches BRK (which shares the vector) to BRK_PTR so
-;   executed user code keeps its clean-return behaviour.
+;   executed user code keeps its clean-return behavior.
 ;
 ;   The IRQ has two sources sharing the line: the R6551AP serial RX
 ;   and the keypad CA1 edge.  Serial is serviced first so a fast host stream

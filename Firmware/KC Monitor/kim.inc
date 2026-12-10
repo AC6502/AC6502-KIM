@@ -220,7 +220,7 @@ HW_VID              = %10000000          ; Bit 7: Video card    (IO 8) — absen
 XFER_REMAIN         := $0317             ; 2 bytes — XModem byte count (output from XModemLoad; input to XModemSave)
 XFER_IO_SAVE        := $0319             ; 1 byte  — Saved IO_MODE during XModem transfer (internal use)
 
-BOOT_VECTOR         := $035B             ; 2 bytes — Boot redirect address, honoured by the BIOS
+BOOT_VECTOR         := $035B             ; 2 bytes — Boot redirect address, honored by the BIOS
                                          ;   reset flow only.  INERT on a KIM: the cartridge
                                          ;   owns the RESET vector, so the BIOS boot flow that
                                          ;   reads this never runs.  KernalInit still zeroes it.

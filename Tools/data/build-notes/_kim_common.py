@@ -43,7 +43,7 @@ def power_on_page(G):
     ["The Keypad Card's AT28C64", "The same <code>KC Monitor.bin</code>, for the four-board build", "The same programmer"],
 ], ["110pt", "170pt", None])}
 {h2(None, "First power-on")}
-{boxes("J1, KIM ENABLE, on pins 1 and 2 (<code>KIM</code>), and J3 on pins 2 and 3 (page 2).", "VR1, the LCD's contrast trimmer, at its middle.", "A centre-positive 5 V supply in J7. Switch on with SW27.")}
+{boxes("J1, KIM ENABLE, on pins 1 and 2 (<code>KIM</code>), and J3 on pins 2 and 3 (page 2).", "VR1, the LCD's contrast trimmer, at its middle.", "A center-positive 5 V supply in J7. Switch on with SW27.")}
 <p>The LCD shows the KC Monitor's start screen, and a terminal on the serial port, if one is connected, shows the same:</p>
 <pre>KIM MONITOR v1.1
 --ESC TO START--</pre>
