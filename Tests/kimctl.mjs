@@ -35,7 +35,7 @@ import { fileURLToPath } from 'node:url'
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const DEV = resolve(REPO, '../..')
 const KC_MONITOR = join(REPO, 'Firmware/KC Monitor/KC Monitor.bin')
-const BIOS = join(DEV, 'NodeJS/6502-KIMULATOR/assets/roms/BIOS.bin')
+const BIOS = join(DEV, 'NodeJS/AC6502-KIMULATOR/assets/roms/BIOS.bin')
 const PROGRAMS = join(DEV, 'Assembly/AC6502-ASM')
 
 const BAUD = '19200'

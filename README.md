@@ -7,8 +7,8 @@ AC6502-KIM
 
 An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 
-> 📖 **Guide:** [AC6502 Documentation](https://acwright.github.io/6502-DOCS/) — the user's and programmer's guide for the whole family.
-> See [The KIM keypad add-on chapter](https://acwright.github.io/6502-DOCS/addons/kim).
+> 📖 **Guide:** [AC6502 Documentation](https://docs.ac6502.org/) — the user's and programmer's guide for the whole family.
+> See [The KIM keypad add-on chapter](https://docs.ac6502.org/addons/kim).
 
 ---
 
@@ -83,14 +83,14 @@ All AC6502 computers share:
 | Project | Description |
 |---------|-------------|
 | [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The shared BIOS (kernel, monitor, BASIC) for all AC6502 computers |
-| [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) | Emulator for the whole family — desktop app, browser build, and a command line for scripted runs |
+| [AC6502-EMULATOR](https://github.com/AC6502/AC6502-EMULATOR) | Emulator for the whole family — desktop app, browser build, and a command line for scripted runs |
 | [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) | Template project for writing assembly language programs |
 | [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Template project for writing assembly language cartridges |
 | [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly language example programs and demos |
 | [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) | BASIC program listings |
 | [AC6502-WOZMON](https://github.com/AC6502/AC6502-WOZMON) | Wozmon as a standalone ROM |
 | [AC6502-NOP](https://github.com/AC6502/AC6502-NOP) | An all-NOP ROM, for probing a board during bring-up |
-| [6502-DOCS](https://github.com/acwright/6502-DOCS) | The documentation site — the guide, the printable reference cards, branding and label artwork |
+| [AC6502-DOCS](https://github.com/AC6502/AC6502-DOCS) | The documentation site — the guide, the printable reference cards, branding and label artwork |
 | [cffs](https://github.com/AC6502/AC6502-CFFS) | Builds CompactFlash disk images for the BIOS filesystem |
 | [bastok](https://github.com/AC6502/AC6502-BASTOK) | Tokenizes BASIC listings into `.prg` images, and back |
 | [bin2woz](https://github.com/acwright/bin2woz) | Converts a binary into a Wozmon serial upload |
@@ -188,7 +188,7 @@ The **breadboard headers** (J6) bring the whole bus and the eight I/O selects to
 - At boot, the Kernal probes for the cards it knows, and the probe reads and writes their windows. A circuit in a window other than IO6 should expect to be read and written at boot.
 - A circuit that pulls `HRDB` (`EXP0`/`EXP1`) low takes `$C000–$FFFF` from the ROM, as a cartridge does. D1 keeps it from switching the KIM on.
 
-The LED latch's schematic is the one-page KIM Demo sheet in [6502-DOCS](https://github.com/acwright/6502-DOCS). It decodes `$9400` with its own 74HC138 from `A10`–`A15`, so it doesn't need `IO6B`. `IO6B` on the breadboard headers offers the same select ready-made, for later circuits.
+The LED latch's schematic is the one-page KIM Demo sheet in [AC6502-DOCS](https://github.com/AC6502/AC6502-DOCS). It decodes `$9400` with its own 74HC138 from `A10`–`A15`, so it doesn't need `IO6B`. `IO6B` on the breadboard headers offers the same select ready-made, for later circuits.
 
 ### Backplane / Backplane Pro
 [`Hardware/Backplane/`](https://github.com/AC6502/AC6502-COB/tree/main/Hardware/Backplane) *(AC6502-COB — preferred)*
@@ -240,7 +240,7 @@ Unlike every other card in the family, the Keypad Card **overlays the top of the
 | `$E000–$FFF9` | Cartridge ROM (AT28C64, 8KB) |
 | `$FFFA–$FFFF` | CPU vectors (NMI, RESET, IRQ) — the cartridge's own |
 
-This takeover is the reason the KIM behaves differently from every other system in the family, and it is why the KIM is not currently emulated by the [emulator](https://github.com/acwright/6502-EMULATOR) or the [DEV board](https://github.com/AC6502/AC6502-DEV).
+This takeover is the reason the KIM behaves differently from every other system in the family, and it is why the KIM is not currently emulated by the [emulator](https://github.com/AC6502/AC6502-EMULATOR) or the [DEV board](https://github.com/AC6502/AC6502-DEV).
 
 ### Keypad Helper
 `Hardware/Keypad Helper/`
