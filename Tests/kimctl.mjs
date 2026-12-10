@@ -234,7 +234,7 @@ function findPrograms(wanted) {
   const found = []
   for (const name of readdirSync(PROGRAMS).sort()) {
     const makefile = join(PROGRAMS, name, 'Makefile')
-    if (!existsSync(makefile) || !/^CONFIG\s*=\s*AC6502-KIM\s*$/m.test(readFileSync(makefile, 'utf8'))) continue
+    if (!existsSync(makefile) || !/^CONFIG\s*=\s*6502-KIM\s*$/m.test(readFileSync(makefile, 'utf8'))) continue
     if (!wanted || name === wanted) found.push({ name, folder: join(PROGRAMS, name) })
   }
   return found
