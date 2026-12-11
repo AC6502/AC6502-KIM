@@ -45,7 +45,7 @@
    "CAD/Boards/Keypad Helper/Rev 1.0/Outline.json",
    "CAD/Boards/Keypad Helper/Rev 1.0/Parts.json",
    "CAD/Tops/Keypad Helper/Rev 1.0/Keypad Helper Top.json",
-   "Tools/cad/standards.json"
+   "FORGE:cad/standards.json"
   ],
   "notes": [
    "Keypad LCD Helper|J3+Keypad LCD Helper|J1+Keypad LCD Helper|J2: would have left 1.95 mm of acrylic at the board's edge, less than 3 mm, so it runs out through the edge",

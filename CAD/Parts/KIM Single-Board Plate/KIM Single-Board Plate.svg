@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Made by Tools/forge from CAD/Parts/KIM Single-Board Plate/KIM Single-Board Plate.json and its boards' measured data, CAD/Boards. Edit that, not this file. -->
+<!-- Made by forge from CAD/Parts/KIM Single-Board Plate/KIM Single-Board Plate.json and its boards' measured data, CAD/Boards. Edit that, not this file. -->
 <!-- The plate as the computer is used, seen from above: front edge at the bottom. One 3 mm layer; cut 3. -->
 <svg xmlns="http://www.w3.org/2000/svg" width="300mm" height="240mm" viewBox="0 0 300 240" version="1.1" style="background-color:rgb(255,255,255)">
 <path d="M5,0 L295,0 A5,5 0 0,1 300,5 L300,235 A5,5 0 0,1 295,240 L5,240 A5,5 0 0,1 0,235 L0,5 A5,5 0 0,1 5,0z" fill="rgb(0,0,0)" stroke-linecap="round" stroke-linejoin="round" />

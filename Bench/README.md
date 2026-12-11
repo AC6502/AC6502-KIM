@@ -15,9 +15,9 @@ the jumpers and switches; the clock; the ROM; the program; the result; the log f
 session is logged in the repository of the machine it ran on, so every session on the KIM is here, whichever boards
 it's built from. Each other repository whose board a session used has a one-line pointer back here.
 
-The bench tools in `Tools/bench/` write this log themselves: each run needs a session and its setup, saves its raw
+The bench tools in forge's `bench/` write this log themselves: each run needs a session and its setup, saves its raw
 text and summary in the session's `logs/<date>-<label>/`, and rewrites the session's entry at the top of `LOG.md`
-([`Tools/bench/README.md`](../Tools/bench/README.md)). `Tests/kimctl.mjs`, which drives the KIM over serial and
+([forge's `bench/README.md`](https://github.com/AC6502/AC6502-FORGE/blob/main/bench/README.md)). `Tests/kimctl.mjs`, which drives the KIM over serial and
 compares it with the KIMULATOR, writes its own files: put them in the session's folder, and the entry by hand.
 
 ## The folders

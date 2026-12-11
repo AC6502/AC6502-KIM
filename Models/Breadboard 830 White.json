@@ -1,5 +1,5 @@
 {
- "_about": "A solderless breadboard's 3D model, which forge makes from this file (Tools/cad/breadboards.py): Models/Breadboard 830 White.stpZ beside it, gzipped STEP. breadboards.py stands two of them, snapped together, where the KIM Board's breadboards are stuck down (Tools/cad/breadboards.json).",
+ "_about": "A solderless breadboard's 3D model, which forge makes from this file (forge's cad/breadboards.py): Models/Breadboard 830 White.stpZ beside it, gzipped STEP. breadboards.py stands two of them, snapped together, where the KIM Board's breadboards are stuck down (forge's cad/breadboards.json).",
  "kind": "breadboard model",
  "name": "Breadboard 830 White",
  "what": "A full-size solderless breadboard, white, 830 tie points: 63 columns of 5 + 5 holes either side of the center channel, and a pair of power rails along each long side, 50 holes each in ten groups of five; a red line by each + rail and a blue line by each - rail; column numbers, row letters and the rails' signs printed on it.",

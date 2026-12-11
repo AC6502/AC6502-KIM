@@ -43,7 +43,7 @@
   "from": [
    "CAD/Boards/Keypad LCD Helper/Rev 1.0/Outline.json",
    "CAD/Boards/Keypad LCD Helper/Rev 1.0/Parts.json",
-   "Tools/cad/standards.json"
+   "FORGE:cad/standards.json"
   ],
   "notes": [
    "J3+J1+J2: 2.06 mm of acrylic left at the board's edge, kept, because it holds the top together",
