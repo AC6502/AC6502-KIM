@@ -85,6 +85,8 @@ Then start with [the KIM in the docs](https://docs.ac6502.org/addons/kim).
   Board's schematics, and driving a KIM over serial), **[Libraries/README.md](Libraries/README.md)** and
   **[Bench/README.md](Bench/README.md)** (every bench session on the KIM).
 - **Schematics** as PDFs, in [Schematics/](Schematics/).
+- **[Docs/CONTRIBUTING.md](Docs/CONTRIBUTING.md):** changing a board or a data file, the files the tools write,
+  and the checks to run.
 
 AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
 [the family in the docs](https://docs.ac6502.org/family/).
