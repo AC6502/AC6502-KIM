@@ -75,7 +75,7 @@ The card slot takes one COB card or one ACE or VCS cartridge. The 6502 BUS heade
 
 The bottom-left of the board holds two snap-together breadboards, each 6.5 × 2.25 in, as on today's KIM. The breadboards are where circuits are built: the **breadboard circuits**, the LED latch at `$9400` first. Nothing is mounted under them.
 
-The **breadboard headers** (J6) bring the whole bus and the eight I/O selects to the breadboards. They are one straight strip of female headers just above the breadboards, which jumper wires plug into: a 1×20, a 1×20 and a 1×10, left to right, with one empty pitch between them.
+The **breadboard headers** (J6) bring the whole bus and the eight I/O selects to the breadboards. They are one straight strip of female headers just above the breadboards, which jumper wires plug into: a 1×20, a 1×20 and a 1×10, left to right, with one empty pitch between them. No board plugs onto them. They are not the 6502 BUS header: that name means only J5, the 2×20 box header.
 
 | Header | Pins, left to right |
 |---|---|

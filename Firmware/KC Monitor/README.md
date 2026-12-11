@@ -103,6 +103,12 @@ The serial monitor speaks the Apple-1 Wozmon command language at **19200 baud,
 Because the serial and keypad monitors share the same memory, a serial deposit is
 visible on the LCD at the next refresh, and vice versa.
 
+**Leave `$0300` and `$0301` alone.** They hold `IRQ_PTR`, which points at the
+cartridge's interrupt handler, and the keypad and the serial input both run on
+interrupts. A deposit there sends the next interrupt somewhere else, and the KIM
+stops answering. It looks like a broken serial link, but isn't one: press reset,
+which puts `IRQ_PTR` back.
+
 #### Two departures from original Wozmon
 
 The syntax is Wozmon's, byte for byte; two behaviours are not.
@@ -220,6 +226,7 @@ Card ACIA — and marks the RAM this monitor owns:
 |--------|--------------|
 | `$40–$51` | Monitor and Wozmon parser state (zero page) |
 | `$0200–$027F` | Wozmon line buffer — **live**, despite `6502.inc` calling this page the Kernal's input ring |
+| `$0300–$0301` | `IRQ_PTR`, pointing at the cartridge's interrupt handler (see *Serial Monitor*) |
 | `$0400–$04FF` | Serial RX ring, filled by the cartridge's IRQ handler |
 
 Two consequences catch programs written against the family include: `Chrin` and
