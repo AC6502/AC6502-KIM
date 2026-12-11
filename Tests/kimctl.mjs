@@ -33,10 +33,10 @@ import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const REPO = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const DEV = resolve(REPO, '../..')
+const REPOS = resolve(REPO, '..') // the AC6502 repositories sit side by side
 const KC_MONITOR = join(REPO, 'Firmware/KC Monitor/KC Monitor.bin')
-const BIOS = join(DEV, 'NodeJS/AC6502-KIMULATOR/assets/roms/BIOS.bin')
-const PROGRAMS = join(DEV, 'Assembly/AC6502-ASM')
+const BIOS = join(REPOS, 'AC6502-KIMULATOR/assets/roms/BIOS.bin')
+const PROGRAMS = join(REPOS, 'AC6502-ASM')
 
 const BAUD = '19200'
 const ESC = '\x1b'
