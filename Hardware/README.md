@@ -3,14 +3,14 @@
 The KiCad designs for the KIM's own boards, one folder for each board, with a folder for each revision inside it. This
 page has each board in detail, the boards the KIM borrows from the COB and the VCS, and what applies to them all.
 Which revision to make is in the [front README](../README.md#which-revision-to-make), and every revision's history is
-in [REVISIONS.md](../REVISIONS.md). The designs open in KiCad 7.0 or later.
+in [REVISIONS.md](../REVISIONS.md). The designs open in KiCad 10 or later.
 
 The KIM Board is the whole KIM on one board. Today's KIM, described after it, also uses boards, cards, and helpers from the [AC6502-COB](https://github.com/AC6502/AC6502-COB) project, and optionally from the [AC6502-VCS](https://github.com/AC6502/AC6502-VCS) project.
 
 ## KIM Board
 `Hardware/KIM Board/`
 
-*Both revisions' schematics pass their checks (see [Checking the schematics](../Tests/README.md#checking-the-schematics)), and both PCBs are finished and exported for production (`Production/KIM Board/`). Rev 1.0's boards have been made (JLCPCB order Y100), and a Rev 1.0 is built with the parts list's Hitachi HM62256LP-70 RAM and the build notes in [BOM.md](../BOM.md#build-notes). No board has been built or tested yet.*
+*Both revisions' schematics pass their checks (see [Checking the schematics](../Tests/README.md#checking-the-schematics)), and both PCBs are finished and exported for production (`Production/KIM Board/`). Rev 1.0's boards have been made (JLCPCB order Y100), and a Rev 1.0 can be built with the parts list's Hitachi HM62256LP-70 RAM and the build notes in [BOM.md](../BOM.md#build-notes). No board has been built or tested yet.*
 
 One through-hole board that joins every part of today's KIM. The computer itself (CPU, RAM, ROM, glue logic and the I/O decode) is the ACE Board Rev 1.1's. The clock, the reset and the power input are the Backplane Pro Rev 1.1's. The serial port is the Serial Card's, and the keypad, the LCD and the KC Monitor are the Keypad Card's, Keypad Helper's and Keypad LCD Helper's. The card slot and the 6502 BUS header are the Backplane Helper's. The keypad, the LCD, the card slot and the 6502 BUS header sit exactly where they are on today's KIM, and the board fits today's base plate. Provides:
 
