@@ -9,7 +9,7 @@ The **KIM** (Keypad Input Monitor) is a 65C02 computer in the spirit of the KIM-
 display run the KC Monitor, to read and change memory and run programs, with BASIC over its serial port and
 breadboards beside the keypad for circuits of your own.
 
-**[Website](https://ac6502.org/kim)** · **[Docs](https://docs.ac6502.org/addons/kim)** · **[Build it](#build-it)** · **[Buy boards](https://www.tindie.com/stores/acwrightdesign/)**
+**[Website](https://ac6502.org/kim)** · **[Docs](https://docs.ac6502.org/kim)** · **[Build it](#build-it)** · **[Buy boards](https://www.tindie.com/stores/acwrightdesign/)**
 
 ## What's on the board
 
@@ -71,7 +71,7 @@ Each revision carries one of three labels:
 6. **House it,** if you like: the base plates, the keypad's enclosure, the printed parts and the keycap legends are
    in [CAD/README.md](CAD/README.md).
 
-Then start with [the KIM in the docs](https://docs.ac6502.org/addons/kim).
+Then start with [the KIM in the docs](https://docs.ac6502.org/kim).
 
 ## More in this repository
 
@@ -88,8 +88,7 @@ Then start with [the KIM in the docs](https://docs.ac6502.org/addons/kim).
 - **[Docs/CONTRIBUTING.md](Docs/CONTRIBUTING.md):** changing a board or a data file, the files the tools write,
   and the checks to run.
 
-AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
-[the family in the docs](https://docs.ac6502.org/family/).
+AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org).
 
 ## License
 
