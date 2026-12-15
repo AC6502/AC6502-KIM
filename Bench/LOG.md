@@ -31,12 +31,21 @@ when an entry says so.
 - **Jumpers and switches:** J3 CTS EN on ground (pins 2-3; found on pins 1-2 at first); SW25 all eight on; no card, nothing on J5 or the breadboards. J1 at KIM for kimctl, at BASIC for the forge programs
 - **Clock:** X1 1 MHz, then a 2 MHz oscillator
 - **ROM:** BIOS 1.8; KC Monitor v1.1
-- **Program:** `romreads`, `ramwrites`
+- **Program:** `kimctl` (`info`, `compare` against KIMULATOR 1.5.1, `programs`) with J1 at KIM; `romreads` and
+  `ramwrites` with J1 at BASIC; the keypad, the display, ESC and reset by hand.
 - **Result**, run by run in order:
+  - At 1 MHz: `kimctl info`: the vectors, `HW_PRESENT` `$10` and both ROMs as their files. `kimctl compare`: 0
+    differences.
+  - At 2 MHz: `kimctl compare` with the KIMULATOR at 1 MHz: 4 differences, all the clocks not matching (`NOTES.md`);
+    `kimctl programs` ×2, the same; `kimctl compare --freq 2`: 0 differences.
   - `romreads` ×2: 0 failures (2mhz-run1), 0 failures (2mhz-run2)
   - `ramwrites` ×1: 0 failures (2mhz-run1)
-- **Log:** [`logs/2026-12-15-kimboard/`](logs/2026-12-15-kimboard/)
-- **Conclusion:** (to be written)
+  - Back at 1 MHz: the keypad, the display, ESC and reset work as on today's KIM.
+- **Log:** [`logs/2026-12-15-kimboard/`](logs/2026-12-15-kimboard/), with the notes made at the bench in `NOTES.md`
+- **Conclusion:** the first KIM Board works at 1 MHz and at 2 MHz with the Hitachi. Serial was silent until J3 went
+  from pins 1–2 (the cable's `CTS`) to pins 2–3 (ground), as the build guide says; Rev 1.0's silkscreen doesn't name
+  J3's pins. The `RESB` scope capture was dropped (owner, 2026-12-15). The flex, the top, the breadboards' clearance
+  and the LED latch are still to be checked.
 
 ## 2026-12-15 · The KIM Board's ROMs
 

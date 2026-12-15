@@ -14,5 +14,5 @@
   "jumpers": "J3 CTS EN on ground (pins 2-3; found on pins 1-2 at first); SW25 all eight on; no card, nothing on J5 or the breadboards. J1 at KIM for kimctl, at BASIC for the forge programs",
   "clock": "X1 1 MHz, then a 2 MHz oscillator",
   "rom": "BIOS 1.8; KC Monitor v1.1",
-  "conclusion": null
+  "conclusion": "the first KIM Board works at 1 MHz and at 2 MHz with the Hitachi; see LOG.md"
 }
