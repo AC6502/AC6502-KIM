@@ -17,6 +17,8 @@
 //                 (default: the KIMULATOR's bundled BIOS.bin)
 //   --card-rom FILE  the same for the Keypad Card's KC Monitor (default: this repo's build),
 //                 so a fresh firmware build can run on the KIMULATOR before an EEPROM is burned
+//   --freq 1|2    the KIMULATOR's clock in MHz (default 1): match the machine's, because a
+//                 program's delays, and so what it has done when ESC stops it, scale with it
 //
 // One session drives both machines. Headless, the KIMULATOR's stdin and stdout are its
 // serial port, so the same code runs against both and a difference between them is a
@@ -93,6 +95,7 @@ class EmuLink {
     const roms = []
     if (options.rom) roms.push('--rom', options.rom)
     if (options.cardRom) roms.push('--card-rom', options.cardRom)
+    if (options.freq) roms.push('--freq', String(options.freq))
     this.child = spawn('6502-kim', ['run', '--headless', '--realtime', '--breadboard', 'led-latch', '--timeout', '30m', ...roms], {
       stdio: ['pipe', 'pipe', 'ignore'],
     })
@@ -307,6 +310,7 @@ function parse(argv) {
     else if (arg === '--ms') options.ms = Number(argv[++i])
     else if (arg === '--rom') options.rom = resolve(argv[++i])
     else if (arg === '--card-rom') options.cardRom = resolve(argv[++i])
+    else if (arg === '--freq') options.freq = Number(argv[++i])
     else options.args.push(arg)
   }
   return options

@@ -41,5 +41,7 @@ node Tests/kimctl.mjs info
 node Tests/kimctl.mjs compare
 ```
 
-The top of the script lists its commands and options. It can't see the LED latch or the LCD, or press a key, so
+The top of the script lists its commands and options. For a KIM on a 2 MHz oscillator, give `compare` the option
+`--freq 2`, so the KIMULATOR runs at the same clock. Without it, the KIMULATOR runs at 1 MHz, and a program whose delays
+end sooner on the faster machine shows up as a difference. It can't see the LED latch or the LCD, or press a key, so
 those are still checked by eye and by hand.
