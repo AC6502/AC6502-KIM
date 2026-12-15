@@ -1,0 +1,8 @@
+{
+  nmi: 'E527',
+  reset: 'E000',
+  irq: 'E52A',
+  hwPresent: '10',
+  kcMonitorMatchesFile: true,
+  biosMatchesFile: true
+}

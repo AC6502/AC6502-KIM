@@ -22,6 +22,22 @@ when an entry says so.
 
 ---
 
+## 2026-12-15 · The first KIM Board, at 1 MHz and 2 MHz
+<!-- bench session: logs/2026-12-15-kimboard/ -->
+
+- **Machine:** KIM: the KIM Board Rev 1.0, the first one built, with D5 a wire link
+- **Parts:** U2 the Hitachi HM62256LP-70; U8 the W65C21N from today's KIM's Keypad Card; U3 AT28C256 with BIOS 1.8 and U9 AT28C64B with KC Monitor v1.1, both programmed 2026-12-15
+- **Supply:** the ACE's brick, about 5.12 V (not measured this session)
+- **Jumpers and switches:** J3 CTS EN on ground (pins 2-3; found on pins 1-2 at first); SW25 all eight on; no card, nothing on J5 or the breadboards. J1 at KIM for kimctl, at BASIC for the forge programs
+- **Clock:** X1 1 MHz, then a 2 MHz oscillator
+- **ROM:** BIOS 1.8; KC Monitor v1.1
+- **Program:** `romreads`, `ramwrites`
+- **Result**, run by run in order:
+  - `romreads` ×2: 0 failures (2mhz-run1), 0 failures (2mhz-run2)
+  - `ramwrites` ×1: 0 failures (2mhz-run1)
+- **Log:** [`logs/2026-12-15-kimboard/`](logs/2026-12-15-kimboard/)
+- **Conclusion:** (to be written)
+
 ## 2026-12-15 · The KIM Board's ROMs
 
 - **Machine:** no machine: the KIM Board Rev 1.0's two EEPROMs, before fitting, each in turn in the TL866II+.

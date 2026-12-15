@@ -1,0 +1,301 @@
+{
+  "machine": {
+    "info": {
+      "nmi": "E527",
+      "reset": "E000",
+      "irq": "E52A",
+      "hwPresent": "10",
+      "kcMonitorMatchesFile": true,
+      "biosMatchesFile": true
+    },
+    "programs": [
+      {
+        "name": "AllOn",
+        "bytes": 6,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "BinaryCounter",
+        "bytes": 31,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "BinaryCounter16",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "BitRally",
+        "bytes": 354,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A9",
+        "imageIntact": false
+      },
+      {
+        "name": "BitToggle",
+        "bytes": 38,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "ByteTable",
+        "bytes": 21,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: AD",
+        "imageIntact": true
+      },
+      {
+        "name": "Countdown",
+        "bytes": 49,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: 20",
+        "imageIntact": true
+      },
+      {
+        "name": "Dice",
+        "bytes": 83,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "FiveWays",
+        "bytes": 32,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "HelloKim",
+        "bytes": 91,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: ADHELLO, KIM........\r\nBIOS v1.8",
+        "imageIntact": true
+      },
+      {
+        "name": "InterruptBlink",
+        "bytes": 59,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 78",
+        "imageIntact": true,
+        "leftIrqHooked": true
+      },
+      {
+        "name": "KillTheBit",
+        "bytes": 75,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "KittScanner",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Metronome",
+        "bytes": 32,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Refactor",
+        "bytes": 45,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Shadow",
+        "bytes": 44,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Threshold",
+        "bytes": 16,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A5",
+        "imageIntact": true
+      }
+    ]
+  },
+  "kimulator": {
+    "info": {
+      "nmi": "E527",
+      "reset": "E000",
+      "irq": "E52A",
+      "hwPresent": "10",
+      "kcMonitorMatchesFile": true,
+      "biosMatchesFile": true
+    },
+    "programs": [
+      {
+        "name": "AllOn",
+        "bytes": 6,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "BinaryCounter",
+        "bytes": 31,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "BinaryCounter16",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "BitRally",
+        "bytes": 354,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A9",
+        "imageIntact": false
+      },
+      {
+        "name": "BitToggle",
+        "bytes": 38,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "ByteTable",
+        "bytes": 21,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: AD",
+        "imageIntact": true
+      },
+      {
+        "name": "Countdown",
+        "bytes": 49,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: 20",
+        "imageIntact": true
+      },
+      {
+        "name": "Dice",
+        "bytes": 83,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "FiveWays",
+        "bytes": 32,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A9",
+        "imageIntact": true
+      },
+      {
+        "name": "HelloKim",
+        "bytes": 91,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: ADHELLO, KIM........\r\nBIOS v1.8",
+        "imageIntact": true
+      },
+      {
+        "name": "InterruptBlink",
+        "bytes": 59,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 78",
+        "imageIntact": true,
+        "leftIrqHooked": true
+      },
+      {
+        "name": "KillTheBit",
+        "bytes": 75,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "KittScanner",
+        "bytes": 41,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Metronome",
+        "bytes": 32,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Refactor",
+        "bytes": 45,
+        "loaded": true,
+        "returned": false,
+        "output": "0800: A2",
+        "imageIntact": true
+      },
+      {
+        "name": "Shadow",
+        "bytes": 44,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: 64",
+        "imageIntact": true
+      },
+      {
+        "name": "Threshold",
+        "bytes": 16,
+        "loaded": true,
+        "returned": true,
+        "output": "0800: A5",
+        "imageIntact": true
+      }
+    ]
+  },
+  "differences": []
+}
