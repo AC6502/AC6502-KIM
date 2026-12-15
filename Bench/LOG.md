@@ -22,6 +22,16 @@ when an entry says so.
 
 ---
 
+## 2026-12-15 · The KIM Board's ROMs
+
+- **Machine:** no machine: the KIM Board Rev 1.0's two EEPROMs, before fitting, each in turn in the TL866II+.
+- **Program:** `minipro`: each chip written, verified, and read back three times.
+- **Result:** U3, an AT28C256 (`-p AT28C256`): BIOS 1.8, from AC6502-BIOS's `v1.x` branch (the same image as the
+  `v1.8` tag), SHA-256 `0343d53e…`. U9, an AT28C64B (`-p AT28C64B`): KC Monitor v1.1,
+  `Firmware/KC Monitor/KC Monitor.bin`, SHA-256 `4defbbea…`. Every read-back matched its image.
+- **Log:** none; the reads are binary and stay on the bench machine.
+- **Conclusion:** both ROMs are ready for the first KIM Board build.
+
 ## 2026-11-23 · The EEPROM to BIOS 1.8
 
 - **Machine:** no machine: the Main Board's AT28C256, out of the KIM, in the TL866II+.
