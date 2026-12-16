@@ -1,0 +1,44 @@
+{
+  "title": "Today's KIM on BIOS 1.8, and at 2 MHz with the Hitachi",
+  "machine": "KIM",
+  "boards": [
+    {
+      "board": "Main Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the CPU, the RAM, the ROM and the clock"
+    },
+    {
+      "board": "Backplane Helper",
+      "rev": "1.0",
+      "repo": "COB"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB"
+    },
+    {
+      "board": "Keypad Card",
+      "rev": "1.0",
+      "repo": "KIM",
+      "note": "with a W65C21S from stock; unplugged for romreads and ramwrites"
+    },
+    {
+      "board": "Keypad Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    },
+    {
+      "board": "Keypad LCD Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    }
+  ],
+  "parts": "The Main Board's RAM: the Alliance (the 2039) for the 1 MHz compare, then a Hitachi HM62256LP-70, moved 2026-12-15. The Keypad Card's PIA: a W65C21S, its W65C21N having gone to the KIM Board",
+  "supply": "a USB supply, then a USB-C power bank with another cable, then the original USB-C supply (NOTES.md); not measured",
+  "jumpers": "the defaults, not checked this session",
+  "clock": "1 MHz for the first compare, then a 2 MHz oscillator",
+  "rom": "BIOS 1.8; KC Monitor v1.1 on the Keypad Card",
+  "conclusion": "see LOG.md: 2 MHz not clear; issue #4"
+}

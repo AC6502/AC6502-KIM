@@ -22,6 +22,29 @@ when an entry says so.
 
 ---
 
+## 2026-12-15 · Today's KIM on BIOS 1.8, and at 2 MHz with the Hitachi
+<!-- bench session: logs/2026-12-15-fourboard/ -->
+
+- **Machine:** KIM: the Main Board Rev 1.0 (AC6502-VCS), the CPU, the RAM, the ROM and the clock; the Backplane Helper Rev 1.0 (AC6502-COB); the Serial Card Rev 1.0 (AC6502-COB); the Keypad Card Rev 1.0, with a W65C21S from stock; unplugged for romreads and ramwrites; the Keypad Helper Rev 1.0; the Keypad LCD Helper Rev 1.0
+- **Parts:** The Main Board's RAM: the Alliance (the 2039) for the 1 MHz compare, then a Hitachi HM62256LP-70, moved 2026-12-15. The Keypad Card's PIA: a W65C21S, its W65C21N having gone to the KIM Board
+- **Supply:** a USB supply, then a USB-C power bank with another cable, then the original USB-C supply (`NOTES.md`); not measured
+- **Jumpers and switches:** the defaults, not checked this session
+- **Clock:** 1 MHz for the first compare, then a 2 MHz oscillator
+- **ROM:** BIOS 1.8; KC Monitor v1.1 on the Keypad Card
+- **Program:** `kimctl` (`compare`, `programs`, `read`) with the Keypad Card in; `romreads` and `ramwrites` with it unplugged
+- **Result**, run by run in order:
+  - `kimctl compare` at 1 MHz with the Alliance: 0 differences. At 2 MHz with the Hitachi, `compare --freq 2`: Dice
+    and KillTheBit change a byte of their own code, every run (`NOTES.md`).
+  - `romreads` ×2: 0 failures (2mhz-run1), 0 failures (2mhz-run2)
+  - `ramwrites` ×15: error: nothing from the machine for 3 minutes (2mhz-run1), error: nothing from the machine for 3 minutes (2mhz-run2), error: nothing from the machine for 3 minutes (2mhz-powerbank-run1), error: timed out after 10000 ms waiting for (buf) => buf.includes(NAK); had "" (2mhz-powerbank-run2), error: nothing from the machine for 3 minutes (2mhz-powerbank-run2b), 0 failures (2mhz-mainboard-only-run1), 0 failures (2mhz-mainboard-only-run2), error: nothing from the machine for 3 minutes (2mhz-helper-no-breadboard-run1), error: nothing from the machine for 3 minutes (2mhz-helper-no-breadboard-run2), 0 failures (2mhz-sc-on-main-helper-empty-run1), 0 failures (2mhz-sc-on-main-helper-empty-run2), error: nothing from the machine for 3 minutes (2mhz-sc-on-helper-again-run1), error: nothing from the machine for 3 minutes (2mhz-sc-on-helper-again-run2), error: nothing from the machine for 3 minutes (2mhz-breadboard-10uF-run1), error: nothing from the machine for 3 minutes (2mhz-breadboard-10uF-run2)
+- **Log:** [`logs/2026-12-15-fourboard/`](logs/2026-12-15-fourboard/), with the setups behind each `ramwrites` label in
+  `NOTES.md`
+- **Conclusion:** at 1 MHz today's KIM matches the KIMULATOR on BIOS 1.8. At 2 MHz with the Hitachi it isn't
+  clear: ROM reads are clean, but programs change their own code, and `ramwrites` stops whenever the Serial Card sits
+  on the Backplane Helper, at the far end of the ribbon (stop, pass, stop over six runs), and completes with the
+  Serial Card in the Main Board's own slot. The supply and a 10 µF at the breadboard are cleared. Issue #4 holds the
+  next steps; the W65C21S on the Keypad Card is untested in a KIM, and its A/B waits for a second W65C21N.
+
 ## 2026-12-15 · The first KIM Board, at 1 MHz and 2 MHz
 <!-- bench session: logs/2026-12-15-kimboard/ -->
 

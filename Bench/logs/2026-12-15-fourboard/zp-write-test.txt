@@ -1,0 +1,8 @@
+{ output: '0800 R\r\n\r\n0800: A2\r\n> ', returned: true } 
+loop at 0800 run 1: 083A: FF | 103A: 11 | 003A: 01
+{ output: '0800 R\r\n\r\n0800: A2\r\n> ', returned: true } 
+loop at 0800 run 2: 083A: 11 | 103A: 11 | 003A: 01
+{ output: '1000 R\r\n\r\n1000: A2\x0E', returned: false } 
+loop at 1000 run 1: 083A: 11 | 103A: 11 | 003A: 00
+{ output: '1000 R\r\n\r\n1000: A2\x0E', returned: false } 
+loop at 1000 run 2: 083A: 11 | 103A: 11 | 003A: 00

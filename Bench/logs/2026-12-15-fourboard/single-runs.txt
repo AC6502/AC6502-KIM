@@ -1,0 +1,25 @@
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image changed
+KillTheBit-1-a.txt 75 bytes; ['$083B 80->FF']
+KillTheBit-1-b.txt 75 bytes; ['$083B 80->FF']
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image changed
+KillTheBit-2-a.txt 75 bytes; ['$083B 80->FF']
+KillTheBit-2-b.txt 75 bytes; ['$083B 80->FF']
+  Dice                        83 bytes  loaded, still running, ESC came back, image changed
+Dice-1-a.txt 83 bytes; ['$083A 8D->FF']
+Dice-1-b.txt 83 bytes; ['$083A 8D->FF']
+  Dice                        83 bytes  loaded, still running, ESC came back, image changed
+Dice-2-a.txt 83 bytes; ['$083A 8D->FF']
+Dice-2-b.txt 83 bytes; ['$083A 8D->FF']
+== after reset
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image changed
+KillTheBit-r1-a.txt 75 bytes; ['$083B 80->FF']
+KillTheBit-r1-b.txt 75 bytes; ['$083B 80->FF']
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image changed
+KillTheBit-r2-a.txt 75 bytes; ['$083B 80->FF']
+KillTheBit-r2-b.txt 75 bytes; ['$083B 80->FF']
+  Dice                        83 bytes  loaded, returned, image changed
+Dice-r1-a.txt 83 bytes; ['$0804 A5->00', '$083A 8D->FF']
+Dice-r1-b.txt 83 bytes; ['$0804 A5->00', '$083A 8D->FF']
+  Dice                        83 bytes  loaded, returned, image changed
+Dice-r2-a.txt 83 bytes; ['$0804 A5->00', '$083A 8D->FF']
+Dice-r2-b.txt 83 bytes; ['$0804 A5->00', '$083A 8D->FF']
