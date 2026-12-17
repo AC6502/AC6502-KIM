@@ -1,6 +1,7 @@
 {
- "_about": "Stock on each board's Tindie listing, read from the listings as saved on 2026-10-23. REVISIONS.md shows it for the revisions on sale. Update it by hand from the listings.",
- "KIM|Keypad Card": "4",
- "KIM|Keypad Helper": "4",
- "KIM|Keypad LCD Helper": "4"
+ "_about": "Stock of each revision on sale in the Tindie listing \"AC6502 KIM — Keypad Input Monitor Boards\", as drafted on 2026-12-17: REVISIONS.md shows it. Update it by hand from the listing.",
+ "KIM|KIM Board|1.0": "4",
+ "KIM|Keypad Card|1.0": "4",
+ "KIM|Keypad Helper|1.0": "4",
+ "KIM|Keypad LCD Helper|1.0": "4"
 }
