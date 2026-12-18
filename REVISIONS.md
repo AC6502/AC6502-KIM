@@ -18,18 +18,18 @@ Every revision of every board in this repository, and what is known about each. 
 
 **Holes** is how far the corner mounting holes sit from the board's edges. The standard is 6 mm, and 5 mm on the ACE Board, the ACE CF Adapter, the ACE SD Adapter and the Keyboard Helper. A dash means a card or cart, which has no corner holes.
 
-| Board | Rev | Status | Label | Order | Ordered | Made from | Tindie stock | Size (mm) | Holes | Top panel | Enclosure | Notes |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| KIM Board | 1.0 | Made, matches order | **Untested**: made, not yet assembled or tested | Y100 | 2026-11-02 | `5c88728` | 4 | 280×220 | 6 mm | yes | — |  |
-| KIM Board | 1.1 | Drawn | **Untested**: no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet |  |  |  | — | 280×220 | 6 mm | yes | — |  |
-| Keypad Card | 1.0 | Made, matches order | **Tested** | Y90 | 2026-05-10 | `5652134` | 4 | 100×57.62 | — | — | — |  |
-| Keypad Card | 1.1 | Drawn | **Proven design**: silkscreen text and the bare card edge |  |  |  | — | 100×57.62 | — | — | — |  |
-| Keypad Helper | 1.0 | Made, matches order | **Tested** | Y51 | 2024-07-07 | `AC6502-COB b8f89eb` | 4 | 100×150 | 6 mm | yes | — | copper drawn differently by today's KiCad, as recorded in audit.py |
-| Keypad Helper | 1.1 | Drawn | **Proven design**: key names on the silkscreen, socket outlines, capacitor pitch, the keys on a true 19 mm grid |  |  |  | — | 100×150 | 6 mm | yes | — |  |
-| Keypad LCD Helper | 1.0 | Made, matches order | **Tested** | Y54 | 2024-08-06 | `AC6502-COB 48c5bde` | 4 | 100.26×64.68 | 5.68–6.25 mm | yes | — |  |
-| Keypad LCD Helper | 1.1 | Drawn | **Proven design**: silkscreen, outline clean-up |  |  |  | — | 100×65 | 6 mm | yes | — |  |
+| Board | Rev | Status | Label | Order | Ordered | Made from | Size (mm) | Holes | Top panel | Enclosure | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| KIM Board | 1.0 | Made, matches order | **Untested**: made, not yet assembled or tested | Y100 | 2026-11-02 | `5c88728` | 280×220 | 6 mm | yes | — |  |
+| KIM Board | 1.1 | Drawn | **Untested**: no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet |  |  |  | 280×220 | 6 mm | yes | — |  |
+| Keypad Card | 1.0 | Made, matches order | **Tested** | Y90 | 2026-05-10 | `5652134` | 100×57.62 | — | — | — |  |
+| Keypad Card | 1.1 | Drawn | **Proven design**: silkscreen text and the bare card edge |  |  |  | 100×57.62 | — | — | — |  |
+| Keypad Helper | 1.0 | Made, matches order | **Tested** | Y51 | 2024-07-07 | `AC6502-COB b8f89eb` | 100×150 | 6 mm | yes | — | copper drawn differently by today's KiCad, as recorded in audit.py |
+| Keypad Helper | 1.1 | Drawn | **Proven design**: key names on the silkscreen, socket outlines, capacitor pitch, the keys on a true 19 mm grid |  |  |  | 100×150 | 6 mm | yes | — |  |
+| Keypad LCD Helper | 1.0 | Made, matches order | **Tested** | Y54 | 2024-08-06 | `AC6502-COB 48c5bde` | 100.26×64.68 | 5.68–6.25 mm | yes | — |  |
+| Keypad LCD Helper | 1.1 | Drawn | **Proven design**: silkscreen, outline clean-up |  |  |  | 100×65 | 6 mm | yes | — |  |
 
-JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is each revision's stock in its computer's Tindie listing, from `Data/tindie.json`; a dash is a revision not on sale.
+JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes.
 
 <!-- History: hand-written. forge keeps everything from here to the end. -->
 
@@ -73,7 +73,7 @@ What changed in each revision of each board, newest first. The table above has t
 
 ### Keypad Card
 
-**Rev 1.1** (drawn, not yet made; Rev 1.0 is sold first)
+**Rev 1.1** (drawn, not yet made)
 
 - The silkscreen says `W65C21N` at U3, as on the KIM Board. Rev 1.0's says `65C21`. Nothing else changed on the board: the tracks, pads and holes are Rev 1.0's.
 - The schematic uses the library's current `PIA 6521` symbol. Rev 1.0's schematic holds an older copy with different pin types, which ERC reports as a mismatch. The pins and their connections are the same.
@@ -81,11 +81,11 @@ What changed in each revision of each board, newest first. The table above has t
 
 **Rev 1.0**
 
-- Initial release, and the board on sale. Built and tested. `Hardware/Keypad Card/Rev 1.0/` and `Production/Keypad Card/Rev 1.0/` match the boards JLCPCB made (order Y90). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
+- Initial release. Built and tested. `Hardware/Keypad Card/Rev 1.0/` and `Production/Keypad Card/Rev 1.0/` match the boards JLCPCB made (order Y90). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
 
 ### Keypad Helper
 
-**Rev 1.1** (drawn, not yet made; Rev 1.0 is sold first)
+**Rev 1.1** (drawn, not yet made)
 
 - U1 (MM74C922) and U2 (74HC00) have socket outlines, as every logic chip in the family does, so a chip can be changed without desoldering it. Their pads and holes are Rev 1.0's: the outline is only silkscreen, and the same sockets fit a Rev 1.0. The parts list adds an 18-pin and a 14-pin socket.
 - C1–C4 are 2.5 mm pitch disc capacitors, the family's standard part, where Rev 1.0 has 5 mm. Each keeps its pin 1 where Rev 1.0 has it.
@@ -94,17 +94,17 @@ What changed in each revision of each board, newest first. The table above has t
 
 **Rev 1.0**
 
-- Initial release, and the board on sale. Built and tested. `Hardware/Keypad Helper/Rev 1.0/` and `Production/Keypad Helper/Rev 1.0/` match the boards JLCPCB made (order Y51). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
+- Initial release. Built and tested. `Hardware/Keypad Helper/Rev 1.0/` and `Production/Keypad Helper/Rev 1.0/` match the boards JLCPCB made (order Y51). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
 - The PCB file was restored to that layout on 2026-11-04. Later edits only changed pad shapes, when footprints were refreshed, so they don't make a Rev 1.1. The schematic and BOM are today's, and they match this copper.
 - U1 and U2 use the footprints the board was made with, without the socket outline.
 
 ### Keypad LCD Helper
 
-**Rev 1.1** (drawn, not yet made; Rev 1.0 is sold first)
+**Rev 1.1** (drawn, not yet made)
 
 - The silkscreen labels J3 `KEYPAD HELPER`. Rev 1.0's says `KEYBOARD HELPER`.
 - The outline is a clean 100 × 65 mm, centered on the mounting holes, which are 6 mm from each edge. Rev 1.0's outline is hand drawn, slightly skewed and 100.26 × 64.69 mm. The holes don't move, so both revisions fit the same plate and top panel.
 
 **Rev 1.0**
 
-- Initial release, and the board on sale. `Hardware/Keypad LCD Helper/Rev 1.0/` and `Production/Keypad LCD Helper/Rev 1.0/` match the boards JLCPCB made (order Y54). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
+- Initial release. `Hardware/Keypad LCD Helper/Rev 1.0/` and `Production/Keypad LCD Helper/Rev 1.0/` match the boards JLCPCB made (order Y54). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
