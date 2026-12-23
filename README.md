@@ -24,8 +24,8 @@ breadboards beside the keypad for circuits of your own.
 
 ## The boards
 
-- **KIM Board:** the whole KIM on one through-hole board. Rev 1.0 has been made, but no KIM Board has been built or
-  tested yet.
+- **KIM Board:** the whole KIM on one through-hole board. The first Rev 1.0 is built and running, and
+  its tests aren't finished yet.
 - **Or the four-board build,** the KIM as it was first made, from cards and helpers: the **Keypad Card**, the
   **Keypad LCD Helper** and the **Keypad Helper** from this repository, with a CPU, memory, a serial port and card
   slots from [AC6502-COB](https://github.com/AC6502/AC6502-COB) or [AC6502-VCS](https://github.com/AC6502/AC6502-VCS).
