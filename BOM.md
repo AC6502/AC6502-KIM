@@ -148,6 +148,7 @@ J6 is one footprint, built from three strips of header. U13 also takes a 1×16 p
 
 **Do not fit** R19: parallel with VR1 to make ~10 k.
 
+- **C6, C26:** 7 mm tall, to fit under the top, which sits 10 mm above the board. Many 10 µF electrolytics are 11 mm tall, and the top won't go down over one.
 - **D6:** Green shown. The color is the builder's choice.
 - **J5:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **J7:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
@@ -226,6 +227,7 @@ J6 is one footprint, built from three strips of header. U13 also takes a 1×16 p
 
 **Do not fit** D5, R19: parallel with VR1 to make ~10 k.
 
+- **C6, C26:** 7 mm tall, to fit under the top, which sits 10 mm above the board. Many 10 µF electrolytics are 11 mm tall, and the top won't go down over one.
 - **D6:** Green shown. The color is the builder's choice.
 - **J5:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **J7:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
