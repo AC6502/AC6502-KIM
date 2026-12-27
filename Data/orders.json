@@ -36,17 +36,13 @@
   "KIM|Keypad Card|1.0": "Yes",
   "KIM|Keypad Helper|1.0": "Yes",
   "KIM|Keypad LCD Helper|1.0": "Yes",
-  "KIM|KIM Board|1.0": "Not yet"
+  "KIM|KIM Board|1.0": "Yes"
  },
  "_labels": "Tested, Proven design or Untested, with a one-line reason. A revision whose 'tested' entry starts with Yes is Tested unless it is listed here; every other revision must be listed. forge's revision-audit/labels.py reads this for REVISIONS.md, BOM.md and the README.",
  "labels": {
-  "KIM|KIM Board|1.0": [
-   "Untested",
-   "Made, not yet assembled or tested"
-  ],
   "KIM|KIM Board|1.1": [
-   "Untested",
-   "No diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet"
+   "Proven design",
+   "The same circuit as the tested Rev 1.0, with no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards"
   ],
   "KIM|Keypad Card|1.1": [
    "Proven design",

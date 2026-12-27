@@ -27,7 +27,7 @@
   ],
   "what": "`CTS`: where the ACIA's `CTS` comes from.",
   "shipped": "No shunt.",
-  "do": "Fit the shunt on pins 2 and 3, ground, as the boards are built. On pins 1 and 2 it takes `CTS` from the cable, and a cable that doesn't assert it stops the transmitter. With no shunt the input floats, and serial may not work.",
+  "do": "Fit the shunt on pins 2 and 3, ground: the pair away from the square pad, which is pin 1. On pins 1 and 2 it takes `CTS` from the cable, and a cable that doesn't assert it stops the transmitter. With no shunt the input floats, and serial may not work.",
   "need": "For serial",
   "shunts": 1
  },

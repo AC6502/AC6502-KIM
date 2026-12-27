@@ -23,8 +23,8 @@ Look on the board: the silk prints the revision next to the copyright line. [REV
 
 | Board | Revision | What the silk says | Status | Label |
 |---|---|---|---|---|
-| [KIM Board](#kim-board) | 1.0 | Rev 1.0 | Made, not tested yet | **Untested**: made, not yet assembled or tested |
-| [KIM Board](#kim-board) | 1.1 | Rev 1.1 | Drawn, not made yet | **Untested**: no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet |
+| [KIM Board](#kim-board) | 1.0 | Rev 1.0 | Made, tested | **Tested** |
+| [KIM Board](#kim-board) | 1.1 | Rev 1.1 | Drawn, not made yet | **Proven design**: the same circuit as the tested Rev 1.0, with no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards |
 | [Keypad Card](#keypad-card) | 1.0 | Rev 1.0 | Made, tested | **Tested** |
 | [Keypad Card](#keypad-card) | 1.1 | Rev 1.1 | Drawn, not made yet | **Proven design**: silkscreen text and the bare card edge |
 | [Keypad Helper](#keypad-helper) | 1.0 | Rev 1.0 | Made, tested | **Tested** |
@@ -57,7 +57,8 @@ The base plate, the screws, the standoffs and the feet are in the [KIM Single-Bo
 
 U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS): BIOS 1.x, from its `v1.x` branch, as the KIM is built today, or BIOS 2.x, which the KIM also runs (the KC Monitor calls only `InitSC` and `KernalInit`, at the same addresses in both), and U9 with `Firmware/KC Monitor/KC Monitor.bin`. That takes an EEPROM programmer.
 
-**Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. No KIM Board has been built yet, so anything the first build finds goes into this note. Rev 1.1's changes: The [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) has D5's link as change 1, with a figure.
+**Building a Rev 1.0:** fit the parts in Rev 1.0's parts list, and run it at 1 MHz, the KIM's clock; a faster can is at the builder's risk. The first KIM Board, built from this list, passed its tests (2026-12-15). The [KIM Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/KIM%20Build%20Guide.pdf) has D5's link as change 1, with a figure.
+- **J3 (`CTS EN`): fit its shunt on pins 2 and 3,** the pair away from the square pad. The silkscreen marks only pin 1. On pins 1 and 2 the serial port stays silent unless the cable asserts `CTS`.
 - **D5: fit a wire link in its place,** from one pad to the other, not a 1N5819. The diode dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts, and Rev 1.1 has none. On a board already built with the diode, remove it and fit the link. Use a center-positive 5 V supply: nothing on the board protects it from a reversed one.
 - **U2: fit the Hitachi HM62256LP-70 the parts list orders,** from Jameco, where the silkscreen says `AS6C62256` (see [Known issues](#known-issues)). Rev 1.1's silkscreen names the Hitachi.
 - **The ACIA's crystal jumpers can't be added.** Rev 1.1's R24, C27, JP2 and JP3 let an R65C51P or a W65C51 run; a Rev 1.0 has no pads for them, so fit the R6551AP, which needs none.
@@ -81,7 +82,7 @@ U3 and U9 have to be programmed before they're fitted: U3 with a BIOS from [AC65
 
 ### KIM Board Rev 1.1
 
-Drawn, not made yet. **Untested**: no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet.
+Drawn, not made yet. **Proven design**: the same circuit as the tested Rev 1.0, with no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards.
 
 Cart files: [digikey.csv](BOM/KIM%20Board/Rev%201.1/digikey.csv), [mouser.csv](BOM/KIM%20Board/Rev%201.1/mouser.csv)
 
@@ -161,7 +162,7 @@ J6 is one footprint, built from three strips of header. U13 also takes a 1×16 p
 
 ### KIM Board Rev 1.0
 
-Made, not tested yet. **Untested**: made, not yet assembled or tested.
+Made, tested. **Tested**.
 
 Cart files: [digikey.csv](BOM/KIM%20Board/Rev%201.0/digikey.csv), [mouser.csv](BOM/KIM%20Board/Rev%201.0/mouser.csv)
 

@@ -24,8 +24,7 @@ breadboards beside the keypad for circuits of your own.
 
 ## The boards
 
-- **KIM Board:** the whole KIM on one through-hole board. The first Rev 1.0 is built and running, and
-  its tests aren't finished yet.
+- **KIM Board:** the whole KIM on one through-hole board. Rev 1.0 is built and tested.
 - **Or the four-board build,** the KIM as it was first made, from cards and helpers: the **Keypad Card**, the
   **Keypad LCD Helper** and the **Keypad Helper** from this repository, with a CPU, memory, a serial port and card
   slots from [AC6502-COB](https://github.com/AC6502/AC6502-COB) or [AC6502-VCS](https://github.com/AC6502/AC6502-VCS).
@@ -46,7 +45,7 @@ Each revision carries one of three labels:
 
 | Board | Newest revision | Label | Why |
 |---|---|---|---|
-| KIM Board | 1.1 | **Untested** | No diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards; but Rev 1.0 hasn't been built and tested yet. |
+| KIM Board | 1.1 | **Proven design** | The same circuit as the tested Rev 1.0, with no diode in the power path, the ACIA's crystal jumpers (open as made) and silkscreen, each proven on other boards. |
 | Keypad Card | 1.1 | **Proven design** | Silkscreen text and the bare card edge. |
 | Keypad Helper | 1.1 | **Proven design** | Key names on the silkscreen, socket outlines, capacitor pitch, the keys on a true 19 mm grid. |
 | Keypad LCD Helper | 1.1 | **Proven design** | Silkscreen, outline clean-up. |

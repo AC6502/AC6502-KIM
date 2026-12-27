@@ -13,7 +13,7 @@ GUIDE = {
 }
 
 NONE_ = none('<b>Hand work: none.</b> Build each board from its Rev 1.1 parts list in <code>BOM.md</code>, set the jumpers on page 2, and program the parts listed there. Rev 1.1 has no power diode, and the Keypad Helper\'s parts list has its sockets.')
-NOT_MADE = info("<b>No KIM Board Rev 1.1 has been made, and no Rev 1.0 has been built yet.</b> This guide comes from Rev 1.1's files and the tested boards they copy. Each board's label, on page 2, says how far it is proven.")
+NOT_MADE = info("<b>No KIM Board Rev 1.1 has been made yet.</b> This guide comes from Rev 1.1's files, the KIM Board Rev 1.0, which is built and tested, and the other tested boards they copy. Each board's label, on page 2, says how far it is proven.")
 PARTS = [
     ['U2, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it, and Rev 1.1\'s silkscreen names it. Don\'t substitute an Alliance AS6C62256: it has misread on the family\'s machines.'],
     ['U15, the ACIA', 'Rockwell R6551AP, from Jameco', 'Out of production. Leave JP2 and JP3 open for it. Close both only for a Rockwell R65C51P1 or R65C51P2, whose oscillator needs R24 and C27.'],

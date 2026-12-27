@@ -10,7 +10,7 @@ The KIM Board is the whole KIM on one board. Today's KIM, described after it, al
 ## KIM Board
 `Hardware/KIM Board/`
 
-*Both revisions' schematics pass their checks (see [Checking the schematics](../Tests/README.md#checking-the-schematics)), and both PCBs are finished and exported for production (`Production/KIM Board/`). Rev 1.0's boards have been made (JLCPCB order Y100), and a Rev 1.0 can be built with the parts list's Hitachi HM62256LP-70 RAM and the build notes in [BOM.md](../BOM.md#build-notes). No board has been built or tested yet.*
+*Both revisions' schematics pass their checks (see [Checking the schematics](../Tests/README.md#checking-the-schematics)), and both PCBs are finished and exported for production (`Production/KIM Board/`). Rev 1.0's boards have been made (JLCPCB order Y100), and a Rev 1.0 can be built with the parts list's Hitachi HM62256LP-70 RAM and the build notes in [BOM.md](../BOM.md#build-notes). Rev 1.0 is built and tested; no Rev 1.1 has been made yet.*
 
 One through-hole board that joins every part of today's KIM. The computer itself (CPU, RAM, ROM, glue logic and the I/O decode) is the ACE Board Rev 1.1's. The clock, the reset and the power input are the Backplane Pro Rev 1.1's. The serial port is the Serial Card's, and the keypad, the LCD and the KC Monitor are the Keypad Card's, Keypad Helper's and Keypad LCD Helper's. The card slot and the 6502 BUS header are the Backplane Helper's. The keypad, the LCD, the card slot and the 6502 BUS header sit exactly where they are on today's KIM, and the board fits today's base plate. Provides:
 
@@ -183,7 +183,7 @@ Whether each board works with the stock BIOS, and what it takes if not. The stoc
 
 | Board | Rev | Stock BIOS | Why | Source |
 |---|---|---|---|---|
-| KIM Board | 1.0, 1.1 | **Compatible** | Its ROM, U3, holds BIOS 1.x. With KIM ENABLE on `BASIC`, the BIOS finds the serial port in IO 5 (`$9000`) and starts BASIC; on `KIM`, the KC Monitor takes over, as on today's KIM. No KIM Board has been built yet. | README [KIM Board](#kim-board); BIOS 1.x `Kernal.asm` `ProbeSerial` |
+| KIM Board | 1.0, 1.1 | **Compatible** | Its ROM, U3, holds BIOS 1.x. With KIM ENABLE on `BASIC`, the BIOS finds the serial port in IO 5 (`$9000`) and starts BASIC; on `KIM`, the KC Monitor takes over, as on the four-board KIM. Rev 1.0 is built and tested with BIOS 1.8. | README [KIM Board](#kim-board); BIOS 1.x `Kernal.asm` `ProbeSerial` |
 | Keypad Card | 1.0, 1.1 | **Not used by the BIOS** | Its own ROM, the KC Monitor, takes `$C000`–`$FFFF` and drives the PIA; the BIOS's Kernal stays callable at `$A000`–`$B7FF`. | README [Keypad Card](#keypad-card) |
 | Keypad Helper | 1.0, 1.1 | **Nothing to support** | The keypad, behind the Keypad Card: no registers. | Schematic |
 | Keypad LCD Helper | 1.0, 1.1 | **Nothing to support** | The LCD, behind the Keypad Card: no registers. | Schematic |
@@ -251,7 +251,7 @@ Where a header needs a shunt, the board's BOM lists it.
 | Rev | Jumper | What it's for | As shipped | What to do | Needed |
 |---|---|---|---|---|---|
 | 1.0, 1.1 | J1 | `KIM ENABLE`: the KIM (pins 1 and 2) or BASIC (pins 2 and 3). See *The KIM enable jumper* above. | No shunt: BASIC, held by R15. | Fit the shunt on pins 1 and 2 for the KC Monitor, the keypad and the LCD. Set it to BASIC before fitting a cartridge. |  |
-| 1.0, 1.1 | J3 | `CTS`: where the ACIA's `CTS` comes from. | No shunt. | Fit the shunt on pins 2 and 3, ground, as the boards are built. On pins 1 and 2 it takes `CTS` from the cable, and a cable that doesn't assert it stops the transmitter. With no shunt the input floats, and serial may not work. | For serial |
+| 1.0, 1.1 | J3 | `CTS`: where the ACIA's `CTS` comes from. | No shunt. | Fit the shunt on pins 2 and 3, ground: the pair away from the square pad, which is pin 1. On pins 1 and 2 it takes `CTS` from the cable, and a cable that doesn't assert it stops the transmitter. With no shunt the input floats, and serial may not work. | For serial |
 | 1.0, 1.1 | JP1 | Across D2, the diode in the R6551AP's interrupt line. | Bridged. | Leave it. The R6551AP's interrupt output is open-drain: it only pulls the line low, so the board works as shipped and D2 isn't needed. To fit a part that drives its interrupt high as well as low, such as a replacement of your own, cut JP1 so the interrupt goes through D2. |  |
 | 1.1 | JP2, JP3 | Options for the ACIA's crystal: JP2 puts R24 (1M) across it, and JP3 adds C27 (22pF) to ground. | Both open. | Leave them open for the R6551AP, the part the board is built with. Close both for a Rockwell R65C51P1 or R65C51P2, whose oscillator won't start on the bare crystal (an R65C51P2 ran clean this way on a Serial Card on 2026-11-11). A WDC W65C51 needs them closed too, but it's at the builder's risk: the stock BIOS doesn't work with it. |  |
 

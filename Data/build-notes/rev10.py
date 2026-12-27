@@ -13,7 +13,7 @@ GUIDE = {
     'svgs': {'kim': ('KIM', 'KIM Board', '1.0'), 'keypad': ('KIM', 'Keypad Helper', '1.0')},
 }
 
-NOT_BUILT = info("<b>No KIM Board has been built yet.</b> Rev 1.0's boards are made, and this guide comes from their files and the tested boards they copy. Whatever the first build finds goes into this guide and BOM.md's build notes.")
+BUILT = info("<b>The KIM Board Rev 1.0 is built and tested.</b> If serial stays silent on yours, look at J3 first: its shunt goes on pins 2 and 3, the pair away from the square pad. The silkscreen doesn't name the pins.")
 PARTS = [
     ['U2, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it; the silkscreen says AS6C62256. The Alliance AS6C62256 has misread on the family\'s machines, now and then returning a byte with one bit wrong.'],
     ['U15, the ACIA', 'Rockwell R6551AP, from Jameco', 'Out of production. Rev 1.0 has no pads for the crystal jumpers Rev 1.1 adds, so a Rockwell R65C51P or a W65C51 can\'t run here.'],
@@ -33,7 +33,7 @@ def pages(G):
     ("Fit a wire link in place of D5, not a 1N5819", "KIM Board 1.0", "Every board"),
     ("Fit U1 and U2 in sockets", "Keypad Helper 1.0", "The four-board build"),
 ])}
-{NOT_BUILT}
+{BUILT}
 {render('KIM', 'KIM Board', '1.0', width='92%')}
 <div class="cap" style="text-align:center"><b>The KIM Board Rev 1.0,</b> rendered from its PCB.</div>
 {power_warning("The barrel jack, J7, goes to the power switch, SW27, through change 1's link, so <code>VCC</code> gets the supply's full 5 V.")}
