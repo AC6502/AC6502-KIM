@@ -9,7 +9,7 @@ The **KIM** (Keypad Input Monitor) is a 65C02 computer in the spirit of the KIM-
 display run the KC Monitor, to read and change memory and run programs, with BASIC over its serial port and
 breadboards beside the keypad for circuits of your own.
 
-**[Website](https://ac6502.org/kim)** · **[Docs](https://docs.ac6502.org/kim)** · **[Build it](#build-it)**
+**[Website](https://ac6502.org/kim)** · **[Docs](https://docs.ac6502.org/kim)** · **[Build it](#build-it)** · **[Buy boards](https://www.tindie.com/products/acwrightdesign/ac6502-kim-keypad-input-monitor-board/)**
 
 ## What's on the board
 
@@ -54,7 +54,9 @@ Each revision carries one of three labels:
 ## Build it
 
 1. **Choose the revisions** in the table above.
-2. **Get the boards.** Order them from JLCPCB with the files in [Production/](Production/README.md).
+2. **Get the boards.** Buy the [KIM Board](https://www.tindie.com/products/acwrightdesign/ac6502-kim-keypad-input-monitor-board/) and its
+   [accessory boards](https://www.tindie.com/products/acwrightdesign/ac6502-kim-accessory-boards/) on Tindie, or order
+   them from JLCPCB with the files in [Production/](Production/README.md).
 3. **Get the parts.** [BOM.md](BOM.md) lists every part of every revision, with supplier numbers, carts to upload to
    Digi-Key and Mouser, known issues and build notes.
 4. **Build it** with the guide for your revision, made for printing:
