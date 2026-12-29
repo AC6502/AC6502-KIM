@@ -183,7 +183,7 @@ Whether each board works with the stock BIOS, and what it takes if not. The stoc
 
 | Board | Rev | Stock BIOS | Why | Source |
 |---|---|---|---|---|
-| KIM Board | 1.0, 1.1 | **Compatible** | Its ROM, U3, holds BIOS 1.x. With KIM ENABLE on `BASIC`, the BIOS finds the serial port in IO 5 (`$9000`) and starts BASIC; on `KIM`, the KC Monitor takes over, as on the four-board KIM. Rev 1.0 is built and tested with BIOS 1.8. | README [KIM Board](#kim-board); BIOS 1.x `Kernal.asm` `ProbeSerial` |
+| KIM Board | 1.0, 1.1 | **Compatible** | Its ROM, U3, holds BIOS 1.x. With KIM ENABLE on `BASIC`, the BIOS finds the serial port in IO 5 (`$9000`) and starts BASIC; on `KIM`, the KC Monitor takes over, as on the four-board KIM. Rev 1.0 is built and tested with BIOS 1.8 and 1.9. | README [KIM Board](#kim-board); BIOS 1.x `Kernal.asm` `ProbeSerial` |
 | Keypad Card | 1.0, 1.1 | **Not used by the BIOS** | Its own ROM, the KC Monitor, takes `$C000`–`$FFFF` and drives the PIA; the BIOS's Kernal stays callable at `$A000`–`$B7FF`. | README [Keypad Card](#keypad-card) |
 | Keypad Helper | 1.0, 1.1 | **Nothing to support** | The keypad, behind the Keypad Card: no registers. | Schematic |
 | Keypad LCD Helper | 1.0, 1.1 | **Nothing to support** | The LCD, behind the Keypad Card: no registers. | Schematic |
