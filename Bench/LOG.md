@@ -22,6 +22,37 @@ when an entry says so.
 
 ---
 
+## 2026-12-29 · BIOS 1.9 before its release, on the KIM Board, and the false keys from JOY()
+<!-- bench session: logs/2026-12-29-bios-1.9/ -->
+
+- **Machine:** KIM: the KIM Board Rev 1.0, the first one built; a GPIO Card Rev 1.0 (AC6502-COB) in the card slot, at
+  `$9400` (IO 6); a GPIO Helper Rev 1.0 (AC6502-COB) on its PORT A, with its cable, for all but the first count
+- **Parts:** not read off the board: as on 2026-12-15
+- **Supply:** not measured
+- **Jumpers and switches:** J1 at BASIC; J3 on ground
+- **Clock:** 1 MHz
+- **ROM:** BIOS 1.8; then BIOS 1.9 before its release, SHA-256 `0c33cdbf…`, written to the same chip, U3, and read back
+  twice (moved to the programmer and back, 2026-12-29)
+- **Program:** AC6502-BIOS `tests/hardware-joy.mjs`, and `tests/hardware.mjs` with the 1.x suite
+- **Result:**
+  - False keys, 1,000 reads a line, two lines a port:
+
+    | | `JOY(1)` | `JOY(2)` |
+    |---|---|---|
+    | 1.8, the GPIO Card alone | 0, 0 | 0, 0 |
+    | 1.8, the GPIO Helper on PORT A | 1,000, 1,000 | 1,000, 1,000 |
+    | 1.9, the same | 0, 0 | 0, 0 |
+
+    With the helper on, CA1 was flagged every time CA2 fell, 12 of 12, and never when it rose; without it, never. CB1,
+    with nothing on PORT B, never was.
+  - 1.9 after a power-on, before anything was typed: the program empty, `VARTAB` `$0802` (`first-1.9.txt`).
+  - The suite on 1.9: 77 cases passed and both self-checks failed as they must (`suite-1mhz.jsonl`). Two of the 77
+    failed at first: the runner sent Ctrl+C within a few ms of `RUN`, before the first line had started, so `CONT` had
+    nothing to resume. They passed once it waited 0.1 s. 36 were skipped: the Monitor's own, and those that need a
+    storage, clock or RAM card.
+- **Log:** [`logs/2026-12-29-bios-1.9/`](logs/2026-12-29-bios-1.9/)
+- **Conclusion:** BIOS 1.9 passes the BASIC suite on the KIM Board, and stops the false keys JOY() made with no keyboard encoder ([AC6502-BIOS #6](https://github.com/AC6502/AC6502-BIOS/issues/6)): 4,000 in 4,000 reads on 1.8, 0 on 1.9, with only the BIOS changed.
+
 ## 2026-12-15 · Today's KIM on BIOS 1.8, and at 2 MHz with the Hitachi
 <!-- bench session: logs/2026-12-15-fourboard/ -->
 

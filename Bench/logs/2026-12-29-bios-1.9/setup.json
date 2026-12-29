@@ -1,0 +1,30 @@
+{
+  "title": "BIOS 1.9 before its release, on the KIM Board, and the false keys from JOY()",
+  "machine": "KIM",
+  "boards": [
+    {
+      "board": "KIM Board",
+      "rev": "1.0",
+      "repo": "KIM",
+      "note": "the first one built"
+    },
+    {
+      "board": "GPIO Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "in the card slot, at $9400 (IO 6)"
+    },
+    {
+      "board": "GPIO Helper",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "on the GPIO Card's PORT A, for all but the first count"
+    }
+  ],
+  "parts": "not read off the board: as on 2026-12-15",
+  "supply": "not measured",
+  "jumpers": "J1 at BASIC; J3 on ground",
+  "clock": "1 MHz",
+  "rom": "BIOS 1.8, then BIOS 1.9 before release (SHA-256 0c33cdbf\u2026)",
+  "conclusion": "BIOS 1.9 passes the BASIC suite on the KIM Board, and stops the false keys JOY() made with no keyboard encoder ([AC6502-BIOS #6](https://github.com/AC6502/AC6502-BIOS/issues/6)): 4,000 in 4,000 reads on 1.8, 0 on 1.9, with only the BIOS changed."
+}

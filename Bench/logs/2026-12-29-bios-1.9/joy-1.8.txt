@@ -1,0 +1,12 @@
+KIM Board, BIOS 1.8, GPIO Card at IO 6: HW_PRESENT and reset vector: 48 45868
+both ports read plainly    keys added      0   reads that weren't $FF 1000
+JOY(1)                     keys added      0   reads that weren't $FF 1000
+JOY(2)                     keys added      0   reads that weren't $FF 1000
+JOY(1) again               keys added      0   reads that weren't $FF 1000
+JOY(2) again               keys added      0   reads that weren't $FF 1000
+KIM Board, BIOS 1.8, GPIO Card at IO 6, GPIO Helper on PORT A: HW_PRESENT and reset vector: 48 45868
+both ports read plainly    keys added      0   reads that weren't $FF 0
+JOY(1)                     keys added   1000   reads that weren't $FF 0
+JOY(2)                     keys added   1000   reads that weren't $FF 0
+JOY(1) again               keys added   1000   reads that weren't $FF 0
+JOY(2) again               keys added   1000   reads that weren't $FF 0

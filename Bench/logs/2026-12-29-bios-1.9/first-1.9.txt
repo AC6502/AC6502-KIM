@@ -1,0 +1,4 @@
+VARTAB after power-on (2050 is an empty program): 2050
+LIST: ""
+RAM from $0800: 00 00 4f 4b 00 00 00 00 00 49 00 84 40 00 00 00 55 55 55 55 5d 55 55 75
+PRINT 3>(1=1);1<(2>1): -1 0
