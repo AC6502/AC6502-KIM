@@ -22,6 +22,16 @@ when an entry says so.
 
 ---
 
+## 2026-12-29 · Today's KIM's EEPROM to BIOS 1.9 before its release
+
+- **Machine:** no machine: the AT28C256 of today's KIM, the four-board one, in the TL866II+.
+- **Program:** `minipro`: read twice first, then written, verified, and read back twice.
+- **Result:** BIOS 1.8 (SHA-256 `0343d53e…`) → BIOS 1.9 before its release, SHA-256 `0c33cdbf…`, every
+  read-back matching. It is the image in the entry below.
+- **Log:** none; the reads are binary and stay on the bench machine.
+- **Conclusion:** the chip is ready for today's KIM. It hasn't been started in it yet, and the KC Monitor hasn't been
+  tried with 1.9 on either KIM.
+
 ## 2026-12-29 · BIOS 1.9 before its release, on the KIM Board, and the false keys from JOY()
 <!-- bench session: logs/2026-12-29-bios-1.9/ -->
 
