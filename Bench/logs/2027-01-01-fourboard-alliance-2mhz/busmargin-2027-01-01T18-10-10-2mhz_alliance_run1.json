@@ -1,0 +1,41 @@
+{
+  "step": "busmargin",
+  "passes": 256,
+  "total": 0,
+  "pages": {},
+  "lows": {},
+  "records": 0,
+  "kinds": {
+    "decoded": 0,
+    "cmpWasWrong": 0,
+    "ambiguous": 0,
+    "undecoded": 0
+  },
+  "bitUp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "flippedBitLowInBoth": 0,
+  "meanRisingLines": null,
+  "topPairs": [],
+  "examples": [],
+  "label": "2mhz-alliance-run1",
+  "started": "2027-01-01T18:10:10.040Z",
+  "finished": "2027-01-01T18:17:11.660Z"
+}

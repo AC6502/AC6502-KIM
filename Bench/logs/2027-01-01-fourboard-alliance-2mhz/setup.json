@@ -1,0 +1,46 @@
+{
+  "title": "The four-board KIM at 2 MHz with the Alliance and the good can",
+  "machine": "KIM",
+  "boards": [
+    {
+      "board": "Main Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the CPU, the RAM, the ROM and the clock"
+    },
+    {
+      "board": "Backplane Helper",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "on the Main Board's ribbon, whose breadboard end is plugged in too"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "on the Backplane Helper"
+    },
+    {
+      "board": "Keypad Card",
+      "rev": "1.0",
+      "repo": "KIM",
+      "note": "with a W65C21S; unplugged for the forge programs"
+    },
+    {
+      "board": "Keypad Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    },
+    {
+      "board": "Keypad LCD Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    }
+  ],
+  "parts": "The Main Board's RAM: the Alliance AS6C62256, date code 2039. The Keypad Card's PIA: a W65C21S",
+  "supply": "a USB-C supply, not measured",
+  "jumpers": "the defaults (owner)",
+  "clock": "2 MHz, the unmarked (good) can, MCO-1510A TQG 9H",
+  "rom": "BIOS 1.9 (SHA-256 0c33cdbf…); KC Monitor v1.1 on the Keypad Card",
+  "conclusion": "with the good can, the four-board KIM runs clean at 2 MHz with its Alliance, the 2039: no misread in two `romreads` and one `busmargin`, and nothing stored wrong. On 2026-11-10 the same chip missed in all 8 of its `romreads` runs here, 2 to 54 a run, with the can since found bad. That points at the can for the KIM's misses, but doesn't show it: the bad can wasn't run with the Alliance again, the BIOS was 1.6 then, and the rate is known to wander. It doesn't clear the Alliance, which misread at 1 MHz on the ACE, the COB and the VCS with other clocks."
+}

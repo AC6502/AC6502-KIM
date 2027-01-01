@@ -22,6 +22,25 @@ COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
 
 ---
 
+## 2027-01-01 · The four-board KIM at 2 MHz with the Alliance and the good can
+<!-- bench session: logs/2027-01-01-fourboard-alliance-2mhz/ -->
+
+- **Machine:** KIM: the Main Board Rev 1.0 (AC6502-VCS), the CPU, the RAM, the ROM and the clock; the Backplane Helper Rev 1.0 (AC6502-COB), on the Main Board's ribbon, whose breadboard end is plugged in too; the Serial Card Rev 1.0 (AC6502-COB), on the Backplane Helper; the Keypad Card Rev 1.0, with a W65C21S; unplugged for the forge programs; the Keypad Helper Rev 1.0; the Keypad LCD Helper Rev 1.0
+- **Parts:** The Main Board's RAM: the Alliance AS6C62256, date code 2039. The Keypad Card's PIA: a W65C21S
+- **Supply:** a USB-C supply, not measured
+- **Jumpers and switches:** the defaults (owner)
+- **Clock:** 2 MHz, the unmarked (good) can, MCO-1510A TQG 9H
+- **ROM:** BIOS 1.9 (SHA-256 0c33cdbf…); KC Monitor v1.1 on the Keypad Card
+- **Program:** `kimctl compare` with the Keypad Card in; `romreads`, `busmargin` and `ramwrites` with it unplugged
+- **Result**, run by run in order:
+  - `kimctl compare --freq 2` against KIMULATOR 1.6.0: 0 differences
+  - `romreads` ×2: 0 failures (2mhz-alliance-run1), 0 failures (2mhz-alliance-run2)
+  - `busmargin` ×1: 0 failures (2mhz-alliance-run1)
+  - `ramwrites` ×1: 0 failures (2mhz-alliance-run1)
+- **Log:** [`logs/2027-01-01-fourboard-alliance-2mhz/`](logs/2027-01-01-fourboard-alliance-2mhz/), with how the results were to be read, written before the
+  runs, in `NOTES.md`
+- **Conclusion:** with the good can, the four-board KIM runs clean at 2 MHz with its Alliance, the 2039: no misread in two `romreads` and one `busmargin`, and nothing stored wrong. On 2026-11-10 the same chip missed in all 8 of its `romreads` runs here, 2 to 54 a run, with the can since found bad. That points at the can for the KIM's misses, but doesn't show it: the bad can wasn't run with the Alliance again, the BIOS was 1.6 then, and the rate is known to wander. It doesn't clear the Alliance, which misread at 1 MHz on the ACE, the COB and the VCS with other clocks.
+
 ## 2027-01-01 · The four-board KIM at 2 MHz with the good can
 <!-- bench session: logs/2027-01-01-fourboard-good-can/ -->
 
@@ -227,6 +246,7 @@ COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
 - **Conclusion:** the KIM has the ACE's read fault at 2 MHz, on another bit, with either Alliance chip, and not with
   the Hitachi. The KIM isn't cleared for 2 MHz: its `RB`/`WB` gate is surface-mounted, so no other gate was tried.
   6502-ACE's `Bench/2MHZ.md` has the rest.
+  **These runs used the 2 MHz can since found bad.** With a good one, on 2027-01-01, the 2039 read 0 and 0.
 
 ## 2026-11-10 · The 1 MB Flash Cart in the KIM
 

@@ -32,6 +32,7 @@ compares it with the KIMULATOR, writes its own files: put them in the session's 
 | `logs/2026-12-15-fourboard/` | The four-board KIM failing at 2 MHz, with the can later found bad, and the setups tried |
 | `logs/2026-12-29-bios-1.9/` | BIOS 1.9 on the KIM Board: its test suite, and the false keys from `JOY()` |
 | `logs/2027-01-01-fourboard-good-can/` | The four-board KIM clean at 2 MHz with the good can, and stopping with the bad one |
+| `logs/2027-01-01-fourboard-alliance-2mhz/` | The same KIM with its Alliance and the good can: `kimctl`, `romreads`, `busmargin` and `ramwrites`, all clean |
 
 Only plain text goes in git. The EEPROM reads, the ROM images and the builds are kept off the repository, on the
 owner's Mac.
