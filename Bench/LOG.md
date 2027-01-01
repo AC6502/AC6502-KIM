@@ -22,6 +22,25 @@ COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
 
 ---
 
+## 2027-01-01 · The four-board KIM at 2 MHz with the good can
+<!-- bench session: logs/2027-01-01-fourboard-good-can/ -->
+
+- **Machine:** KIM: the Main Board Rev 1.0 (AC6502-VCS), the CPU, the RAM, the ROM and the clock; the Backplane Helper Rev 1.0 (AC6502-COB), on the Main Board's ribbon, whose breadboard end is plugged in too; the Serial Card Rev 1.0 (AC6502-COB), on the Backplane Helper; the Keypad Card Rev 1.0, with a W65C21S; unplugged for ramwrites; the Keypad Helper Rev 1.0; the Keypad LCD Helper Rev 1.0
+- **Parts:** The Main Board's RAM: a Hitachi HM62256LP-70. The Keypad Card's PIA: a W65C21S
+- **Supply:** a USB-C supply, not measured
+- **Jumpers and switches:** the defaults (owner)
+- **Clock:** two 2 MHz cans, both MCO-1510A TQG 9H: the unmarked one (good) and the marked one (bad); each run's label names its can
+- **ROM:** BIOS 1.9 (SHA-256 0c33cdbf…); KC Monitor v1.1 on the Keypad Card
+- **Program:** `ramwrites` with the Keypad Card unplugged; `kimctl compare` with it in
+- **Result**, run by run in order:
+  - `ramwrites` ×2: 0 failures (2mhz unmarked can run1), error: nothing from the machine for 3 minutes (2mhz marked can run1)
+  - The unmarked can again, the Keypad Card in: `kimctl compare --freq 2` against KIMULATOR 1.6.0: 0 differences.
+    KillTheBit's and Dice's code, which changed on 2026-12-15, is unchanged.
+  - Not run: `romreads`, which read clean twice here on 2026-12-15 even with the bad can (owner).
+- **Log:** [`logs/2027-01-01-fourboard-good-can/`](logs/2027-01-01-fourboard-good-can/), with the rules written before the runs in
+  `NOTES.md`
+- **Conclusion:** the bad 2 MHz can was the whole cause of the failures of 2026-12-15. In the setup that failed, the four-board KIM runs clean at 2 MHz with the good can, `ramwrites` stops with the bad one, and `kimctl compare` is clean with the good one back. Only the can changed between the two `ramwrites` runs. What is wrong with the can wasn't measured. The four-board KIM is cleared for 2 MHz with the Hitachi. Closes issues #4 and #3.
+
 ## 2027-01-01 · The first KIM Board's fit checks
 
 - **Machine:** KIM: the KIM Board Rev 1.0, the first one built, with its top and its two breadboards fitted.
@@ -99,6 +118,7 @@ COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
   on the Backplane Helper, at the far end of the ribbon (stop, pass, stop over six runs), and completes with the
   Serial Card in the Main Board's own slot. The supply and a 10 µF at the breadboard are cleared. Issue #4 holds the
   next steps; the W65C21S on the Keypad Card is untested in a KIM, and its A/B waits for a second W65C21N.
+  **Traced on 2027-01-01 to the 2 MHz can,** which was bad: see that day's entry. The W65C21S ran clean then.
 
 ## 2026-12-15 · The first KIM Board, at 1 MHz and 2 MHz
 <!-- bench session: logs/2026-12-15-kimboard/ -->

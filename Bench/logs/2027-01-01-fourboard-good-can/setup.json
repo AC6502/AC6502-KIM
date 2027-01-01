@@ -1,0 +1,46 @@
+{
+  "title": "The four-board KIM at 2 MHz with the good can",
+  "machine": "KIM",
+  "boards": [
+    {
+      "board": "Main Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the CPU, the RAM, the ROM and the clock"
+    },
+    {
+      "board": "Backplane Helper",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "on the Main Board's ribbon, whose breadboard end is plugged in too"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "on the Backplane Helper"
+    },
+    {
+      "board": "Keypad Card",
+      "rev": "1.0",
+      "repo": "KIM",
+      "note": "with a W65C21S; unplugged for ramwrites"
+    },
+    {
+      "board": "Keypad Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    },
+    {
+      "board": "Keypad LCD Helper",
+      "rev": "1.0",
+      "repo": "KIM"
+    }
+  ],
+  "parts": "The Main Board's RAM: a Hitachi HM62256LP-70. The Keypad Card's PIA: a W65C21S",
+  "supply": "a USB-C supply, not measured",
+  "jumpers": "the defaults (owner)",
+  "clock": "two 2 MHz cans, both MCO-1510A TQG 9H: the unmarked one (good) and the marked one (bad); each run's label names its can",
+  "rom": "BIOS 1.9 (SHA-256 0c33cdbf…); KC Monitor v1.1 on the Keypad Card",
+  "conclusion": "the bad 2 MHz can was the whole cause of the failures of 2026-12-15. In the setup that failed, the four-board KIM runs clean at 2 MHz with the good can, `ramwrites` stops with the bad one, and `kimctl compare` is clean with the good one back. Only the can changed between the two `ramwrites` runs. What is wrong with the can wasn't measured. The four-board KIM is cleared for 2 MHz with the Hitachi. Closes issues #4 and #3."
+}
