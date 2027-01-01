@@ -55,20 +55,20 @@ What changed in each revision of each board, newest first. The table above has t
 
 ### KIM Board
 
-**Rev 1.1** (drawn, not yet made; Rev 1.0 is built first)
+**Rev 1.1** (drawn, not yet made)
 
 - The silkscreen says `SERIAL (DCE)` at J2, the family's name for a serial port with its role. Rev 1.0's says `DB9 FEMALE (DCE)`.
-- The two breadboard outlines on the silkscreen are the breadboards' measured size, 165 × 54 mm each (two BusBoard BB830s, measured by the owner), centered on the same line between them as Rev 1.0's 165.1 × 57.15 outlines. The `BREADBOARDS` keep-out area, where no part may sit, is the same 165 × 108 block, so the bottom-left mounting hole is now clear of it.
+- The two breadboard outlines on the silkscreen are the breadboards' measured size, 165 × 54 mm each (two BusBoard BB830s, measured by the owner, who confirmed the outlines on 2027-01-01), centered on the same line between them as Rev 1.0's 165.1 × 57.15 outlines. The `BREADBOARDS` keep-out area, where no part may sit, is the same 165 × 108 block, so the bottom-left mounting hole is now clear of it.
 - D5, Rev 1.0's 1N5819 between the barrel jack (J7) and the power switch (SW27), is gone (owner, 2026-11-16): the jack goes straight to the switch, on the track that ran through D5, so `VCC` gets the supply's full 5 V. The diode guarded against a reversed supply but dropped `VCC` to about 4.6 V, close to the 4.5 V floor of several parts. Use a center-positive 5 V supply.
 - Nothing else changed: the rest of the copper, mask, holes and outline are Rev 1.0's.
 - U5, the 74HC00 that makes the RAM's and ROM's `RB` and `WB` from `PHI2` and `RWB`, and U2's `/OE` (pin 22), on `RB`, are as on Rev 1.0. U2's value is `HM62256LP-70`, the Hitachi the parts list orders for both revisions, where Rev 1.0's silkscreen says `AS6C62256` (owner, 2026-11-28). Rev 1.1 was drawn with a 74HCT00 at U5 (2026-11-11) and with U2's `/OE` on the inverted `RWB`, the one-wire fix (2026-11-23), after an Alliance AS6C62256 misread on the ACE and on today's KIM. Both came out on 2026-11-28 (owner), when the RAM became the Hitachi, which hasn't misread in testing.
 - Adds the ACIA's optional crystal parts, as on the COB Serial Card: `R24` (1M) across XTLI and XTLO through solder jumper `JP2`, and `C27` (22 pF) from XTLI to ground through `JP3`. Both jumpers ship open, for the R6551AP. Close both for a Rockwell R65C51P1 or R65C51P2, whose oscillator won't start on a bare crystal (an R65C51P2 ran clean this way on a Serial Card on 2026-11-11), or for a WDC W65C51.
-- Rev 1.1 stays open until Rev 1.0 has been brought up. Anything the bring-up finds that the board needs is drawn here. From 2026-11-23 to 2026-11-28 Rev 1.1 was to be built in place of Rev 1.0, for the one-wire fix above; with that reversed, Rev 1.0 is built first again (owner, 2026-11-28).
+- Rev 1.0's bring-up, finished on 2027-01-01, found no fault in the circuit, and the top and the breadboards fit, so it changed nothing here. From 2026-11-23 to 2026-11-28 Rev 1.1 was to be built in place of Rev 1.0, for the one-wire fix above; with that reversed, Rev 1.0 was built first after all (owner, 2026-11-28).
 - The silkscreen and the schematic name U1 `W65C02S`, the WDC part the parts list orders, where Rev 1.0's say `65C02` (2026-12-02).
 
 **Rev 1.0**
 
-- Initial release, ordered on 2026-11-02 and made by JLCPCB. Not yet built. It is built with the Hitachi HM62256LP-70 at U2 that the parts list orders, and the build notes in `BOM.md` (owner, 2026-11-28). `Hardware/KIM Board/Rev 1.0/` and `Production/KIM Board/Rev 1.0/` match the boards JLCPCB made (order Y100). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
+- Initial release, ordered on 2026-11-02 and made by JLCPCB. The first one was built and passed its tests on 2026-12-15. It is built with the Hitachi HM62256LP-70 at U2 that the parts list orders, and the build notes in `BOM.md` (owner, 2026-11-28). `Hardware/KIM Board/Rev 1.0/` and `Production/KIM Board/Rev 1.0/` match the boards JLCPCB made (order Y100). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
 - D5 is marked do-not-fit in Rev 1.0's files, with a note on the schematic to fit a wire link in its place (owner, 2026-11-16). The board as made has its pads; the 1N5819 there dropped `VCC` to about 4.6 V.
 
 ### Keypad Card

@@ -9,8 +9,8 @@ repository says so, and that repository's `Bench/LOG.md` has a pointer back here
 **The machine these entries name, "today's KIM":** the VCS Main Board Rev 1.0 (6502-VCS), which carries the CPU, the
 RAM, the ROM and the clock; the Backplane Helper Rev 1.0 and the Serial Card Rev 1.0 (both 6502-COB); and the Keypad
 Card Rev 1.0, with the Keypad Helper Rev 1.0 and the Keypad LCD Helper Rev 1.0. The KIM Board Rev 1.0, which replaces
-them all, isn't built yet. A COB Sound Card Rev 1.0 holding an ARMSID, and a COB Storage Card Rev 1.0, go in its slot
-when an entry says so.
+them all, was first built on 2026-12-15, and its entries name it. A COB Sound Card Rev 1.0 holding an ARMSID, and a
+COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
 
 **The parts these entries name:**
 - **The RAM** on the Main Board: an Alliance AS6C62256-55PCN, date code 2039, lot CT45002B05W1G ("the 2039"),
@@ -21,6 +21,20 @@ when an entry says so.
   One ROM standing in for it.
 
 ---
+
+## 2027-01-01 · The first KIM Board's fit checks
+
+- **Machine:** KIM: the KIM Board Rev 1.0, the first one built, with its top and its two breadboards fitted.
+- **Program:** none: the owner's checks on the finished build, reported on this date.
+- **Result:**
+  - The board's support: no standoffs under the breadboards, and no flex that matters.
+  - The top lines up, and is installed.
+  - The breadboards clear with no issues. Rev 1.1's silkscreen outline for them is accurate.
+- **Not run:** the LED latch at `$9400` on this board (owner). The circuit is already built on the four-board KIM, and
+  no difference is expected.
+- **Log:** none.
+- **Conclusion:** the KIM Board Rev 1.0 fits its top and its breadboards, and needs no support under them. That ends
+  its bring-up.
 
 ## 2026-12-29 · Today's KIM's EEPROM to BIOS 1.9 before its release
 
