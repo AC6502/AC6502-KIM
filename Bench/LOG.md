@@ -26,16 +26,17 @@ COB Storage Card Rev 1.0, go in today's KIM's slot when an entry says so.
 <!-- bench session: logs/2027-01-01-fourboard-good-can/ -->
 
 - **Machine:** KIM: the Main Board Rev 1.0 (AC6502-VCS), the CPU, the RAM, the ROM and the clock; the Backplane Helper Rev 1.0 (AC6502-COB), on the Main Board's ribbon, whose breadboard end is plugged in too; the Serial Card Rev 1.0 (AC6502-COB), on the Backplane Helper; the Keypad Card Rev 1.0, with a W65C21S; unplugged for ramwrites; the Keypad Helper Rev 1.0; the Keypad LCD Helper Rev 1.0
-- **Parts:** The Main Board's RAM: a Hitachi HM62256LP-70. The Keypad Card's PIA: a W65C21S
+- **Parts:** The Main Board's RAM: a Hitachi HM62256LP-70 for the 2 MHz runs, then an Alliance AS6C62256 (date code not read), which stays in it. The Keypad Card's PIA: a W65C21S
 - **Supply:** a USB-C supply, not measured
 - **Jumpers and switches:** the defaults (owner)
-- **Clock:** two 2 MHz cans, both MCO-1510A TQG 9H: the unmarked one (good) and the marked one (bad); each run's label names its can
+- **Clock:** two 2 MHz cans, both MCO-1510A TQG 9H: the unmarked one (good) and the marked one (bad); each run's label names its can; then the 1 MHz can, which stays in it
 - **ROM:** BIOS 1.9 (SHA-256 0c33cdbf…); KC Monitor v1.1 on the Keypad Card
 - **Program:** `ramwrites` with the Keypad Card unplugged; `kimctl compare` with it in
 - **Result**, run by run in order:
   - `ramwrites` ×2: 0 failures (2mhz unmarked can run1), error: nothing from the machine for 3 minutes (2mhz marked can run1)
   - The unmarked can again, the Keypad Card in: `kimctl compare --freq 2` against KIMULATOR 1.6.0: 0 differences.
     KillTheBit's and Dice's code, which changed on 2026-12-15, is unchanged.
+  - Last, as the machine is kept, at 1 MHz with the Alliance: `kimctl compare`: 0 differences.
   - Not run: `romreads`, which read clean twice here on 2026-12-15 even with the bad can (owner).
 - **Log:** [`logs/2027-01-01-fourboard-good-can/`](logs/2027-01-01-fourboard-good-can/), with the rules written before the runs in
   `NOTES.md`

@@ -1,0 +1,90 @@
+
+machine: /dev/cu.usbserial-FTDMBHZ7
+{
+  nmi: 'E527',
+  reset: 'E000',
+  irq: 'E52A',
+  hwPresent: '10',
+  kcMonitorMatchesFile: true,
+  biosMatchesFile: true
+}
+  AllOn                        6 bytes  loaded, returned, image intact
+    says: "0800: A9"
+  BinaryCounter               31 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  BinaryCounter16             41 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  BitRally                   354 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A9"
+  BitToggle                   38 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  ByteTable                   21 bytes  loaded, returned, image intact
+    says: "0800: AD"
+  Countdown                   49 bytes  loaded, returned, image intact
+    says: "0800: 20"
+  Dice                        83 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  FiveWays                    32 bytes  loaded, returned, image intact
+    says: "0800: A9"
+  HelloKim                    91 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: ADHELLO, KIM........"
+  InterruptBlink              59 bytes  loaded, still running, ESC came back, image intact, left IRQ_PTR hooked (restored)
+    says: "0800: 78"
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  KittScanner                 41 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A2"
+  Metronome                   32 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  Refactor                    45 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A2"
+  Shadow                      44 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  Threshold                   16 bytes  loaded, returned, image intact
+    says: "0800: A5"
+
+kimulator: KIMULATOR
+{
+  nmi: 'E527',
+  reset: 'E000',
+  irq: 'E52A',
+  hwPresent: '10',
+  kcMonitorMatchesFile: true,
+  biosMatchesFile: true
+}
+  AllOn                        6 bytes  loaded, returned, image intact
+    says: "0800: A9"
+  BinaryCounter               31 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  BinaryCounter16             41 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  BitRally                   354 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A9"
+  BitToggle                   38 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  ByteTable                   21 bytes  loaded, returned, image intact
+    says: "0800: AD"
+  Countdown                   49 bytes  loaded, returned, image intact
+    says: "0800: 20"
+  Dice                        83 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  FiveWays                    32 bytes  loaded, returned, image intact
+    says: "0800: A9"
+  HelloKim                    91 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: ADHELLO, KIM........"
+  InterruptBlink              59 bytes  loaded, still running, ESC came back, image intact, left IRQ_PTR hooked (restored)
+    says: "0800: 78"
+  KillTheBit                  75 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  KittScanner                 41 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A2"
+  Metronome                   32 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  Refactor                    45 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: A2"
+  Shadow                      44 bytes  loaded, still running, ESC came back, image intact
+    says: "0800: 64"
+  Threshold                   16 bytes  loaded, returned, image intact
+    says: "0800: A5"
+
+0 difference(s)

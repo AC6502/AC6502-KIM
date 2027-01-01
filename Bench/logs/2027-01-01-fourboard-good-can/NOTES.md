@@ -41,3 +41,9 @@ start in this machine.
 
 By the rules above, the can was the cause. Against 2026-12-15 the BIOS is 1.9 in place of 1.8, but the marked can still
 fails on 1.9, so the BIOS isn't what cured it.
+
+## As the machine is kept
+
+Afterwards the owner fitted the 1 MHz can and an Alliance AS6C62256, which both stay in this KIM. `kimctl compare` at 1 MHz
+against KIMULATOR 1.6.0: 0 differences, both ROMs as their files (`compare-1mhz-alliance.*`). It is a check that the
+machine works, not a measure of the Alliance's read fault.
