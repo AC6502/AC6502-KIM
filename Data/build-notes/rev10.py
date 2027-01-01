@@ -18,7 +18,7 @@ PARTS = [
     ['U2, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it; the silkscreen says AS6C62256. The Alliance AS6C62256 has misread on the family\'s machines, now and then returning a byte with one bit wrong.'],
     ['U15, the ACIA', 'Rockwell R6551AP, from Jameco', 'Out of production. Rev 1.0 has no pads for the crystal jumpers Rev 1.1 adds, so a Rockwell R65C51P or a W65C51 can\'t run here.'],
     ['U8, the PIA', 'W65C21N', 'As the parts list orders.'],
-    ['X1', '1 MHz DIP-14 oscillator', 'The KIM\'s clock. A faster can is at the builder\'s risk. With the Hitachi RAM, the KIM Board Rev 1.0 and the four-board build at Rev 1.0 both ran our tests clean at 2 MHz.'],
+    ['X1', '1 MHz DIP-14 oscillator', 'The KIM\'s clock. A faster oscillator may not work in every build. With the Hitachi RAM, the KIM Board Rev 1.0 and the four-board build at Rev 1.0 both ran our tests clean at 2 MHz.'],
     ['U13, the LCD', '16×2 character LCD', 'On a socket and pin header, on four M2.5 × 10 female-female nylon standoffs with a nylon washer on each: the plate mounting drawing has the hardware.'],
     ['VR1', '10 kΩ trimmer', 'The LCD\'s contrast. R19 beside it is not fitted: it is only for a larger trimmer.'],
     ['The keys', '24 Cherry MX switches, clear keycaps', 'Print the legends from <code>CAD/Parts/Keycaps/KIM Keycaps.pdf</code> and fit one inside each cap.'],
